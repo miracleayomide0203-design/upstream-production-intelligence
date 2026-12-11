@@ -1,0 +1,191 @@
+event_id,event_type,asset_id,well_id,start_ts,end_ts,deferment_pct,severity,description,duration_hrs
+OE00001,Third-Party Export Restriction,A01,,2025-01-20 17:42:00,2025-01-23 12:00:00,31.6,Medium,Export pipeline / terminal nomination cut by third party,66.3
+OE00002,Third-Party Export Restriction,A01,,2025-01-28 07:15:00,2025-01-31 11:35:00,26.7,Low,Export pipeline / terminal nomination cut by third party,76.33333333333333
+OE00003,Third-Party Export Restriction,A01,,2025-04-17 17:28:00,2025-04-20 10:46:00,59.1,Medium,Export pipeline / terminal nomination cut by third party,65.3
+OE00004,Third-Party Export Restriction,A01,,2025-06-24 13:10:00,2025-06-28 07:37:00,46.2,Medium,Export pipeline / terminal nomination cut by third party,90.45
+OE00005,Third-Party Export Restriction,A01,,2025-07-15 00:13:00,2025-07-17 20:42:00,51.9,Medium,Export pipeline / terminal nomination cut by third party,68.48333333333333
+OE00006,Third-Party Export Restriction,A01,,2025-07-18 03:40:00,2025-07-22 11:24:00,52.5,Medium,Export pipeline / terminal nomination cut by third party,103.73333333333333
+OE00007,Third-Party Export Restriction,A01,,2025-08-01 19:43:00,2025-08-04 06:38:00,49.9,Medium,Export pipeline / terminal nomination cut by third party,58.916666666666664
+OE00008,Third-Party Export Restriction,A01,,2025-12-30 11:54:00,2026-01-01 00:05:00,23.6,Low,Export pipeline / terminal nomination cut by third party,36.18333333333333
+OE00009,Third-Party Export Restriction,A01,,2026-06-05 14:31:00,2026-06-07 12:05:00,31.5,Medium,Export pipeline / terminal nomination cut by third party,45.56666666666667
+OE00010,Third-Party Export Restriction,A01,,2026-07-23 02:25:00,2026-07-26 01:50:00,27.6,Low,Export pipeline / terminal nomination cut by third party,71.41666666666667
+OE00011,Third-Party Export Restriction,A01,,2026-08-16 15:27:00,2026-08-19 00:17:00,29.0,Low,Export pipeline / terminal nomination cut by third party,56.833333333333336
+OE00012,Third-Party Export Restriction,A01,,2026-08-16 20:11:00,2026-08-18 03:56:00,21.0,Low,Export pipeline / terminal nomination cut by third party,31.75
+OE00013,Third-Party Export Restriction,A01,,2026-08-22 18:31:00,2026-08-25 13:38:00,59.6,Medium,Export pipeline / terminal nomination cut by third party,67.11666666666666
+OE00014,Third-Party Export Restriction,A01,,2026-09-23 06:35:00,2026-09-27 02:39:00,35.8,Medium,Export pipeline / terminal nomination cut by third party,92.06666666666666
+OE00015,Weather / Flooding,A01,,2025-08-23 18:13:00,2025-08-24 09:35:00,50.3,Medium,Access or operations restricted by weather,15.366666666666667
+OE00016,Weather / Flooding,A01,,2026-08-20 18:40:00,2026-08-22 01:10:00,68.5,High,Access or operations restricted by weather,30.5
+OE00017,Weather / Flooding,A01,,2026-08-24 09:29:00,2026-08-25 20:56:00,71.0,High,Access or operations restricted by weather,35.45
+OE00018,Weather / Flooding,A01,,2026-09-19 12:56:00,2026-09-19 19:09:00,94.2,High,Access or operations restricted by weather,6.216666666666667
+OE00019,Planned Turnaround,A01,,2026-07-07 00:00:00,2026-07-12 12:13:00,100.0,High,Planned facility turnaround / statutory inspection,132.21666666666667
+OE00020,Third-Party Export Restriction,A02,,2025-01-04 02:47:00,2025-01-07 22:50:00,37.0,Medium,Export pipeline / terminal nomination cut by third party,92.05
+OE00021,Third-Party Export Restriction,A02,,2025-02-12 16:11:00,2025-02-14 19:08:00,60.0,Medium,Export pipeline / terminal nomination cut by third party,50.95
+OE00022,Third-Party Export Restriction,A02,,2025-02-23 13:04:00,2025-02-24 23:51:00,46.8,Medium,Export pipeline / terminal nomination cut by third party,34.78333333333333
+OE00023,Third-Party Export Restriction,A02,,2025-07-11 17:41:00,2025-07-15 16:23:00,20.5,Low,Export pipeline / terminal nomination cut by third party,94.7
+OE00024,Third-Party Export Restriction,A02,,2025-07-30 19:58:00,2025-08-02 10:54:00,49.1,Medium,Export pipeline / terminal nomination cut by third party,62.93333333333333
+OE00025,Third-Party Export Restriction,A02,,2025-09-18 07:54:00,2025-09-20 03:33:00,21.4,Low,Export pipeline / terminal nomination cut by third party,43.65
+OE00026,Third-Party Export Restriction,A02,,2025-10-29 01:35:00,2025-11-01 04:34:00,20.4,Low,Export pipeline / terminal nomination cut by third party,74.98333333333333
+OE00027,Third-Party Export Restriction,A02,,2026-08-19 23:27:00,2026-08-22 01:47:00,22.5,Low,Export pipeline / terminal nomination cut by third party,50.333333333333336
+OE00028,Weather / Flooding,A02,,2025-06-29 13:24:00,2025-07-01 00:20:00,39.5,Medium,Access or operations restricted by weather,34.93333333333333
+OE00029,Weather / Flooding,A02,,2025-08-09 00:50:00,2025-08-10 11:35:00,60.8,High,Access or operations restricted by weather,34.75
+OE00030,Weather / Flooding,A02,,2025-09-09 15:53:00,2025-09-11 03:15:00,57.1,Medium,Access or operations restricted by weather,35.36666666666667
+OE00031,Weather / Flooding,A02,,2026-07-25 12:34:00,2026-07-26 06:26:00,48.3,Medium,Access or operations restricted by weather,17.866666666666667
+OE00032,Weather / Flooding,A02,,2026-09-04 18:29:00,2026-09-05 00:31:00,75.7,High,Access or operations restricted by weather,6.033333333333333
+OE00033,Weather / Flooding,A02,,2026-09-05 15:52:00,2026-09-06 17:34:00,98.6,High,Access or operations restricted by weather,25.7
+OE00034,Planned Turnaround,A02,,2025-09-14 00:00:00,2025-09-18 03:11:00,100.0,High,Planned facility turnaround / statutory inspection,99.18333333333334
+OE00035,Third-Party Export Restriction,A03,,2024-12-18 01:09:00,2024-12-21 21:24:00,31.1,Medium,Export pipeline / terminal nomination cut by third party,92.25
+OE00036,Third-Party Export Restriction,A03,,2024-12-31 11:29:00,2025-01-03 07:01:00,44.4,Medium,Export pipeline / terminal nomination cut by third party,67.53333333333333
+OE00037,Third-Party Export Restriction,A03,,2025-01-01 23:10:00,2025-01-04 12:19:00,57.4,Medium,Export pipeline / terminal nomination cut by third party,61.15
+OE00038,Third-Party Export Restriction,A03,,2025-01-24 13:24:00,2025-01-28 04:48:00,48.8,Medium,Export pipeline / terminal nomination cut by third party,87.4
+OE00039,Third-Party Export Restriction,A03,,2025-03-29 01:06:00,2025-03-30 19:36:00,54.1,Medium,Export pipeline / terminal nomination cut by third party,42.5
+OE00040,Third-Party Export Restriction,A03,,2025-04-11 20:12:00,2025-04-14 04:12:00,39.3,Medium,Export pipeline / terminal nomination cut by third party,56.0
+OE00041,Third-Party Export Restriction,A03,,2025-09-22 13:48:00,2025-09-24 01:34:00,33.5,Medium,Export pipeline / terminal nomination cut by third party,35.766666666666666
+OE00042,Third-Party Export Restriction,A03,,2026-01-24 13:08:00,2026-01-27 15:51:00,42.0,Medium,Export pipeline / terminal nomination cut by third party,74.71666666666667
+OE00043,Third-Party Export Restriction,A03,,2026-01-28 11:57:00,2026-02-01 23:44:00,50.6,Medium,Export pipeline / terminal nomination cut by third party,107.78333333333333
+OE00044,Third-Party Export Restriction,A03,,2026-07-11 17:02:00,2026-07-13 13:19:00,25.1,Low,Export pipeline / terminal nomination cut by third party,44.28333333333333
+OE00045,Third-Party Export Restriction,A03,,2026-08-20 21:14:00,2026-08-24 08:01:00,54.8,Medium,Export pipeline / terminal nomination cut by third party,82.78333333333333
+OE00046,Third-Party Export Restriction,A03,,2026-08-21 04:08:00,2026-08-24 00:30:00,25.7,Low,Export pipeline / terminal nomination cut by third party,68.36666666666666
+OE00047,Third-Party Export Restriction,A03,,2026-10-07 17:27:00,2026-10-12 05:23:00,49.8,Medium,Export pipeline / terminal nomination cut by third party,107.93333333333334
+OE00048,Third-Party Export Restriction,A03,,2026-10-29 10:34:00,2026-11-01 10:33:00,39.3,Medium,Export pipeline / terminal nomination cut by third party,71.98333333333333
+OE00049,Weather / Flooding,A03,,2025-07-12 13:24:00,2025-07-13 10:07:00,56.3,Medium,Access or operations restricted by weather,20.716666666666665
+OE00050,Weather / Flooding,A03,,2025-08-12 13:02:00,2025-08-12 22:22:00,79.2,High,Access or operations restricted by weather,9.333333333333334
+OE00051,Weather / Flooding,A03,,2025-08-20 10:47:00,2025-08-21 22:28:00,65.9,High,Access or operations restricted by weather,35.68333333333333
+OE00052,Weather / Flooding,A03,,2025-10-04 07:57:00,2025-10-05 15:32:00,68.0,High,Access or operations restricted by weather,31.583333333333332
+OE00053,Weather / Flooding,A03,,2026-06-19 09:40:00,2026-06-20 07:37:00,39.6,Medium,Access or operations restricted by weather,21.95
+OE00054,Weather / Flooding,A03,,2026-06-28 12:18:00,2026-06-28 20:04:00,75.3,High,Access or operations restricted by weather,7.766666666666667
+OE00055,Weather / Flooding,A03,,2026-08-08 18:11:00,2026-08-10 00:47:00,35.7,Medium,Access or operations restricted by weather,30.6
+OE00056,Weather / Flooding,A03,,2026-10-02 12:51:00,2026-10-03 00:04:00,87.0,High,Access or operations restricted by weather,11.216666666666667
+OE00057,Planned Turnaround,A03,,2026-09-08 00:00:00,2026-09-13 07:07:00,100.0,High,Planned facility turnaround / statutory inspection,127.11666666666666
+OE00058,Third-Party Export Restriction,A04,,2024-12-15 04:17:00,2024-12-17 13:50:00,29.0,Low,Export pipeline / terminal nomination cut by third party,57.55
+OE00059,Third-Party Export Restriction,A04,,2025-03-03 13:28:00,2025-03-06 08:23:00,23.3,Low,Export pipeline / terminal nomination cut by third party,66.91666666666667
+OE00060,Third-Party Export Restriction,A04,,2025-03-23 14:25:00,2025-03-26 05:25:00,40.5,Medium,Export pipeline / terminal nomination cut by third party,63.0
+OE00061,Third-Party Export Restriction,A04,,2025-04-25 04:45:00,2025-04-28 10:33:00,29.3,Low,Export pipeline / terminal nomination cut by third party,77.8
+OE00062,Third-Party Export Restriction,A04,,2025-09-09 14:31:00,2025-09-13 09:40:00,37.9,Medium,Export pipeline / terminal nomination cut by third party,91.15
+OE00063,Third-Party Export Restriction,A04,,2025-09-28 10:45:00,2025-09-29 15:42:00,23.4,Low,Export pipeline / terminal nomination cut by third party,28.95
+OE00064,Third-Party Export Restriction,A04,,2025-12-21 06:15:00,2025-12-25 07:25:00,40.0,Medium,Export pipeline / terminal nomination cut by third party,97.16666666666667
+OE00065,Third-Party Export Restriction,A04,,2026-01-22 00:18:00,2026-01-26 07:26:00,43.6,Medium,Export pipeline / terminal nomination cut by third party,103.13333333333334
+OE00066,Third-Party Export Restriction,A04,,2026-02-08 17:30:00,2026-02-12 11:56:00,28.8,Low,Export pipeline / terminal nomination cut by third party,90.43333333333334
+OE00067,Third-Party Export Restriction,A04,,2026-03-09 23:24:00,2026-03-11 05:43:00,34.2,Medium,Export pipeline / terminal nomination cut by third party,30.316666666666666
+OE00068,Third-Party Export Restriction,A04,,2026-03-21 19:10:00,2026-03-23 10:21:00,40.2,Medium,Export pipeline / terminal nomination cut by third party,39.18333333333333
+OE00069,Third-Party Export Restriction,A04,,2026-06-28 19:24:00,2026-07-01 19:45:00,34.6,Medium,Export pipeline / terminal nomination cut by third party,72.35
+OE00070,Third-Party Export Restriction,A04,,2026-11-21 00:33:00,2026-11-24 00:58:00,57.0,Medium,Export pipeline / terminal nomination cut by third party,72.41666666666667
+OE00071,Weather / Flooding,A04,,2025-09-09 13:26:00,2025-09-10 00:33:00,67.3,High,Access or operations restricted by weather,11.116666666666667
+OE00072,Weather / Flooding,A04,,2025-09-27 00:40:00,2025-09-28 04:22:00,44.8,Medium,Access or operations restricted by weather,27.7
+OE00073,Weather / Flooding,A04,,2025-09-29 09:48:00,2025-09-30 02:58:00,88.3,High,Access or operations restricted by weather,17.166666666666668
+OE00074,Weather / Flooding,A04,,2025-10-15 11:11:00,2025-10-16 17:48:00,64.5,High,Access or operations restricted by weather,30.616666666666667
+OE00075,Weather / Flooding,A04,,2026-07-29 03:07:00,2026-07-30 08:31:00,94.1,High,Access or operations restricted by weather,29.4
+OE00076,Weather / Flooding,A04,,2026-09-24 12:27:00,2026-09-25 10:31:00,98.0,High,Access or operations restricted by weather,22.066666666666666
+OE00077,Weather / Flooding,A04,,2026-09-29 14:23:00,2026-09-30 16:30:00,91.7,High,Access or operations restricted by weather,26.116666666666667
+OE00078,Planned Turnaround,A04,,2026-09-24 00:00:00,2026-09-29 01:33:00,100.0,High,Planned facility turnaround / statutory inspection,121.55
+OE00079,Third-Party Export Restriction,A05,,2025-05-17 05:12:00,2025-05-19 12:34:00,23.4,Low,Export pipeline / terminal nomination cut by third party,55.36666666666667
+OE00080,Third-Party Export Restriction,A05,,2025-08-17 15:08:00,2025-08-18 08:33:00,51.1,Medium,Export pipeline / terminal nomination cut by third party,17.416666666666668
+OE00081,Third-Party Export Restriction,A05,,2025-08-30 15:22:00,2025-09-03 00:21:00,39.6,Medium,Export pipeline / terminal nomination cut by third party,80.98333333333333
+OE00082,Third-Party Export Restriction,A05,,2026-02-22 04:53:00,2026-02-26 16:47:00,59.9,Medium,Export pipeline / terminal nomination cut by third party,107.9
+OE00083,Third-Party Export Restriction,A05,,2026-03-14 04:13:00,2026-03-18 06:17:00,20.2,Low,Export pipeline / terminal nomination cut by third party,98.06666666666666
+OE00084,Third-Party Export Restriction,A05,,2026-09-27 05:10:00,2026-09-30 23:55:00,32.9,Medium,Export pipeline / terminal nomination cut by third party,90.75
+OE00085,Weather / Flooding,A05,,2025-07-26 12:33:00,2025-07-27 06:57:00,78.7,High,Access or operations restricted by weather,18.4
+OE00086,Planned Turnaround,A05,,2026-03-17 00:00:00,2026-03-21 02:39:00,100.0,High,Planned facility turnaround / statutory inspection,98.65
+OE00087,Third-Party Export Restriction,A06,,2025-05-08 23:27:00,2025-05-11 12:50:00,52.2,Medium,Export pipeline / terminal nomination cut by third party,61.38333333333333
+OE00088,Third-Party Export Restriction,A06,,2025-05-11 13:00:00,2025-05-13 23:35:00,40.0,Medium,Export pipeline / terminal nomination cut by third party,58.583333333333336
+OE00089,Third-Party Export Restriction,A06,,2025-12-16 22:56:00,2025-12-20 21:19:00,39.2,Medium,Export pipeline / terminal nomination cut by third party,94.38333333333334
+OE00090,Third-Party Export Restriction,A06,,2026-01-23 23:44:00,2026-01-26 05:59:00,49.0,Medium,Export pipeline / terminal nomination cut by third party,54.25
+OE00091,Third-Party Export Restriction,A06,,2026-02-06 05:01:00,2026-02-10 14:51:00,45.5,Medium,Export pipeline / terminal nomination cut by third party,105.83333333333333
+OE00092,Third-Party Export Restriction,A06,,2026-03-28 03:01:00,2026-03-31 00:03:00,55.7,Medium,Export pipeline / terminal nomination cut by third party,69.03333333333333
+OE00093,Third-Party Export Restriction,A06,,2026-04-27 09:36:00,2026-04-28 19:21:00,46.7,Medium,Export pipeline / terminal nomination cut by third party,33.75
+OE00094,Third-Party Export Restriction,A06,,2026-05-09 08:02:00,2026-05-11 08:06:00,28.3,Low,Export pipeline / terminal nomination cut by third party,48.06666666666667
+OE00095,Third-Party Export Restriction,A06,,2026-10-21 01:05:00,2026-10-24 23:33:00,52.2,Medium,Export pipeline / terminal nomination cut by third party,94.46666666666667
+OE00096,Third-Party Export Restriction,A06,,2026-10-27 18:22:00,2026-10-28 20:02:00,57.2,Medium,Export pipeline / terminal nomination cut by third party,25.666666666666668
+OE00097,Weather / Flooding,A06,,2025-09-09 02:31:00,2025-09-09 23:08:00,53.3,Medium,Access or operations restricted by weather,20.616666666666667
+OE00098,Weather / Flooding,A06,,2026-07-25 11:00:00,2026-07-25 18:46:00,99.9,High,Access or operations restricted by weather,7.766666666666667
+OE00099,Weather / Flooding,A06,,2026-10-17 13:31:00,2026-10-18 14:20:00,54.8,Medium,Access or operations restricted by weather,24.816666666666666
+OE00100,Weather / Flooding,A06,,2026-10-26 01:32:00,2026-10-27 03:20:00,95.6,High,Access or operations restricted by weather,25.8
+OE00101,Planned Turnaround,A06,,2026-08-30 00:00:00,2026-09-04 15:02:00,100.0,High,Planned facility turnaround / statutory inspection,135.03333333333333
+OE00132,Well / Reservoir Intervention,A01,W002,2025-02-22 04:19:00,2025-02-24 14:39:00,100.0,High,Scale squeeze,58.333333333333336
+OE00133,Well / Reservoir Intervention,A01,W002,2025-12-14 14:46:00,2025-12-16 08:14:00,100.0,High,Wax removal,41.46666666666667
+OE00134,Well / Reservoir Intervention,A01,W002,2025-12-20 06:46:00,2025-12-23 17:47:00,100.0,High,Scale squeeze,83.01666666666667
+OE00135,Well / Reservoir Intervention,A01,W002,2026-05-14 05:52:00,2026-05-15 00:32:00,100.0,High,Sand clean-out,18.666666666666668
+OE00136,Well / Reservoir Intervention,A01,W002,2026-06-03 22:05:00,2026-06-06 12:58:00,100.0,High,Sand clean-out,62.88333333333333
+OE00137,Well / Reservoir Intervention,A01,W002,2026-06-15 11:13:00,2026-06-18 21:35:00,100.0,High,Wax removal,82.36666666666666
+OE00138,Well / Reservoir Intervention,A01,W002,2026-06-23 17:45:00,2026-06-27 16:12:00,100.0,High,Scale squeeze,94.45
+OE00139,Well / Reservoir Intervention,A01,W002,2026-09-22 07:09:00,2026-09-25 05:02:00,100.0,High,Scale squeeze,69.88333333333334
+OE00169,Well / Reservoir Intervention,A01,W003,2025-01-10 22:57:00,2025-01-11 19:46:00,100.0,High,Sand clean-out,20.816666666666666
+OE00170,Well / Reservoir Intervention,A01,W003,2025-08-24 17:40:00,2025-08-26 02:44:00,100.0,High,Scale squeeze,33.06666666666667
+OE00171,Well / Reservoir Intervention,A01,W003,2025-09-11 00:47:00,2025-09-12 19:49:00,100.0,High,Scale squeeze,43.03333333333333
+OE00172,Well / Reservoir Intervention,A01,W003,2025-11-06 19:22:00,2025-11-08 07:53:00,100.0,High,Scale squeeze,36.516666666666666
+OE00173,Well / Reservoir Intervention,A01,W003,2025-11-17 04:36:00,2025-11-18 20:35:00,100.0,High,Scale squeeze,39.983333333333334
+OE00174,Well / Reservoir Intervention,A01,W003,2026-02-23 09:40:00,2026-02-25 05:20:00,100.0,High,Sand clean-out,43.666666666666664
+OE00175,Well / Reservoir Intervention,A01,W003,2026-10-18 23:31:00,2026-10-20 17:49:00,100.0,High,Wax removal,42.3
+OE00176,Well / Reservoir Intervention,A01,W003,2026-10-20 21:51:00,2026-10-23 11:46:00,100.0,High,Wax removal,61.916666666666664
+OE00177,Well / Reservoir Intervention,A01,W003,2026-11-09 03:13:00,2026-11-12 07:31:00,100.0,High,Scale squeeze,76.3
+OE00212,Well / Reservoir Intervention,A01,W004,2025-03-22 13:15:00,2025-03-24 07:23:00,100.0,High,Re-perforation,42.13333333333333
+OE00255,Well / Reservoir Intervention,A01,W005,2025-11-08 11:58:00,2025-11-09 16:54:00,100.0,High,Re-perforation,28.933333333333334
+OE00311,Well / Reservoir Intervention,A02,W006,2024-12-21 10:24:00,2024-12-22 06:51:00,100.0,High,Wax removal,20.45
+OE00312,Well / Reservoir Intervention,A02,W006,2025-01-16 00:31:00,2025-01-19 14:35:00,100.0,High,Scale squeeze,86.06666666666666
+OE00313,Well / Reservoir Intervention,A02,W006,2025-11-30 11:23:00,2025-12-03 07:20:00,100.0,High,Re-perforation,67.95
+OE00314,Well / Reservoir Intervention,A02,W006,2026-04-05 13:44:00,2026-04-07 07:58:00,100.0,High,Scale squeeze,42.233333333333334
+OE00315,Well / Reservoir Intervention,A02,W006,2026-10-26 13:45:00,2026-10-27 17:54:00,100.0,High,Scale squeeze,28.15
+OE00350,Well / Reservoir Intervention,A02,W007,2025-02-23 23:17:00,2025-02-27 15:40:00,100.0,High,Re-perforation,88.38333333333334
+OE00351,Well / Reservoir Intervention,A02,W007,2025-04-24 17:11:00,2025-04-26 03:58:00,100.0,High,Scale squeeze,34.78333333333333
+OE00352,Well / Reservoir Intervention,A02,W007,2025-06-27 23:53:00,2025-06-30 04:09:00,100.0,High,Re-perforation,52.266666666666666
+OE00353,Well / Reservoir Intervention,A02,W007,2025-12-02 05:30:00,2025-12-06 04:46:00,100.0,High,Scale squeeze,95.26666666666667
+OE00354,Well / Reservoir Intervention,A02,W007,2026-03-21 22:20:00,2026-03-24 19:38:00,100.0,High,Wax removal,69.3
+OE00355,Well / Reservoir Intervention,A02,W007,2026-04-30 01:17:00,2026-05-02 06:11:00,100.0,High,Wax removal,52.9
+OE00397,Well / Reservoir Intervention,A02,W008,2025-01-31 04:54:00,2025-02-02 17:16:00,100.0,High,Scale squeeze,60.36666666666667
+OE00398,Well / Reservoir Intervention,A02,W008,2025-03-09 00:38:00,2025-03-10 10:54:00,100.0,High,Sand clean-out,34.266666666666666
+OE00399,Well / Reservoir Intervention,A02,W008,2026-06-06 18:05:00,2026-06-09 22:09:00,100.0,High,Sand clean-out,76.06666666666666
+OE00400,Well / Reservoir Intervention,A02,W008,2026-08-12 13:54:00,2026-08-15 08:23:00,100.0,High,Re-perforation,66.48333333333333
+OE00442,Well / Reservoir Intervention,A02,W009,2025-05-30 18:23:00,2025-05-31 16:00:00,100.0,High,Scale squeeze,21.616666666666667
+OE00443,Well / Reservoir Intervention,A02,W009,2026-04-18 06:56:00,2026-04-21 23:25:00,100.0,High,Sand clean-out,88.48333333333333
+OE00444,Well / Reservoir Intervention,A02,W009,2026-06-22 14:19:00,2026-06-24 02:59:00,100.0,High,Re-perforation,36.666666666666664
+OE00445,Well / Reservoir Intervention,A02,W009,2026-07-18 01:06:00,2026-07-20 04:24:00,100.0,High,Scale squeeze,51.3
+OE00446,Well / Reservoir Intervention,A02,W009,2026-10-14 22:43:00,2026-10-16 07:18:00,100.0,High,Scale squeeze,32.583333333333336
+OE00482,Well / Reservoir Intervention,A03,W010,2025-04-12 03:20:00,2025-04-16 00:04:00,100.0,High,Wax removal,92.73333333333333
+OE00483,Well / Reservoir Intervention,A03,W010,2025-07-21 01:49:00,2025-07-24 15:48:00,100.0,High,Re-perforation,85.98333333333333
+OE00484,Well / Reservoir Intervention,A03,W010,2025-10-01 00:58:00,2025-10-04 03:31:00,100.0,High,Wax removal,74.55
+OE00485,Well / Reservoir Intervention,A03,W010,2025-11-28 18:31:00,2025-12-01 14:05:00,100.0,High,Wax removal,67.56666666666666
+OE00486,Well / Reservoir Intervention,A03,W010,2026-09-22 22:33:00,2026-09-24 16:26:00,100.0,High,Scale squeeze,41.88333333333333
+OE00523,Well / Reservoir Intervention,A03,W011,2025-01-30 08:58:00,2025-02-01 22:50:00,100.0,High,Sand clean-out,61.86666666666667
+OE00524,Well / Reservoir Intervention,A03,W011,2025-08-29 09:36:00,2025-08-30 05:12:00,100.0,High,Scale squeeze,19.6
+OE00525,Well / Reservoir Intervention,A03,W011,2025-09-20 02:41:00,2025-09-23 03:44:00,100.0,High,Wax removal,73.05
+OE00526,Well / Reservoir Intervention,A03,W011,2026-09-13 20:57:00,2026-09-17 07:07:00,100.0,High,Sand clean-out,82.16666666666667
+OE00563,Well / Reservoir Intervention,A03,W012,2025-03-20 10:20:00,2025-03-21 00:09:00,100.0,High,Sand clean-out,13.816666666666666
+OE00564,Well / Reservoir Intervention,A03,W012,2025-05-08 05:25:00,2025-05-11 12:49:00,100.0,High,Wax removal,79.4
+OE00565,Well / Reservoir Intervention,A03,W012,2026-02-10 04:17:00,2026-02-13 10:42:00,100.0,High,Scale squeeze,78.41666666666667
+OE00566,Well / Reservoir Intervention,A03,W012,2026-09-22 18:16:00,2026-09-25 13:34:00,100.0,High,Scale squeeze,67.3
+OE00590,Well / Reservoir Intervention,A03,W013,2025-05-20 01:09:00,2025-05-21 19:04:00,100.0,High,Sand clean-out,41.916666666666664
+OE00591,Well / Reservoir Intervention,A03,W013,2025-07-28 21:35:00,2025-07-31 04:16:00,100.0,High,Scale squeeze,54.68333333333333
+OE00592,Well / Reservoir Intervention,A03,W013,2025-10-06 08:33:00,2025-10-07 07:17:00,100.0,High,Re-perforation,22.733333333333334
+OE00593,Well / Reservoir Intervention,A03,W013,2025-11-13 19:38:00,2025-11-16 01:05:00,100.0,High,Scale squeeze,53.45
+OE00629,Well / Reservoir Intervention,A04,W014,2026-04-05 09:56:00,2026-04-09 05:24:00,100.0,High,Wax removal,91.46666666666667
+OE00630,Well / Reservoir Intervention,A04,W014,2026-10-07 16:17:00,2026-10-11 09:05:00,100.0,High,Wax removal,88.8
+OE00684,Well / Reservoir Intervention,A04,W015,2025-01-11 20:20:00,2025-01-13 00:45:00,100.0,High,Sand clean-out,28.416666666666668
+OE00685,Well / Reservoir Intervention,A04,W015,2026-03-01 10:19:00,2026-03-03 02:07:00,100.0,High,Re-perforation,39.8
+OE00686,Well / Reservoir Intervention,A04,W015,2026-03-21 06:16:00,2026-03-23 05:04:00,100.0,High,Re-perforation,46.8
+OE00735,Well / Reservoir Intervention,A04,W016,2025-01-13 21:03:00,2025-01-16 00:12:00,100.0,High,Re-perforation,51.15
+OE00736,Well / Reservoir Intervention,A04,W016,2025-07-27 11:35:00,2025-07-29 20:25:00,100.0,High,Wax removal,56.833333333333336
+OE00737,Well / Reservoir Intervention,A04,W016,2026-02-05 09:24:00,2026-02-06 21:26:00,100.0,High,Scale squeeze,36.03333333333333
+OE00778,Well / Reservoir Intervention,A04,W017,2025-05-24 07:49:00,2025-05-26 05:16:00,100.0,High,Sand clean-out,45.45
+OE00779,Well / Reservoir Intervention,A04,W017,2025-09-10 01:24:00,2025-09-12 23:11:00,100.0,High,Re-perforation,69.78333333333333
+OE00834,Well / Reservoir Intervention,A05,W018,2025-02-01 00:48:00,2025-02-02 19:26:00,100.0,High,Sand clean-out,42.63333333333333
+OE00835,Well / Reservoir Intervention,A05,W018,2025-11-17 15:23:00,2025-11-18 22:46:00,100.0,High,Sand clean-out,31.383333333333333
+OE00836,Well / Reservoir Intervention,A05,W018,2026-01-28 16:16:00,2026-01-30 22:29:00,100.0,High,Sand clean-out,54.21666666666667
+OE00871,Well / Reservoir Intervention,A05,W019,2024-12-29 13:57:00,2025-01-02 07:24:00,100.0,High,Wax removal,89.45
+OE00872,Well / Reservoir Intervention,A05,W019,2025-11-17 23:23:00,2025-11-19 03:18:00,100.0,High,Re-perforation,27.916666666666668
+OE00873,Well / Reservoir Intervention,A05,W019,2026-04-02 11:08:00,2026-04-05 03:35:00,100.0,High,Scale squeeze,64.45
+OE00874,Well / Reservoir Intervention,A05,W019,2026-09-23 11:59:00,2026-09-26 03:38:00,100.0,High,Sand clean-out,63.65
+OE00912,Well / Reservoir Intervention,A05,W020,2025-05-13 17:43:00,2025-05-16 11:14:00,100.0,High,Scale squeeze,65.51666666666667
+OE00913,Well / Reservoir Intervention,A05,W020,2025-08-05 10:17:00,2025-08-07 02:42:00,100.0,High,Wax removal,40.416666666666664
+OE00914,Well / Reservoir Intervention,A05,W020,2026-01-20 21:40:00,2026-01-24 16:57:00,100.0,High,Scale squeeze,91.28333333333333
+OE00915,Well / Reservoir Intervention,A05,W020,2026-03-25 20:24:00,2026-03-28 13:55:00,100.0,High,Re-perforation,65.51666666666667
+OE00969,Well / Reservoir Intervention,A05,W021,2025-02-23 07:30:00,2025-02-26 20:54:00,100.0,High,Re-perforation,85.4
+OE00970,Well / Reservoir Intervention,A05,W021,2025-04-25 20:10:00,2025-04-28 00:01:00,100.0,High,Re-perforation,51.85
+OE00971,Well / Reservoir Intervention,A05,W021,2026-11-21 07:51:00,2026-11-23 05:44:00,100.0,High,Scale squeeze,45.88333333333333
+OE01021,Well / Reservoir Intervention,A06,W022,2025-02-20 00:11:00,2025-02-23 13:51:00,100.0,High,Wax removal,85.66666666666667
+OE01022,Well / Reservoir Intervention,A06,W022,2025-08-03 08:12:00,2025-08-04 05:55:00,100.0,High,Scale squeeze,21.716666666666665
+OE01023,Well / Reservoir Intervention,A06,W022,2025-09-18 23:00:00,2025-09-22 07:29:00,100.0,High,Wax removal,80.48333333333333
+OE01024,Well / Reservoir Intervention,A06,W022,2025-11-06 00:52:00,2025-11-09 18:26:00,100.0,High,Wax removal,89.56666666666666
+OE01069,Well / Reservoir Intervention,A06,W023,2025-01-05 11:54:00,2025-01-09 04:46:00,100.0,High,Scale squeeze,88.86666666666666
+OE01070,Well / Reservoir Intervention,A06,W023,2025-07-17 22:19:00,2025-07-21 03:35:00,100.0,High,Sand clean-out,77.26666666666667
+OE01071,Well / Reservoir Intervention,A06,W023,2026-10-28 20:22:00,2026-10-29 14:44:00,100.0,High,Wax removal,18.366666666666667
+OE01112,Well / Reservoir Intervention,A06,W024,2025-04-16 15:39:00,2025-04-18 07:03:00,100.0,High,Re-perforation,39.4
+OE01113,Well / Reservoir Intervention,A06,W024,2026-11-14 17:21:00,2026-11-18 15:02:00,100.0,High,Sand clean-out,93.68333333333334

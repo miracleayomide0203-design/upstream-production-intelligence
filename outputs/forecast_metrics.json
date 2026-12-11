@@ -1,0 +1,208 @@
+{
+  "horizon_days": 28,
+  "origins": [
+    "2026-05-03",
+    "2026-05-10",
+    "2026-05-17",
+    "2026-05-24",
+    "2026-05-31",
+    "2026-06-07",
+    "2026-06-14",
+    "2026-06-21",
+    "2026-06-28",
+    "2026-07-05",
+    "2026-07-12",
+    "2026-07-19",
+    "2026-07-26",
+    "2026-08-02",
+    "2026-08-09",
+    "2026-08-16",
+    "2026-08-23",
+    "2026-08-30",
+    "2026-09-06",
+    "2026-09-13",
+    "2026-09-20",
+    "2026-09-27",
+    "2026-10-04",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-10-25",
+    "2026-11-01"
+  ],
+  "metrics": [
+    {
+      "series": "Company",
+      "model": "Decline x uptime",
+      "n_forecasts": 756,
+      "MAE": 1409.1609815856289,
+      "RMSE": 1947.510520826854,
+      "MAPE": 6.912855519334814,
+      "naive7_MAE": 1553.9176681783824,
+      "MAE_skill_vs_naive7_pct": 9.31559564300779
+    },
+    {
+      "series": "Company",
+      "model": "Naive (7-day mean)",
+      "n_forecasts": 756,
+      "MAE": 1553.9176681783824,
+      "RMSE": 2104.0488937784316,
+      "MAPE": 7.480020987339139,
+      "naive7_MAE": 1553.9176681783824,
+      "MAE_skill_vs_naive7_pct": 0.0
+    },
+    {
+      "series": "Company",
+      "model": "Naive (last value)",
+      "n_forecasts": 756,
+      "MAE": 1707.983068783069,
+      "RMSE": 2295.141155204798,
+      "MAPE": 8.223348387959511,
+      "naive7_MAE": 1553.9176681783824,
+      "MAE_skill_vs_naive7_pct": -9.914643726607064
+    },
+    {
+      "series": "F01",
+      "model": "Decline x uptime",
+      "n_forecasts": 756,
+      "MAE": 914.2922240599127,
+      "RMSE": 1315.1337385592622,
+      "MAPE": 15.300623149019646,
+      "naive7_MAE": 1111.8882842025698,
+      "MAE_skill_vs_naive7_pct": 17.77121523358529
+    },
+    {
+      "series": "F01",
+      "model": "Naive (7-day mean)",
+      "n_forecasts": 756,
+      "MAE": 1111.8882842025698,
+      "RMSE": 1539.91333947203,
+      "MAPE": 17.342175648355212,
+      "naive7_MAE": 1111.8882842025698,
+      "MAE_skill_vs_naive7_pct": 0.0
+    },
+    {
+      "series": "F01",
+      "model": "Naive (last value)",
+      "n_forecasts": 756,
+      "MAE": 1114.416798941799,
+      "RMSE": 1579.2623770489088,
+      "MAPE": 17.50307313192486,
+      "naive7_MAE": 1111.8882842025698,
+      "MAE_skill_vs_naive7_pct": -0.2274072652040493
+    },
+    {
+      "series": "F02",
+      "model": "Decline x uptime",
+      "n_forecasts": 756,
+      "MAE": 746.9897608172715,
+      "RMSE": 1265.5369059092432,
+      "MAPE": 14.521759137587306,
+      "naive7_MAE": 868.3684807256236,
+      "MAE_skill_vs_naive7_pct": 13.977789682891984
+    },
+    {
+      "series": "F02",
+      "model": "Naive (7-day mean)",
+      "n_forecasts": 756,
+      "MAE": 868.3684807256236,
+      "RMSE": 1315.0995583114518,
+      "MAPE": 15.204592197036416,
+      "naive7_MAE": 868.3684807256236,
+      "MAE_skill_vs_naive7_pct": 0.0
+    },
+    {
+      "series": "F02",
+      "model": "Naive (last value)",
+      "n_forecasts": 756,
+      "MAE": 1027.479365079365,
+      "RMSE": 1510.0284748554704,
+      "MAPE": 17.5989238308179,
+      "naive7_MAE": 868.3684807256236,
+      "MAE_skill_vs_naive7_pct": -18.322968634327385
+    },
+    {
+      "series": "F03",
+      "model": "Decline x uptime",
+      "n_forecasts": 756,
+      "MAE": 288.2479439760881,
+      "RMSE": 482.53535649265217,
+      "MAPE": 6.887576608459545,
+      "naive7_MAE": 292.9422146636433,
+      "MAE_skill_vs_naive7_pct": 1.6024562021370592
+    },
+    {
+      "series": "F03",
+      "model": "Naive (7-day mean)",
+      "n_forecasts": 756,
+      "MAE": 292.9422146636433,
+      "RMSE": 467.66335681557536,
+      "MAPE": 6.914355296666463,
+      "naive7_MAE": 292.9422146636433,
+      "MAE_skill_vs_naive7_pct": 0.0
+    },
+    {
+      "series": "F03",
+      "model": "Naive (last value)",
+      "n_forecasts": 756,
+      "MAE": 360.8251322751322,
+      "RMSE": 550.6774502672179,
+      "MAPE": 8.218098749083026,
+      "naive7_MAE": 292.9422146636433,
+      "MAE_skill_vs_naive7_pct": -23.172801396832533
+    },
+    {
+      "series": "F04",
+      "model": "Decline x uptime",
+      "n_forecasts": 756,
+      "MAE": 260.40560477710363,
+      "RMSE": 502.2186245190556,
+      "MAPE": NaN,
+      "naive7_MAE": 329.27243008314434,
+      "MAE_skill_vs_naive7_pct": 20.91484710355228
+    },
+    {
+      "series": "F04",
+      "model": "Naive (7-day mean)",
+      "n_forecasts": 756,
+      "MAE": 329.27243008314434,
+      "RMSE": 593.1773260038132,
+      "MAPE": NaN,
+      "naive7_MAE": 329.27243008314434,
+      "MAE_skill_vs_naive7_pct": 0.0
+    },
+    {
+      "series": "F04",
+      "model": "Naive (last value)",
+      "n_forecasts": 756,
+      "MAE": 332.21097883597884,
+      "RMSE": 634.7253090821399,
+      "MAPE": NaN,
+      "naive7_MAE": 329.27243008314434,
+      "MAE_skill_vs_naive7_pct": -0.8924369258891396
+    }
+  ],
+  "best": [
+    {
+      "series": "Company",
+      "best_model": "Decline x uptime"
+    },
+    {
+      "series": "F01",
+      "best_model": "Decline x uptime"
+    },
+    {
+      "series": "F02",
+      "best_model": "Decline x uptime"
+    },
+    {
+      "series": "F03",
+      "best_model": "Decline x uptime"
+    },
+    {
+      "series": "F04",
+      "best_model": "Decline x uptime"
+    }
+  ],
+  "company_next_28d_bopd": 20964.715342517,
+  "company_last_28d_bopd": 21662.537500000002
+}

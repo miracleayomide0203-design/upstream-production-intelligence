@@ -1,0 +1,11 @@
+equipment_class,n_intervals,n_failures,beta,beta_p05,beta_p95,eta_days,pattern
+Control System,10,6,,,,,Too few observed failures (<8) for a stable fit
+Crude Export Pump,30,19,1.460367964108087,1.0641865704028086,2.0508522818652932,305.4386721047982,Wear-out (beta>1): time-based PM can help
+ESP,19,12,2.231418792147997,1.5046924710803615,4.332856330555468,281.40046742011333,Wear-out (beta>1): time-based PM can help
+Gas Compressor,40,35,1.217136342401013,1.0136671623633158,1.514930195238576,117.99396104376535,Wear-out (beta>1): time-based PM can help
+Gas Lift System,10,4,,,,,Too few observed failures (<8) for a stable fit
+Power Generator,48,36,1.0822929347695176,0.9116850684367936,1.3690350840726873,176.52106556759713,Random / inconclusive: favour condition monitoring
+Production Separator,15,6,,,,,Too few observed failures (<8) for a stable fit
+Rod Pump Unit,14,10,0.692660519560489,0.4975906678358241,1.223603773985025,244.35045025910915,Random / inconclusive: favour condition monitoring
+Water Injection Pump,15,9,1.395408647285693,1.0248138000106373,2.3949109231365946,286.9520625883048,Wear-out (beta>1): time-based PM can help
+Wellhead & Choke,30,9,0.8928782349855214,0.609374949333833,1.5329831570204144,892.3467224221498,Random / inconclusive: favour condition monitoring

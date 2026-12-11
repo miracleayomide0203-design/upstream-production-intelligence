@@ -1,0 +1,5 @@
+field_id,field_name,environment,basin,discovery_year,working_interest
+F01,Aurora,Onshore,Kestrel Basin North,1987,0.6
+F02,Boreal,Swamp,Kestrel Basin Central,1994,0.55
+F03,Cobalt,Shallow Offshore,Kestrel Shelf,2009,0.45
+F04,Dunmore,Onshore,Kestrel Basin South,2001,1.0

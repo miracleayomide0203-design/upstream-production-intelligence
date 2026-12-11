@@ -1,0 +1,685 @@
+event_id,equipment_id,asset_id,well_id,start_ts,end_ts,downtime_type,event_category,failure_mode
+DT00001,EQ0061,A03,,2024-12-06 08:35:00,2024-12-04 19:58:00,Unplanned,Equipment Failure,Bearing failure
+DT00002,EQ0076,A04,,2024-12-10 10:45:00,2024-12-10 23:43:00,Unplanned,Equipment Failure,Internal fouling
+DT00003,EQ0095,A06,,2024-12-15 14:03:00,2024-12-16 03:40:00,Unplanned,Equipment Failure,Impeller wear
+DT00004,EQ0029,A04,W016,2024-12-18 18:56:00,2024-12-19 14:33:00,Unplanned,Equipment Failure,Injection line restriction
+DT00005,EQ0072,A04,,2024-12-21 04:27:00,2024-12-22 21:08:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00006,EQ0041,A06,W023,2024-12-21 04:38:00,2024-12-23 00:20:00,Unplanned,Equipment Failure,Gearbox failure
+DT00007,EQ0079,A04,,2024-12-30 20:24:00,2025-01-01 14:32:00,Unplanned,Equipment Failure,Bearing failure
+DT00008,EQ0098,A06,,2024-12-31 02:10:00,2024-12-31 15:49:00,Unplanned,Equipment Failure,Spurious trip
+DT00009,EQ0081,A05,,2024-12-31 14:47:00,2025-01-01 16:19:00,Unplanned,Equipment Failure,Valve failure
+DT00010,EQ0026,A04,W014,2024-12-31 19:37:00,2025-01-02 01:59:00,Unplanned,Equipment Failure,Valve seal leak
+DT00011,EQ0014,A02,W008,2025-01-05 00:34:00,2025-01-05 16:56:00,Unplanned,Equipment Failure,Rod string parted
+DT00012,EQ0010,A02,W006,2025-01-10 22:56:00,2025-01-22 21:04:00,Unplanned,Equipment Failure,Cable / penetrator failure
+DT00013,EQ0061,A03,,2025-01-13 22:57:00,2025-01-14 16:01:00,Unplanned,Equipment Failure,Valve failure
+DT00014,EQ0098,A06,,2025-01-16 07:48:00,2025-01-16 09:10:00,Unplanned,Equipment Failure,Sensor failure
+DT00015,EQ0088,A05,,2025-01-18 07:17:00,2025-01-19 03:55:00,Unplanned,Equipment Failure,Starter failure
+DT00016,EQ0012,A02,W007,2025-01-18 20:22:00,,Unplanned,Equipment Failure,Gas lock
+DT00017,EQ0005,A01,W003,2025-01-20 00:51:00,2025-01-28 10:54:00,Unplanned,Equipment Failure,Gas lock
+DT00018,EQ0066,A03,,2025-01-26 04:34:00,2025-01-26 10:29:00,Unplanned,Equipment Failure,Internal fouling
+DT00019,EQ0071,A04,,2025-01-28 22:07:00,2025-01-29 20:27:00,Unplanned,Equipment Failure,Bearing failure
+DT00020,EQ0031,A04,W017,2025-02-01 00:10:00,2025-02-01 13:23:00,Unplanned,Equipment Failure,Valve stuck open
+DT00021,EQ0092,A06,,2025-02-02 03:30:00,2025-02-02 12:00:00,Unplanned,Equipment Failure,Bearing failure
+DT00022,EQ0082,A05,,2025-02-04 16:33:00,2025-02-05 12:58:00,Unplanned,Equipment Failure,Lube oil system
+DT00023,EQ0090,A05,,2025-02-12 23:19:00,2025-02-13 00:12:00,Unplanned,Equipment Failure,Spurious trip
+DT00024,EQ0051,A01,,2025-02-15 15:09:00,2025-02-17 05:37:00,Unplanned,Equipment Failure,Cavitation damage
+DT00025,EQ0048,A01,,2025-02-18 09:49:00,2025-02-19 01:17:00,Unplanned,Equipment Failure,Relief valve lift
+DT00026,EQ0081,A05,,2025-02-22 09:21:00,2025-02-25 07:10:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00027,EQ0059,A02,,2025-03-04 00:45:00,2025-03-02 23:51:00,Unplanned,Equipment Failure,Bearing failure
+DT00028,EQ0032,A04,W017,2025-03-06 08:37:00,2025-03-06 18:19:00,Unplanned,Equipment Failure,Actuator failure
+DT00029,EQ0064,A03,,2025-03-07 03:52:00,2025-03-08 12:36:00,Unplanned,Equipment Failure,Bearing failure
+DT00030,EQ0078,A04,,2025-03-07 05:12:00,2025-03-07 16:35:00,Unplanned,Equipment Failure,Starter failure
+DT00031,EQ0072,A04,,2025-03-10 02:03:00,2025-03-14 11:12:00,Unplanned,Equipment Failure,High vibration trip
+DT00032,EQ0026,A04,W014,2025-03-11 12:53:00,2025-03-12 06:54:00,Unplanned,Equipment Failure,Valve seal leak
+DT00033,EQ0005,A01,W003,2025-03-14 15:29:00,2025-03-23 17:53:00,Unplanned,Equipment Failure,Motor burnout
+DT00034,EQ0076,A04,,2025-03-17 12:17:00,2025-03-18 06:45:00,Unplanned,Equipment Failure,Internal fouling
+DT00035,EQ0032,A04,W017,2025-03-24 21:11:00,2025-03-25 01:50:00,Unplanned,Equipment Failure,Actuator failure
+DT00036,EQ0067,A03,,2025-04-04 20:08:00,2025-04-05 21:51:00,Unplanned,Equipment Failure,Coupling failure
+DT00037,EQ0073,A04,,2025-04-05 10:00:00,2025-04-05 20:52:00,Unplanned,Equipment Failure,Internal fouling
+DT00038,EQ0043,A06,W024,2025-04-06 14:33:00,2025-04-08 21:25:00,Unplanned,Equipment Failure,Gearbox failure
+DT00039,EQ0047,A01,,2025-04-09 08:31:00,2025-04-09 19:13:00,Unplanned,Equipment Failure,Starter failure
+DT00040,EQ0015,A02,W008,2025-04-17 12:39:00,2025-04-17 19:50:00,Unplanned,Equipment Failure,Choke erosion
+DT00041,EQ0085,A05,,2025-04-20 11:02:00,2025-04-21 04:10:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00042,EQ0043,A06,W024,2025-04-24 14:57:00,2025-04-25 22:24:00,Unplanned,Equipment Failure,Gearbox failure
+DT00043,EQ0075,A04,,2025-04-24 15:05:00,2025-04-24 23:35:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00044,EQ0088,A05,,2025-05-01 14:13:00,2025-05-02 07:10:00,Unplanned,Equipment Failure,Fuel system fault
+DT00045,EQ0028,A04,W015,2025-05-11 21:37:00,2025-05-12 19:28:00,Unplanned,Equipment Failure,Valve seal leak
+DT00046,EQ0074,A04,,2025-05-22 17:06:00,2025-05-23 08:11:00,Unplanned,Equipment Failure,Bearing failure
+DT00047,EQ0014,A02,W008,2025-05-24 22:06:00,2025-05-26 12:56:00,Unplanned,Equipment Failure,Rod string parted
+DT00048,EQ0084,A05,,2025-05-29 17:22:00,2025-05-30 11:55:00,Unplanned,Equipment Failure,Bearing failure
+DT00049,EQ0068,A03,,2025-05-29 19:00:00,2025-05-30 06:02:00,Unplanned,Equipment Failure,Governor fault
+DT00050,EQ0018,A03,W010,2025-06-02 12:48:00,2025-06-03 04:03:00,Unplanned,Equipment Failure,Valve stuck open
+DT00051,EQ0014,A02,W008,2025-06-07 13:34:00,2025-06-08 04:19:00,Unplanned,Equipment Failure,Pump stuck (sand)
+DT00052,EQ0014,A02,W008,2025-06-10 01:26:00,2025-06-11 21:39:00,Unplanned,Equipment Failure,Pump stuck (sand)
+DT00053,EQ0071,A04,,2025-06-16 23:53:00,2025-06-18 12:57:00,Unplanned,Equipment Failure,Lube oil system
+DT00054,EQ0062,A03,,2025-06-21 05:46:00,2025-06-24 16:49:00,Unplanned,Equipment Failure,Valve failure
+DT00055,EQ0014,A02,W008,2025-07-01 05:39:00,2025-07-01 18:23:00,Unplanned,Equipment Failure,Pump stuck (sand)
+DT00056,EQ0084,A05,,2025-07-03 05:39:00,2025-07-04 10:45:00,Unplanned,Equipment Failure,Impeller wear
+DT00057,EQ0017,A02,W009,2025-07-04 06:11:00,2025-07-05 04:18:00,Unplanned,Equipment Failure,Actuator failure
+DT00058,EQ0087,A05,,2025-07-07 05:08:00,2025-07-08 15:39:00,Unplanned,Equipment Failure,Coupling failure
+DT00059,EQ0083,A05,,2025-07-08 08:09:00,2025-07-08 23:15:00,Unplanned,Equipment Failure,Level control failure
+DT00060,EQ0050,A01,,2025-07-08 12:38:00,2025-07-09 03:39:00,Unplanned,Equipment Failure,Starter failure
+DT00061,EQ0022,A03,W012,2025-07-09 17:41:00,2025-07-10 09:50:00,Unplanned,Equipment Failure,Injection line restriction
+DT00062,EQ0004,A01,W002,2025-07-10 03:53:00,2025-07-10 08:13:00,Unplanned,Equipment Failure,Choke erosion
+DT00063,EQ0081,A05,,2025-07-12 18:56:00,2025-07-13 05:32:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00064,EQ0068,A03,,2025-07-13 15:21:00,2025-07-14 05:35:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00065,EQ0050,A01,,2025-07-13 23:33:00,2025-07-14 17:34:00,Unplanned,Equipment Failure,Fuel system fault
+DT00066,EQ0093,A06,,2025-07-19 08:14:00,2025-07-19 19:11:00,Unplanned,Equipment Failure,Fuel system fault
+DT00067,EQ0019,A03,W010,2025-07-20 13:23:00,2025-07-21 12:08:00,Unplanned,Equipment Failure,Choke erosion
+DT00068,EQ0080,A04,,2025-07-30 04:13:00,,Unplanned,Equipment Failure,Sensor failure
+DT00069,EQ0064,A03,,2025-08-01 04:04:00,,Unplanned,Equipment Failure,Impeller wear
+DT00070,EQ0016,A02,W009,2025-08-04 08:18:00,2025-08-06 01:49:00,Unplanned,Equipment Failure,Gearbox failure
+DT00071,EQ0044,A06,W024,2025-08-06 00:35:00,2025-08-06 11:56:00,Unplanned,Equipment Failure,Valve seal leak
+DT00072,EQ0055,A02,,2025-08-06 08:03:00,2025-08-06 19:29:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00073,EQ0049,A01,,2025-08-07 16:13:00,2025-08-09 02:50:00,Unplanned,Equipment Failure,Bearing failure
+DT00074,EQ0074,A04,,2025-08-11 21:00:00,2025-08-12 13:06:00,Unplanned,Equipment Failure,Impeller wear
+DT00075,EQ0040,A06,W022,2025-08-12 18:25:00,2025-08-13 06:34:00,Unplanned,Equipment Failure,Actuator failure
+DT00076,EQ0061,A03,,2025-08-14 18:47:00,2025-08-15 15:48:00,Unplanned,Equipment Failure,Lube oil system
+DT00077,EQ0071,A04,,2025-08-15 14:38:00,2025-08-17 12:27:00,Unplanned,Equipment Failure,Valve failure
+DT00078,EQ0075,A04,,2025-08-16 23:56:00,2025-08-18 00:33:00,Unplanned,Equipment Failure,Governor fault
+DT00079,EQ0031,A04,W017,2025-08-18 00:45:00,2025-08-19 00:02:00,Unplanned,Equipment Failure,Valve stuck open
+DT00080,EQ0097,A06,,2025-08-19 10:15:00,2025-08-19 21:30:00,Unplanned,Equipment Failure,Cavitation damage
+DT00081,EQ0030,A04,W016,2025-08-20 21:44:00,2025-08-21 16:25:00,Unplanned,Equipment Failure,Valve seal leak
+DT00082,EQ0084,A05,,2025-08-31 02:23:00,2025-09-01 10:56:00,Unplanned,Equipment Failure,Impeller wear
+DT00083,EQ0046,A01,,2025-09-01 02:36:00,2025-09-01 12:08:00,Unplanned,Equipment Failure,Bearing failure
+DT00084,EQ0039,A06,W022,2025-09-01 07:16:00,2025-09-07 17:03:00,Unplanned,Equipment Failure,Motor burnout
+DT00085,EQ0080,A04,,2025-09-01 10:49:00,2025-09-01 12:00:00,Unplanned,Equipment Failure,Spurious trip
+DT00086,EQ0070,A03,,2025-09-03 07:45:00,2025-09-03 00:23:00,Unplanned,Equipment Failure,PLC fault
+DT00087,EQ0061,A03,,2025-09-08 07:37:00,2025-09-09 08:08:00,Unplanned,Equipment Failure,High vibration trip
+DT00088,EQ0096,A06,,2025-09-12 23:18:00,2025-09-13 14:01:00,Unplanned,Equipment Failure,Governor fault
+DT00089,EQ0065,A03,,2025-09-15 16:12:00,2025-09-16 09:07:00,Unplanned,Equipment Failure,Fuel system fault
+DT00090,EQ0001,A01,W001,2025-09-16 02:41:00,2025-09-18 23:49:00,Unplanned,Equipment Failure,Motor burnout
+DT00091,EQ0014,A02,W008,2025-09-18 05:40:00,2025-09-18 23:18:00,Unplanned,Equipment Failure,Stuffing box leak
+DT00092,EQ0082,A05,,2025-09-23 09:21:00,2025-09-24 05:26:00,Unplanned,Equipment Failure,Valve failure
+DT00093,EQ0068,A03,,2025-09-25 13:34:00,2025-09-25 22:09:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00094,EQ0080,A04,,2025-09-25 19:17:00,2025-09-25 23:36:00,Unplanned,Equipment Failure,PLC fault
+DT00095,EQ0080,A04,,2025-09-26 10:30:00,2025-09-26 12:58:00,Unplanned,Equipment Failure,Sensor failure
+DT00096,EQ0050,A01,,2025-10-01 22:17:00,2025-10-02 03:46:00,Unplanned,Equipment Failure,Fuel system fault
+DT00097,EQ0043,A06,W024,2025-10-08 22:19:00,2025-10-10 05:07:00,Unplanned,Equipment Failure,Pump stuck (sand)
+DT00098,EQ0007,A01,W004,2025-10-11 16:10:00,2025-10-20 20:20:00,Unplanned,Equipment Failure,Gas lock
+DT00099,EQ0049,A01,,2025-10-21 17:43:00,2025-10-22 23:50:00,Unplanned,Equipment Failure,Coupling failure
+DT00100,EQ0054,A02,,2025-10-23 06:49:00,2025-10-24 05:01:00,Unplanned,Equipment Failure,Coupling failure
+DT00101,EQ0061,A03,,2025-10-31 15:05:00,2025-11-02 15:31:00,Unplanned,Equipment Failure,Lube oil system
+DT00102,EQ0072,A04,,2025-11-02 04:03:00,2025-11-02 11:21:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00103,EQ0095,A06,,2025-11-02 07:43:00,2025-11-02 22:26:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00104,EQ0059,A02,,2025-11-02 22:38:00,2025-11-04 01:21:00,Unplanned,Equipment Failure,Cavitation damage
+DT00105,EQ0098,A06,,2025-11-06 18:41:00,2025-11-06 22:06:00,Unplanned,Equipment Failure,Network / comms failure
+DT00106,EQ0097,A06,,2025-11-11 05:06:00,2025-11-09 23:24:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00107,EQ0036,A05,W020,2025-11-13 13:05:00,2025-11-13 23:26:00,Unplanned,Equipment Failure,Actuator failure
+DT00108,EQ0087,A05,,2025-11-15 13:07:00,2025-11-17 07:14:00,Unplanned,Equipment Failure,Bearing failure
+DT00109,EQ0062,A03,,2025-11-20 03:31:00,2025-11-24 21:35:00,Unplanned,Equipment Failure,Lube oil system
+DT00110,EQ0081,A05,,2025-11-24 18:15:00,2025-11-27 03:07:00,Unplanned,Equipment Failure,Bearing failure
+DT00111,EQ0088,A05,,2025-11-26 07:07:00,2025-11-26 17:23:00,Unplanned,Equipment Failure,Starter failure
+DT00112,EQ0088,A05,,2025-11-28 15:36:00,2025-11-29 21:20:00,Unplanned,Equipment Failure,Starter failure
+DT00113,EQ0053,A02,,2025-11-29 18:43:00,2025-11-30 06:56:00,Unplanned,Equipment Failure,Level control failure
+DT00114,EQ0026,A04,W014,2025-12-02 05:12:00,2025-12-03 08:29:00,Unplanned,Equipment Failure,Actuator failure
+DT00115,EQ0071,A04,,2025-12-02 19:49:00,2025-12-03 15:36:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00116,EQ0067,A03,,2025-12-04 00:24:00,2025-12-04 20:12:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00117,EQ0097,A06,,2025-12-05 08:59:00,2025-12-06 03:05:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00118,EQ0003,A01,W002,2025-12-06 17:30:00,2025-12-11 20:58:00,Unplanned,Equipment Failure,Cable / penetrator failure
+DT00119,EQ0051,A01,,2025-12-12 03:19:00,2025-12-13 00:35:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00120,EQ0085,A05,,2025-12-16 03:19:00,2025-12-17 02:20:00,Unplanned,Equipment Failure,Starter failure
+DT00121,EQ0057,A02,,2025-12-23 20:21:00,2025-12-24 21:13:00,Unplanned,Equipment Failure,Impeller wear
+DT00122,EQ0014,A02,W008,2025-12-26 15:02:00,2025-12-27 14:07:00,Unplanned,Equipment Failure,Gearbox failure
+DT00123,EQ0010,A02,W006,2025-12-27 05:06:00,2026-01-04 09:52:00,Unplanned,Equipment Failure,Gas lock
+DT00124,EQ0072,A04,,2025-12-30 07:04:00,2026-01-02 13:58:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00125,EQ0080,A04,,2025-12-31 06:06:00,2025-12-31 10:10:00,Unplanned,Equipment Failure,Sensor failure
+DT00126,EQ0081,A05,,2026-01-03 00:42:00,2026-01-03 16:21:00,Unplanned,Equipment Failure,Bearing failure
+DT00127,EQ0058,A02,,2026-01-10 06:13:00,2026-01-10 15:43:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00128,EQ0072,A04,,2026-01-10 22:53:00,2026-01-12 05:27:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00129,EQ0064,A03,,2026-01-15 16:37:00,2026-01-16 16:06:00,Unplanned,Equipment Failure,Coupling failure
+DT00130,EQ0058,A02,,2026-01-25 10:11:00,2026-01-25 13:59:00,Unplanned,Equipment Failure,Starter failure
+DT00131,EQ0012,A02,W007,2026-01-26 14:51:00,2026-01-29 18:16:00,Unplanned,Equipment Failure,Seal section failure
+DT00132,EQ0091,A06,,2026-01-29 00:40:00,,Unplanned,Equipment Failure,Level control failure
+DT00133,EQ0055,A02,,2026-01-29 06:13:00,2026-01-29 17:48:00,Unplanned,Equipment Failure,Fuel system fault
+DT00134,EQ0091,A06,,2026-02-06 12:49:00,2026-02-07 03:26:00,Unplanned,Equipment Failure,Level control failure
+DT00135,EQ0097,A06,,2026-02-19 13:34:00,2026-02-20 20:57:00,Unplanned,Equipment Failure,Bearing failure
+DT00136,EQ0081,A05,,2026-02-20 09:03:00,2026-02-21 15:25:00,Unplanned,Equipment Failure,Lube oil system
+DT00137,EQ0083,A05,,2026-02-26 00:46:00,2026-02-26 20:37:00,Unplanned,Equipment Failure,Level control failure
+DT00138,EQ0082,A05,,2026-03-05 02:02:00,2026-03-09 06:47:00,Unplanned,Equipment Failure,High vibration trip
+DT00139,EQ0068,A03,,2026-03-07 11:18:00,2026-03-08 06:45:00,Unplanned,Equipment Failure,Governor fault
+DT00140,EQ0081,A05,,2026-03-11 11:38:00,2026-03-13 14:36:00,Unplanned,Equipment Failure,Lube oil system
+DT00141,EQ0085,A05,,2026-03-12 20:05:00,2026-03-13 07:32:00,Unplanned,Equipment Failure,Governor fault
+DT00142,EQ0038,A05,W021,2026-03-14 00:41:00,2026-03-15 19:19:00,Unplanned,Equipment Failure,Actuator failure
+DT00143,EQ0058,A02,,2026-03-14 18:21:00,2026-03-15 04:38:00,Unplanned,Equipment Failure,Starter failure
+DT00144,EQ0078,A04,,2026-03-19 12:37:00,2026-03-19 19:47:00,Unplanned,Equipment Failure,Governor fault
+DT00145,EQ0074,A04,,2026-03-24 09:50:00,2026-03-24 20:55:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00146,EQ0094,A06,,2026-03-26 12:57:00,2026-03-27 21:46:00,Unplanned,Equipment Failure,Internal fouling
+DT00147,EQ0005,A01,W003,2026-03-28 22:52:00,2026-04-02 21:08:00,Unplanned,Equipment Failure,Gas lock
+DT00148,EQ0031,A04,W017,2026-03-29 17:56:00,2026-03-31 01:20:00,Unplanned,Equipment Failure,Valve stuck open
+DT00149,EQ0081,A05,,2026-03-30 03:44:00,2026-03-31 06:16:00,Unplanned,Equipment Failure,Bearing failure
+DT00150,EQ0039,A06,W022,2026-04-01 05:47:00,2026-04-10 09:30:00,Unplanned,Equipment Failure,Pump wear (sand)
+DT00151,EQ0004,A01,W002,2026-04-01 14:22:00,2026-04-01 19:10:00,Unplanned,Equipment Failure,Valve seal leak
+DT00152,EQ0075,A04,,2026-04-04 20:09:00,2026-04-05 07:08:00,Unplanned,Equipment Failure,Governor fault
+DT00153,EQ0062,A03,,2026-04-14 00:06:00,2026-04-16 22:19:00,Unplanned,Equipment Failure,Lube oil system
+DT00154,EQ0006,A01,W003,2026-04-24 11:22:00,2026-04-24 17:04:00,Unplanned,Equipment Failure,Actuator failure
+DT00155,EQ0008,A01,W004,2026-05-05 01:21:00,2026-05-05 08:08:00,Unplanned,Equipment Failure,Valve seal leak
+DT00156,EQ0064,A03,,2026-05-15 19:04:00,2026-05-17 00:03:00,Unplanned,Equipment Failure,Impeller wear
+DT00157,EQ0041,A06,W023,2026-05-20 21:55:00,2026-05-23 03:15:00,Unplanned,Equipment Failure,Stuffing box leak
+DT00158,EQ0059,A02,,2026-05-22 17:59:00,2026-05-24 07:29:00,Unplanned,Equipment Failure,Bearing failure
+DT00159,EQ0084,A05,,2026-05-25 00:44:00,2026-05-25 20:10:00,Unplanned,Equipment Failure,Coupling failure
+DT00160,EQ0072,A04,,2026-05-27 08:31:00,2026-05-26 07:17:00,Unplanned,Equipment Failure,High vibration trip
+DT00161,EQ0001,A01,W001,2026-05-28 23:50:00,2026-06-02 06:21:00,Unplanned,Equipment Failure,Motor burnout
+DT00162,EQ0045,A01,,2026-06-01 08:57:00,2026-06-02 01:14:00,Unplanned,Equipment Failure,Relief valve lift
+DT00163,EQ0029,A04,W016,2026-06-04 19:02:00,2026-06-05 02:55:00,Unplanned,Equipment Failure,Valve stuck open
+DT00164,EQ0034,A05,W019,2026-06-06 07:04:00,2026-06-06 12:33:00,Unplanned,Equipment Failure,Actuator failure
+DT00165,EQ0093,A06,,2026-06-06 08:53:00,2026-06-07 02:30:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00166,EQ0047,A01,,2026-06-09 16:28:00,2026-06-10 00:16:00,Unplanned,Equipment Failure,Fuel system fault
+DT00167,EQ0065,A03,,2026-06-10 21:54:00,2026-06-11 15:05:00,Unplanned,Equipment Failure,Governor fault
+DT00168,EQ0058,A02,,2026-06-11 12:18:00,2026-06-12 07:20:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00169,EQ0081,A05,,2026-06-12 08:17:00,2026-06-12 22:28:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00170,EQ0024,A03,W013,2026-06-14 13:02:00,,Unplanned,Equipment Failure,Valve seal leak
+DT00171,EQ0036,A05,W020,2026-06-19 11:05:00,2026-06-19 16:00:00,Unplanned,Equipment Failure,Actuator failure
+DT00172,EQ0010,A02,W006,2026-06-19 11:56:00,2026-06-24 00:02:00,Unplanned,Equipment Failure,Motor burnout
+DT00173,EQ0087,A05,,2026-06-24 20:17:00,2026-06-26 04:36:00,Unplanned,Equipment Failure,Coupling failure
+DT00174,EQ0055,A02,,2026-06-27 01:54:00,2026-06-28 03:54:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00175,EQ0047,A01,,2026-06-29 03:02:00,2026-06-30 10:56:00,Unplanned,Equipment Failure,Governor fault
+DT00176,EQ0034,A05,W019,2026-07-02 00:55:00,2026-07-02 12:30:00,Unplanned,Equipment Failure,Valve seal leak
+DT00177,EQ0029,A04,W016,2026-07-05 10:52:00,2026-07-05 21:50:00,Unplanned,Equipment Failure,Valve stuck open
+DT00178,EQ0071,A04,,2026-07-08 05:12:00,2026-07-08 21:58:00,Unplanned,Equipment Failure,Dry gas seal leak
+DT00179,EQ0077,A04,,2026-07-11 02:25:00,2026-07-11 22:54:00,Unplanned,Equipment Failure,Impeller wear
+DT00180,EQ0013,A02,W007,2026-07-14 18:52:00,2026-07-15 01:39:00,Unplanned,Equipment Failure,Valve seal leak
+DT00181,EQ0074,A04,,2026-07-20 23:36:00,2026-07-21 14:25:00,Unplanned,Equipment Failure,Impeller wear
+DT00182,EQ0069,A03,,2026-07-21 22:46:00,2026-07-22 18:27:00,Unplanned,Equipment Failure,Cavitation damage
+DT00183,EQ0073,A04,,2026-07-23 10:50:00,2026-07-24 07:34:00,Unplanned,Equipment Failure,Internal fouling
+DT00184,EQ0055,A02,,2026-07-27 16:21:00,2026-07-30 06:19:00,Unplanned,Equipment Failure,Starter failure
+DT00185,EQ0097,A06,,2026-07-27 17:50:00,2026-07-28 23:08:00,Unplanned,Equipment Failure,Cavitation damage
+DT00186,EQ0054,A02,,2026-08-09 21:45:00,2026-08-10 12:27:00,Unplanned,Equipment Failure,Impeller wear
+DT00187,EQ0007,A01,W004,2026-08-10 08:25:00,2026-08-14 22:04:00,Unplanned,Equipment Failure,Cable / penetrator failure
+DT00188,EQ0050,A01,,2026-08-13 13:52:00,2026-08-14 15:12:00,Unplanned,Equipment Failure,Governor fault
+DT00189,EQ0073,A04,,2026-08-14 04:32:00,2026-08-15 05:57:00,Unplanned,Equipment Failure,Internal fouling
+DT00190,EQ0047,A01,,2026-08-14 14:41:00,2026-08-14 22:31:00,Unplanned,Equipment Failure,Fuel system fault
+DT00191,EQ0037,A05,W021,2026-08-20 05:34:00,2026-08-20 19:40:00,Unplanned,Equipment Failure,Valve stuck open
+DT00192,EQ0044,A06,W024,2026-08-24 08:57:00,2026-08-24 03:12:00,Unplanned,Equipment Failure,Actuator failure
+DT00193,EQ0071,A04,,2026-08-27 11:42:00,2026-08-29 09:57:00,Unplanned,Equipment Failure,Bearing failure
+DT00194,EQ0043,A06,W024,2026-09-03 16:37:00,2026-09-05 07:37:00,Unplanned,Equipment Failure,Stuffing box leak
+DT00195,EQ0088,A05,,2026-09-06 00:42:00,2026-09-06 14:50:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00196,EQ0055,A02,,2026-09-06 06:55:00,2026-09-06 13:40:00,Unplanned,Equipment Failure,Governor fault
+DT00197,EQ0002,A01,W001,2026-09-06 10:22:00,2026-09-06 18:07:00,Unplanned,Equipment Failure,Choke erosion
+DT00198,EQ0068,A03,,2026-09-07 05:42:00,2026-09-07 23:19:00,Unplanned,Equipment Failure,Governor fault
+DT00199,EQ0061,A03,,2026-09-10 09:33:00,2026-09-11 12:43:00,Unplanned,Equipment Failure,Valve failure
+DT00200,EQ0021,A03,W011,2026-09-16 13:38:00,2026-09-16 20:30:00,Unplanned,Equipment Failure,Valve seal leak
+DT00201,EQ0003,A01,W002,2026-09-18 10:41:00,2026-09-26 09:40:00,Unplanned,Equipment Failure,Pump wear (sand)
+DT00202,EQ0089,A05,,2026-09-23 15:55:00,2026-09-25 07:39:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00203,EQ0078,A04,,2026-09-25 21:16:00,2026-09-26 06:26:00,Unplanned,Equipment Failure,Governor fault
+DT00204,EQ0009,A01,W005,2026-09-26 12:41:00,2026-09-26 19:37:00,Unplanned,Equipment Failure,Choke erosion
+DT00205,EQ0085,A05,,2026-09-28 02:59:00,2026-09-29 03:07:00,Unplanned,Equipment Failure,Fuel system fault
+DT00206,EQ0057,A02,,2026-09-28 21:53:00,2026-09-30 10:36:00,Unplanned,Equipment Failure,Impeller wear
+DT00207,EQ0065,A03,,2026-10-01 09:09:00,2026-09-30 20:55:00,Unplanned,Equipment Failure,Governor fault
+DT00208,EQ0079,A04,,2026-10-06 12:04:00,2026-10-06 22:35:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00209,EQ0007,A01,W004,2026-10-07 23:05:00,2026-10-15 12:16:00,Unplanned,Equipment Failure,Cable / penetrator failure
+DT00210,EQ0081,A05,,2026-10-11 12:16:00,2026-10-14 08:11:00,Unplanned,Equipment Failure,Lube oil system
+DT00211,EQ0059,A02,,2026-10-13 12:00:00,2026-10-14 03:10:00,Unplanned,Equipment Failure,Bearing failure
+DT00212,EQ0058,A02,,2026-10-13 22:59:00,2026-10-14 12:47:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00213,EQ0009,A01,W005,2026-10-14 05:30:00,2026-10-15 02:01:00,Unplanned,Equipment Failure,Valve seal leak
+DT00214,EQ0065,A03,,2026-10-14 07:42:00,2026-10-15 07:16:00,Unplanned,Equipment Failure,Starter failure
+DT00215,EQ0071,A04,,2026-10-19 04:58:00,2026-10-19 18:27:00,Unplanned,Equipment Failure,Valve failure
+DT00216,EQ0081,A05,,2026-10-22 14:02:00,2026-10-23 02:52:00,Unplanned,Equipment Failure,Lube oil system
+DT00217,EQ0065,A03,,2026-10-23 12:23:00,2026-10-24 04:39:00,Unplanned,Equipment Failure,Over-temperature trip
+DT00218,EQ0088,A05,,2026-10-25 21:18:00,2026-10-26 05:38:00,Unplanned,Equipment Failure,Governor fault
+DT00219,EQ0010,A02,W006,2026-11-04 04:53:00,2026-10-27 17:28:00,Unplanned,Equipment Failure,Gas lock
+DT00220,EQ0045,A01,,2026-10-28 08:30:00,2026-10-29 04:18:00,Unplanned,Equipment Failure,Relief valve lift
+DT00221,EQ0001,A01,W001,2026-11-05 10:28:00,2026-11-09 15:54:00,Unplanned,Equipment Failure,Seal section failure
+DT00222,EQ0081,A05,,2026-11-05 18:42:00,2026-11-08 17:50:00,Unplanned,Equipment Failure,Bearing failure
+DT00223,EQ0020,A03,W011,2026-11-10 12:01:00,2026-11-11 11:57:00,Unplanned,Equipment Failure,Valve stuck open
+DT00224,EQ0040,A06,W022,2026-11-11 00:33:00,2026-11-11 10:46:00,Unplanned,Equipment Failure,Valve seal leak
+DT00225,EQ0095,A06,,2026-11-18 20:31:00,2026-11-20 02:56:00,Unplanned,Equipment Failure,Impeller wear
+DT00226,EQ0084,A05,,2026-11-19 22:06:00,2026-11-22 00:49:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00227,EQ0071,A04,,2026-11-20 16:48:00,2026-11-21 05:30:00,Unplanned,Equipment Failure,Valve failure
+DT00228,EQ0088,A05,,2026-11-21 08:08:00,2026-11-21 22:30:00,Unplanned,Equipment Failure,Fuel system fault
+DT00229,EQ0081,A05,,2026-11-23 05:38:00,2026-11-24 08:12:00,Unplanned,Equipment Failure,Bearing failure
+DT00230,EQ0082,A05,,2026-11-24 20:07:00,2026-11-26 22:14:00,Unplanned,Equipment Failure,Valve failure
+DT00231,EQ0072,A04,,2026-11-30 03:59:00,2026-12-01 22:44:00,Unplanned,Equipment Failure,Lube oil system
+DT00232,EQ0042,A06,W023,2026-11-30 10:15:00,2026-11-30 18:49:00,Unplanned,Equipment Failure,Actuator failure
+DT00233,EQ0054,A02,,2026-11-30 10:21:00,2026-12-01 03:41:00,Unplanned,Equipment Failure,Mechanical seal leak
+DT00234,EQ0062,A03,,2024-12-04 07:51:00,2024-12-04 21:30:00,Planned,Preventive Maintenance,
+DT00235,EQ0077,A04,,2024-12-04 08:16:00,2024-12-04 17:38:00,Planned,Preventive Maintenance,
+DT00236,EQ0029,A04,W016,2024-12-06 08:37:00,2024-12-06 15:24:00,Planned,Preventive Maintenance,
+DT00237,EQ0071,A04,,2024-12-07 07:29:00,2024-12-07 16:01:00,Planned,Preventive Maintenance,
+DT00238,EQ0089,A05,,2024-12-12 08:56:00,2024-12-12 18:57:00,Planned,Preventive Maintenance,
+DT00239,EQ0055,A02,,2024-12-13 09:27:00,2024-12-13 20:47:00,Planned,Preventive Maintenance,
+DT00240,EQ0027,A04,W015,2024-12-14 09:21:00,2024-12-14 14:18:00,Planned,Preventive Maintenance,
+DT00241,EQ0082,A05,,2024-12-14 09:22:00,2024-12-14 19:58:00,Planned,Preventive Maintenance,
+DT00242,EQ0075,A04,,2024-12-16 09:00:00,2024-12-16 19:47:00,Planned,Preventive Maintenance,
+DT00243,EQ0087,A05,,2024-12-17 09:16:00,2024-12-17 20:23:00,Planned,Preventive Maintenance,
+DT00244,EQ0061,A03,,2024-12-17 09:02:00,2024-12-17 17:34:00,Planned,Preventive Maintenance,
+DT00245,EQ0095,A06,,2024-12-19 07:43:00,2024-12-19 16:21:00,Planned,Preventive Maintenance,
+DT00246,EQ0021,A03,W011,2024-12-20 08:06:00,2024-12-20 13:01:00,Planned,Preventive Maintenance,
+DT00247,EQ0020,A03,W011,2024-12-20 09:02:00,2024-12-20 15:57:00,Planned,Preventive Maintenance,
+DT00248,EQ0084,A05,,2024-12-22 08:12:00,2024-12-22 18:33:00,Planned,Preventive Maintenance,
+DT00249,EQ0006,A01,W003,2024-12-28 08:03:00,2024-12-28 12:18:00,Planned,Preventive Maintenance,
+DT00250,EQ0031,A04,W017,2024-12-28 09:28:00,2024-12-28 16:42:00,Planned,Preventive Maintenance,
+DT00251,EQ0091,A06,,2024-12-29 07:43:00,2024-12-30 06:46:00,Planned,Preventive Maintenance,
+DT00252,EQ0088,A05,,2024-12-30 08:09:00,2024-12-30 20:02:00,Planned,Preventive Maintenance,
+DT00253,EQ0033,A05,W018,2024-12-31 07:09:00,2024-12-31 10:28:00,Planned,Preventive Maintenance,
+DT00254,EQ0018,A03,W010,2025-01-02 07:57:00,2025-01-02 14:56:00,Planned,Preventive Maintenance,
+DT00255,EQ0065,A03,,2025-01-05 08:57:00,2025-01-05 20:42:00,Planned,Preventive Maintenance,
+DT00256,EQ0076,A04,,2025-01-06 08:30:00,2025-01-07 08:37:00,Planned,Preventive Maintenance,
+DT00257,EQ0025,A04,W014,2025-01-07 09:24:00,2025-01-07 15:43:00,Planned,Preventive Maintenance,
+DT00258,EQ0083,A05,,2025-01-09 08:45:00,2025-01-10 17:50:00,Planned,Preventive Maintenance,
+DT00259,EQ0051,A01,,2025-01-10 09:28:00,2025-01-10 17:42:00,Planned,Preventive Maintenance,
+DT00260,EQ0046,A01,,2025-01-12 08:21:00,2025-01-12 16:22:00,Planned,Preventive Maintenance,
+DT00261,EQ0074,A04,,2025-01-12 08:34:00,2025-01-12 19:29:00,Planned,Preventive Maintenance,
+DT00262,EQ0041,A06,W023,2025-01-13 07:03:00,2025-01-13 15:22:00,Planned,Preventive Maintenance,
+DT00263,EQ0081,A05,,2025-01-18 07:11:00,2025-01-18 19:56:00,Planned,Preventive Maintenance,
+DT00264,EQ0059,A02,,2025-01-19 07:34:00,2025-01-19 14:24:00,Planned,Preventive Maintenance,
+DT00265,EQ0016,A02,W009,2025-01-20 09:19:00,2025-01-20 18:45:00,Planned,Preventive Maintenance,
+DT00266,EQ0017,A02,W009,2025-01-20 08:45:00,2025-01-20 11:58:00,Planned,Preventive Maintenance,
+DT00267,EQ0096,A06,,2025-01-20 08:36:00,2025-01-20 19:44:00,Planned,Preventive Maintenance,
+DT00268,EQ0047,A01,,2025-01-22 08:42:00,2025-01-22 20:50:00,Planned,Preventive Maintenance,
+DT00269,EQ0040,A06,W022,2025-01-26 07:15:00,2025-01-26 12:26:00,Planned,Preventive Maintenance,
+DT00270,EQ0072,A04,,2025-01-29 09:11:00,2025-01-29 18:32:00,Planned,Preventive Maintenance,
+DT00271,EQ0057,A02,,2025-01-29 09:33:00,2025-01-29 16:17:00,Planned,Preventive Maintenance,
+DT00272,EQ0037,A05,W021,2025-01-31 07:54:00,2025-01-31 14:20:00,Planned,Preventive Maintenance,
+DT00273,EQ0054,A02,,2025-01-31 07:43:00,2025-01-31 16:15:00,Planned,Preventive Maintenance,
+DT00274,EQ0062,A03,,2025-02-05 08:35:00,2025-02-05 21:32:00,Planned,Preventive Maintenance,
+DT00275,EQ0038,A05,W021,2025-02-05 09:01:00,2025-02-05 12:55:00,Planned,Preventive Maintenance,
+DT00276,EQ0078,A04,,2025-02-06 08:31:00,2025-02-06 20:46:00,Planned,Preventive Maintenance,
+DT00277,EQ0073,A04,,2025-02-06 09:12:00,2025-02-07 10:47:00,Planned,Preventive Maintenance,
+DT00278,EQ0071,A04,,2025-02-07 09:21:00,2025-02-07 18:36:00,Planned,Preventive Maintenance,
+DT00279,EQ0067,A03,,2025-02-08 09:27:00,2025-02-08 18:43:00,Planned,Preventive Maintenance,
+DT00280,EQ0028,A04,W015,2025-02-09 07:11:00,2025-02-09 12:38:00,Planned,Preventive Maintenance,
+DT00281,EQ0009,A01,W005,2025-02-10 08:41:00,2025-02-10 12:42:00,Planned,Preventive Maintenance,
+DT00282,EQ0058,A02,,2025-02-12 08:24:00,2025-02-12 17:11:00,Planned,Preventive Maintenance,
+DT00283,EQ0035,A05,W020,2025-02-12 09:36:00,2025-02-12 15:38:00,Planned,Preventive Maintenance,
+DT00284,EQ0049,A01,,2025-02-13 07:15:00,2025-02-13 14:37:00,Planned,Preventive Maintenance,
+DT00285,EQ0064,A03,,2025-02-14 07:36:00,2025-02-14 16:11:00,Planned,Preventive Maintenance,
+DT00286,EQ0082,A05,,2025-02-14 07:00:00,2025-02-14 19:52:00,Planned,Preventive Maintenance,
+DT00287,EQ0069,A03,,2025-02-15 08:02:00,2025-02-15 17:34:00,Planned,Preventive Maintenance,
+DT00288,EQ0061,A03,,2025-02-18 09:22:00,2025-02-18 22:58:00,Planned,Preventive Maintenance,
+DT00289,EQ0019,A03,W010,2025-02-18 08:06:00,2025-02-18 13:13:00,Planned,Preventive Maintenance,
+DT00290,EQ0085,A05,,2025-02-18 07:01:00,2025-02-18 17:34:00,Planned,Preventive Maintenance,
+DT00291,EQ0068,A03,,2025-02-18 09:32:00,2025-02-18 23:06:00,Planned,Preventive Maintenance,
+DT00292,EQ0050,A01,,2025-02-20 08:12:00,2025-02-20 17:28:00,Planned,Preventive Maintenance,
+DT00293,EQ0093,A06,,2025-02-24 08:23:00,2025-02-24 19:51:00,Planned,Preventive Maintenance,
+DT00294,EQ0014,A02,W008,2025-02-25 08:34:00,2025-02-25 17:16:00,Planned,Preventive Maintenance,
+DT00295,EQ0015,A02,W008,2025-03-01 08:03:00,2025-03-01 13:09:00,Planned,Preventive Maintenance,
+DT00296,EQ0097,A06,,2025-03-01 07:41:00,2025-03-01 14:27:00,Planned,Preventive Maintenance,
+DT00297,EQ0053,A02,,2025-03-02 08:33:00,2025-03-03 05:28:00,Planned,Preventive Maintenance,
+DT00298,EQ0092,A06,,2025-03-02 07:21:00,2025-03-02 16:12:00,Planned,Preventive Maintenance,
+DT00299,EQ0077,A04,,2025-03-05 09:22:00,2025-03-05 17:24:00,Planned,Preventive Maintenance,
+DT00300,EQ0045,A01,,2025-03-09 08:31:00,2025-03-10 16:16:00,Planned,Preventive Maintenance,
+DT00301,EQ0089,A05,,2025-03-14 09:03:00,2025-03-14 15:31:00,Planned,Preventive Maintenance,
+DT00302,EQ0044,A06,W024,2025-03-15 09:23:00,2025-03-15 12:42:00,Planned,Preventive Maintenance,
+DT00303,EQ0075,A04,,2025-03-18 07:38:00,2025-03-18 19:08:00,Planned,Preventive Maintenance,
+DT00304,EQ0087,A05,,2025-03-19 08:54:00,2025-03-19 15:46:00,Planned,Preventive Maintenance,
+DT00305,EQ0066,A03,,2025-03-20 08:11:00,2025-03-21 05:18:00,Planned,Preventive Maintenance,
+DT00306,EQ0081,A05,,2025-03-20 09:22:00,2025-03-20 17:30:00,Planned,Preventive Maintenance,
+DT00307,EQ0095,A06,,2025-03-20 07:23:00,2025-03-20 17:29:00,Planned,Preventive Maintenance,
+DT00308,EQ0084,A05,,2025-03-23 08:13:00,2025-03-23 17:41:00,Planned,Preventive Maintenance,
+DT00309,EQ0088,A05,,2025-03-31 08:11:00,2025-03-31 16:43:00,Planned,Preventive Maintenance,
+DT00310,EQ0079,A04,,2025-04-03 07:34:00,2025-04-03 15:45:00,Planned,Preventive Maintenance,
+DT00311,EQ0030,A04,W016,2025-04-05 07:34:00,2025-04-05 13:00:00,Planned,Preventive Maintenance,
+DT00312,EQ0094,A06,,2025-04-05 09:32:00,2025-04-06 14:19:00,Planned,Preventive Maintenance,
+DT00313,EQ0065,A03,,2025-04-06 07:20:00,2025-04-06 15:27:00,Planned,Preventive Maintenance,
+DT00314,EQ0062,A03,,2025-04-07 08:25:00,2025-04-07 20:37:00,Planned,Preventive Maintenance,
+DT00315,EQ0071,A04,,2025-04-11 08:13:00,2025-04-11 21:07:00,Planned,Preventive Maintenance,
+DT00316,EQ0022,A03,W012,2025-04-12 07:31:00,2025-04-12 15:37:00,Planned,Preventive Maintenance,
+DT00317,EQ0051,A01,,2025-04-12 09:14:00,2025-04-12 17:58:00,Planned,Preventive Maintenance,
+DT00318,EQ0046,A01,,2025-04-13 08:29:00,2025-04-13 15:32:00,Planned,Preventive Maintenance,
+DT00319,EQ0074,A04,,2025-04-14 08:31:00,2025-04-14 16:52:00,Planned,Preventive Maintenance,
+DT00320,EQ0041,A06,W023,2025-04-15 08:29:00,2025-04-15 15:37:00,Planned,Preventive Maintenance,
+DT00321,EQ0082,A05,,2025-04-17 08:31:00,2025-04-17 20:02:00,Planned,Preventive Maintenance,
+DT00322,EQ0016,A02,W009,2025-04-21 07:59:00,2025-04-21 15:15:00,Planned,Preventive Maintenance,
+DT00323,EQ0059,A02,,2025-04-22 08:42:00,2025-04-22 17:16:00,Planned,Preventive Maintenance,
+DT00324,EQ0096,A06,,2025-04-22 07:11:00,2025-04-22 20:52:00,Planned,Preventive Maintenance,
+DT00325,EQ0047,A01,,2025-04-22 09:14:00,2025-04-22 22:55:00,Planned,Preventive Maintenance,
+DT00326,EQ0002,A01,W001,2025-04-28 08:26:00,2025-04-28 12:34:00,Planned,Preventive Maintenance,
+DT00327,EQ0034,A05,W019,2025-04-29 08:16:00,2025-04-29 12:06:00,Planned,Preventive Maintenance,
+DT00328,EQ0057,A02,,2025-05-01 06:59:00,2025-05-01 17:18:00,Planned,Preventive Maintenance,
+DT00329,EQ0054,A02,,2025-05-01 08:22:00,2025-05-01 19:03:00,Planned,Preventive Maintenance,
+DT00330,EQ0072,A04,,2025-05-05 08:13:00,2025-05-05 19:54:00,Planned,Preventive Maintenance,
+DT00331,EQ0078,A04,,2025-05-07 07:57:00,2025-05-07 17:25:00,Planned,Preventive Maintenance,
+DT00332,EQ0055,A02,,2025-05-07 08:05:00,2025-05-07 19:06:00,Planned,Preventive Maintenance,
+DT00333,EQ0023,A03,W012,2025-05-08 07:03:00,2025-05-08 11:39:00,Planned,Preventive Maintenance,
+DT00334,EQ0008,A01,W004,2025-05-08 08:24:00,2025-05-08 13:19:00,Planned,Preventive Maintenance,
+DT00335,EQ0011,A02,W006,2025-05-08 08:16:00,2025-05-08 13:39:00,Planned,Preventive Maintenance,
+DT00336,EQ0061,A03,,2025-05-09 09:06:00,2025-05-09 17:20:00,Planned,Preventive Maintenance,
+DT00337,EQ0013,A02,W007,2025-05-09 08:35:00,2025-05-09 14:02:00,Planned,Preventive Maintenance,
+DT00338,EQ0067,A03,,2025-05-11 08:25:00,2025-05-11 16:39:00,Planned,Preventive Maintenance,
+DT00339,EQ0032,A04,W017,2025-05-13 07:11:00,2025-05-13 12:28:00,Planned,Preventive Maintenance,
+DT00340,EQ0049,A01,,2025-05-14 09:10:00,2025-05-14 15:50:00,Planned,Preventive Maintenance,
+DT00341,EQ0058,A02,,2025-05-15 08:49:00,2025-05-15 17:50:00,Planned,Preventive Maintenance,
+DT00342,EQ0064,A03,,2025-05-17 07:36:00,2025-05-17 18:23:00,Planned,Preventive Maintenance,
+DT00343,EQ0026,A04,W014,2025-05-18 09:06:00,2025-05-18 14:33:00,Planned,Preventive Maintenance,
+DT00344,EQ0085,A05,,2025-05-19 08:22:00,2025-05-19 20:29:00,Planned,Preventive Maintenance,
+DT00345,EQ0069,A03,,2025-05-19 08:30:00,2025-05-19 15:58:00,Planned,Preventive Maintenance,
+DT00346,EQ0004,A01,W002,2025-05-19 08:03:00,2025-05-19 11:21:00,Planned,Preventive Maintenance,
+DT00347,EQ0081,A05,,2025-05-20 09:18:00,2025-05-20 21:09:00,Planned,Preventive Maintenance,
+DT00348,EQ0036,A05,W020,2025-05-21 07:04:00,2025-05-21 10:44:00,Planned,Preventive Maintenance,
+DT00349,EQ0068,A03,,2025-05-22 09:07:00,2025-05-22 17:08:00,Planned,Preventive Maintenance,
+DT00350,EQ0086,A05,,2025-05-22 07:16:00,2025-05-23 07:41:00,Planned,Preventive Maintenance,
+DT00351,EQ0050,A01,,2025-05-24 07:13:00,2025-05-24 20:03:00,Planned,Preventive Maintenance,
+DT00352,EQ0014,A02,W008,2025-05-28 08:40:00,2025-05-28 17:45:00,Planned,Preventive Maintenance,
+DT00353,EQ0092,A06,,2025-05-31 08:06:00,2025-05-31 18:50:00,Planned,Preventive Maintenance,
+DT00354,EQ0024,A03,W013,2025-06-01 07:00:00,2025-06-01 11:50:00,Planned,Preventive Maintenance,
+DT00355,EQ0097,A06,,2025-06-01 08:08:00,2025-06-01 17:02:00,Planned,Preventive Maintenance,
+DT00356,EQ0042,A06,W023,2025-06-03 09:23:00,2025-06-03 13:18:00,Planned,Preventive Maintenance,
+DT00357,EQ0077,A04,,2025-06-04 08:27:00,2025-06-04 18:01:00,Planned,Preventive Maintenance,
+DT00358,EQ0029,A04,W016,2025-06-05 08:45:00,2025-06-05 14:02:00,Planned,Preventive Maintenance,
+DT00359,EQ0062,A03,,2025-06-08 08:49:00,2025-06-08 19:33:00,Planned,Preventive Maintenance,
+DT00360,EQ0071,A04,,2025-06-10 09:08:00,2025-06-10 21:33:00,Planned,Preventive Maintenance,
+DT00361,EQ0027,A04,W015,2025-06-14 09:16:00,2025-06-14 15:41:00,Planned,Preventive Maintenance,
+DT00362,EQ0089,A05,,2025-06-14 08:43:00,2025-06-14 16:52:00,Planned,Preventive Maintenance,
+DT00363,EQ0082,A05,,2025-06-16 09:19:00,2025-06-16 19:28:00,Planned,Preventive Maintenance,
+DT00364,EQ0075,A04,,2025-06-16 07:31:00,2025-06-16 18:04:00,Planned,Preventive Maintenance,
+DT00365,EQ0021,A03,W011,2025-06-19 07:45:00,2025-06-19 13:19:00,Planned,Preventive Maintenance,
+DT00366,EQ0087,A05,,2025-06-19 09:11:00,2025-06-19 19:56:00,Planned,Preventive Maintenance,
+DT00367,EQ0084,A05,,2025-06-21 07:43:00,2025-06-21 16:42:00,Planned,Preventive Maintenance,
+DT00368,EQ0031,A04,W017,2025-06-26 07:38:00,2025-06-26 12:41:00,Planned,Preventive Maintenance,
+DT00369,EQ0093,A06,,2025-07-01 07:42:00,2025-07-01 21:02:00,Planned,Preventive Maintenance,
+DT00370,EQ0033,A05,W018,2025-07-01 07:07:00,2025-07-01 10:52:00,Planned,Preventive Maintenance,
+DT00371,EQ0088,A05,,2025-07-01 08:24:00,2025-07-01 19:30:00,Planned,Preventive Maintenance,
+DT00372,EQ0018,A03,W010,2025-07-03 09:15:00,2025-07-03 16:32:00,Planned,Preventive Maintenance,
+DT00373,EQ0079,A04,,2025-07-04 07:57:00,2025-07-04 14:51:00,Planned,Preventive Maintenance,
+DT00374,EQ0072,A04,,2025-07-06 07:28:00,2025-07-06 19:09:00,Planned,Preventive Maintenance,
+DT00375,EQ0065,A03,,2025-07-08 09:04:00,2025-07-08 18:41:00,Planned,Preventive Maintenance,
+DT00376,EQ0025,A04,W014,2025-07-09 09:19:00,2025-07-09 14:15:00,Planned,Preventive Maintenance,
+DT00377,EQ0061,A03,,2025-07-09 07:49:00,2025-07-09 20:31:00,Planned,Preventive Maintenance,
+DT00378,EQ0043,A06,W024,2025-07-10 07:36:00,2025-07-10 15:40:00,Planned,Preventive Maintenance,
+DT00379,EQ0051,A01,,2025-07-13 08:50:00,2025-07-13 15:16:00,Planned,Preventive Maintenance,
+DT00380,EQ0041,A06,W023,2025-07-16 07:27:00,2025-07-16 17:40:00,Planned,Preventive Maintenance,
+DT00381,EQ0020,A03,W011,2025-07-16 08:10:00,2025-07-16 14:24:00,Planned,Preventive Maintenance,
+DT00382,EQ0006,A01,W003,2025-07-17 07:44:00,2025-07-17 11:08:00,Planned,Preventive Maintenance,
+DT00383,EQ0017,A02,W009,2025-07-19 09:13:00,2025-07-19 13:07:00,Planned,Preventive Maintenance,
+DT00384,EQ0059,A02,,2025-07-21 07:35:00,2025-07-21 14:30:00,Planned,Preventive Maintenance,
+DT00385,EQ0016,A02,W009,2025-07-22 07:20:00,2025-07-22 15:54:00,Planned,Preventive Maintenance,
+DT00386,EQ0063,A03,,2025-07-23 09:29:00,2025-07-24 07:36:00,Planned,Preventive Maintenance,
+DT00387,EQ0047,A01,,2025-07-23 07:18:00,2025-07-23 20:30:00,Planned,Preventive Maintenance,
+DT00388,EQ0040,A06,W022,2025-07-26 09:15:00,2025-07-26 13:07:00,Planned,Preventive Maintenance,
+DT00389,EQ0054,A02,,2025-07-30 08:08:00,2025-07-30 16:13:00,Planned,Preventive Maintenance,
+DT00390,EQ0057,A02,,2025-08-01 08:24:00,2025-08-01 15:41:00,Planned,Preventive Maintenance,
+DT00391,EQ0037,A05,W021,2025-08-02 08:21:00,2025-08-02 13:40:00,Planned,Preventive Maintenance,
+DT00392,EQ0095,A06,,2025-08-02 08:13:00,2025-08-02 19:02:00,Planned,Preventive Maintenance,
+DT00393,EQ0078,A04,,2025-08-05 08:29:00,2025-08-05 21:24:00,Planned,Preventive Maintenance,
+DT00394,EQ0055,A02,,2025-08-05 09:27:00,2025-08-05 19:39:00,Planned,Preventive Maintenance,
+DT00395,EQ0038,A05,W021,2025-08-06 07:49:00,2025-08-06 13:25:00,Planned,Preventive Maintenance,
+DT00396,EQ0048,A01,,2025-08-06 09:33:00,2025-08-07 19:00:00,Planned,Preventive Maintenance,
+DT00397,EQ0062,A03,,2025-08-08 08:10:00,2025-08-08 18:05:00,Planned,Preventive Maintenance,
+DT00398,EQ0028,A04,W015,2025-08-09 07:00:00,2025-08-09 10:18:00,Planned,Preventive Maintenance,
+DT00399,EQ0071,A04,,2025-08-09 07:40:00,2025-08-09 16:37:00,Planned,Preventive Maintenance,
+DT00400,EQ0067,A03,,2025-08-10 07:49:00,2025-08-10 18:30:00,Planned,Preventive Maintenance,
+DT00401,EQ0009,A01,W005,2025-08-11 09:28:00,2025-08-11 14:23:00,Planned,Preventive Maintenance,
+DT00402,EQ0049,A01,,2025-08-13 09:11:00,2025-08-13 18:06:00,Planned,Preventive Maintenance,
+DT00403,EQ0058,A02,,2025-08-13 07:38:00,2025-08-13 18:08:00,Planned,Preventive Maintenance,
+DT00404,EQ0035,A05,W020,2025-08-14 08:40:00,2025-08-14 16:14:00,Planned,Preventive Maintenance,
+DT00405,EQ0082,A05,,2025-08-15 07:50:00,2025-08-15 19:48:00,Planned,Preventive Maintenance,
+DT00406,EQ0056,A02,,2025-08-16 07:59:00,2025-08-17 10:20:00,Planned,Preventive Maintenance,
+DT00407,EQ0064,A03,,2025-08-17 09:25:00,2025-08-17 20:09:00,Planned,Preventive Maintenance,
+DT00408,EQ0085,A05,,2025-08-17 08:50:00,2025-08-17 17:31:00,Planned,Preventive Maintenance,
+DT00409,EQ0019,A03,W010,2025-08-18 08:51:00,2025-08-18 12:41:00,Planned,Preventive Maintenance,
+DT00410,EQ0069,A03,,2025-08-18 08:08:00,2025-08-18 15:46:00,Planned,Preventive Maintenance,
+DT00411,EQ0068,A03,,2025-08-22 09:07:00,2025-08-22 19:35:00,Planned,Preventive Maintenance,
+DT00412,EQ0050,A01,,2025-08-24 09:22:00,2025-08-24 19:29:00,Planned,Preventive Maintenance,
+DT00413,EQ0014,A02,W008,2025-08-27 07:35:00,2025-08-27 14:29:00,Planned,Preventive Maintenance,
+DT00414,EQ0015,A02,W008,2025-08-30 07:38:00,2025-08-30 11:24:00,Planned,Preventive Maintenance,
+DT00415,EQ0092,A06,,2025-08-31 07:59:00,2025-08-31 17:16:00,Planned,Preventive Maintenance,
+DT00416,EQ0097,A06,,2025-09-01 09:34:00,2025-09-01 18:10:00,Planned,Preventive Maintenance,
+DT00417,EQ0081,A05,,2025-09-02 08:06:00,2025-09-02 21:03:00,Planned,Preventive Maintenance,
+DT00418,EQ0077,A04,,2025-09-04 07:18:00,2025-09-04 17:18:00,Planned,Preventive Maintenance,
+DT00419,EQ0072,A04,,2025-09-06 09:25:00,2025-09-06 19:21:00,Planned,Preventive Maintenance,
+DT00420,EQ0096,A06,,2025-09-06 09:14:00,2025-09-06 23:06:00,Planned,Preventive Maintenance,
+DT00421,EQ0044,A06,W024,2025-09-13 09:06:00,2025-09-13 13:51:00,Planned,Preventive Maintenance,
+DT00422,EQ0089,A05,,2025-09-13 08:01:00,2025-09-13 15:06:00,Planned,Preventive Maintenance,
+DT00423,EQ0075,A04,,2025-09-15 08:32:00,2025-09-15 20:07:00,Planned,Preventive Maintenance,
+DT00424,EQ0087,A05,,2025-09-20 08:38:00,2025-09-20 16:20:00,Planned,Preventive Maintenance,
+DT00425,EQ0084,A05,,2025-09-22 08:57:00,2025-09-22 16:43:00,Planned,Preventive Maintenance,
+DT00426,EQ0093,A06,,2025-10-01 08:23:00,2025-10-01 19:16:00,Planned,Preventive Maintenance,
+DT00427,EQ0088,A05,,2025-10-01 09:32:00,2025-10-01 23:12:00,Planned,Preventive Maintenance,
+DT00428,EQ0030,A04,W016,2025-10-03 08:06:00,2025-10-03 13:14:00,Planned,Preventive Maintenance,
+DT00429,EQ0065,A03,,2025-10-06 08:19:00,2025-10-06 19:02:00,Planned,Preventive Maintenance,
+DT00430,EQ0071,A04,,2025-10-08 08:53:00,2025-10-08 21:30:00,Planned,Preventive Maintenance,
+DT00431,EQ0062,A03,,2025-10-10 08:10:00,2025-10-10 17:50:00,Planned,Preventive Maintenance,
+DT00432,EQ0022,A03,W012,2025-10-11 07:09:00,2025-10-11 14:24:00,Planned,Preventive Maintenance,
+DT00433,EQ0051,A01,,2025-10-12 09:08:00,2025-10-12 16:03:00,Planned,Preventive Maintenance,
+DT00434,EQ0082,A05,,2025-10-16 07:26:00,2025-10-16 21:01:00,Planned,Preventive Maintenance,
+DT00435,EQ0041,A06,W023,2025-10-16 09:13:00,2025-10-16 20:01:00,Planned,Preventive Maintenance,
+DT00436,EQ0016,A02,W009,2025-10-20 07:21:00,2025-10-20 14:27:00,Planned,Preventive Maintenance,
+DT00437,EQ0059,A02,,2025-10-21 09:02:00,2025-10-21 17:48:00,Planned,Preventive Maintenance,
+DT00438,EQ0047,A01,,2025-10-22 09:08:00,2025-10-22 20:05:00,Planned,Preventive Maintenance,
+DT00439,EQ0002,A01,W001,2025-10-26 07:37:00,2025-10-26 11:08:00,Planned,Preventive Maintenance,
+DT00440,EQ0034,A05,W019,2025-10-29 08:18:00,2025-10-29 13:15:00,Planned,Preventive Maintenance,
+DT00441,EQ0054,A02,,2025-10-29 09:10:00,2025-10-29 17:32:00,Planned,Preventive Maintenance,
+DT00442,EQ0057,A02,,2025-11-02 08:02:00,2025-11-02 15:07:00,Planned,Preventive Maintenance,
+DT00443,EQ0079,A04,,2025-11-03 09:22:00,2025-11-03 20:06:00,Planned,Preventive Maintenance,
+DT00444,EQ0078,A04,,2025-11-04 08:05:00,2025-11-04 18:17:00,Planned,Preventive Maintenance,
+DT00445,EQ0023,A03,W012,2025-11-04 07:32:00,2025-11-04 10:54:00,Planned,Preventive Maintenance,
+DT00446,EQ0011,A02,W006,2025-11-05 08:22:00,2025-11-05 11:37:00,Planned,Preventive Maintenance,
+DT00447,EQ0072,A04,,2025-11-05 07:21:00,2025-11-05 21:17:00,Planned,Preventive Maintenance,
+DT00448,EQ0008,A01,W004,2025-11-05 08:02:00,2025-11-05 13:31:00,Planned,Preventive Maintenance,
+DT00449,EQ0013,A02,W007,2025-11-06 07:23:00,2025-11-06 10:42:00,Planned,Preventive Maintenance,
+DT00450,EQ0061,A03,,2025-11-08 07:30:00,2025-11-08 18:13:00,Planned,Preventive Maintenance,
+DT00451,EQ0067,A03,,2025-11-09 07:35:00,2025-11-09 17:12:00,Planned,Preventive Maintenance,
+DT00452,EQ0032,A04,W017,2025-11-10 07:31:00,2025-11-10 12:34:00,Planned,Preventive Maintenance,
+DT00453,EQ0058,A02,,2025-11-12 08:20:00,2025-11-12 19:52:00,Planned,Preventive Maintenance,
+DT00454,EQ0074,A04,,2025-11-12 08:34:00,2025-11-12 18:49:00,Planned,Preventive Maintenance,
+DT00455,EQ0049,A01,,2025-11-14 09:21:00,2025-11-14 18:13:00,Planned,Preventive Maintenance,
+DT00456,EQ0064,A03,,2025-11-16 09:17:00,2025-11-16 19:55:00,Planned,Preventive Maintenance,
+DT00457,EQ0026,A04,W014,2025-11-16 08:51:00,2025-11-16 12:38:00,Planned,Preventive Maintenance,
+DT00458,EQ0085,A05,,2025-11-17 09:12:00,2025-11-17 21:03:00,Planned,Preventive Maintenance,
+DT00459,EQ0004,A01,W002,2025-11-17 07:28:00,2025-11-17 12:11:00,Planned,Preventive Maintenance,
+DT00460,EQ0043,A06,W024,2025-11-17 08:14:00,2025-11-17 16:01:00,Planned,Preventive Maintenance,
+DT00461,EQ0036,A05,W020,2025-11-18 08:05:00,2025-11-18 12:37:00,Planned,Preventive Maintenance,
+DT00462,EQ0069,A03,,2025-11-19 09:13:00,2025-11-19 19:45:00,Planned,Preventive Maintenance,
+DT00463,EQ0068,A03,,2025-11-23 08:08:00,2025-11-23 20:38:00,Planned,Preventive Maintenance,
+DT00464,EQ0014,A02,W008,2025-11-28 09:14:00,2025-11-28 19:17:00,Planned,Preventive Maintenance,
+DT00465,EQ0024,A03,W013,2025-11-30 08:34:00,2025-11-30 13:13:00,Planned,Preventive Maintenance,
+DT00466,EQ0042,A06,W023,2025-12-02 07:54:00,2025-12-02 11:40:00,Planned,Preventive Maintenance,
+DT00467,EQ0029,A04,W016,2025-12-02 09:20:00,2025-12-02 16:36:00,Planned,Preventive Maintenance,
+DT00468,EQ0096,A06,,2025-12-07 07:52:00,2025-12-07 19:59:00,Planned,Preventive Maintenance,
+DT00469,EQ0071,A04,,2025-12-08 08:14:00,2025-12-08 20:57:00,Planned,Preventive Maintenance,
+DT00470,EQ0062,A03,,2025-12-10 07:53:00,2025-12-10 18:03:00,Planned,Preventive Maintenance,
+DT00471,EQ0089,A05,,2025-12-13 09:13:00,2025-12-13 19:27:00,Planned,Preventive Maintenance,
+DT00472,EQ0075,A04,,2025-12-14 07:30:00,2025-12-14 17:28:00,Planned,Preventive Maintenance,
+DT00473,EQ0082,A05,,2025-12-16 09:11:00,2025-12-16 20:24:00,Planned,Preventive Maintenance,
+DT00474,EQ0021,A03,W011,2025-12-17 08:15:00,2025-12-17 11:42:00,Planned,Preventive Maintenance,
+DT00475,EQ0087,A05,,2025-12-20 08:31:00,2025-12-20 14:56:00,Planned,Preventive Maintenance,
+DT00476,EQ0031,A04,W017,2025-12-24 07:57:00,2025-12-24 13:40:00,Planned,Preventive Maintenance,
+DT00477,EQ0033,A05,W018,2025-12-30 08:15:00,2025-12-30 12:14:00,Planned,Preventive Maintenance,
+DT00478,EQ0018,A03,W010,2025-12-31 07:13:00,2025-12-31 14:28:00,Planned,Preventive Maintenance,
+DT00479,EQ0091,A06,,2025-12-31 07:42:00,2026-01-01 12:19:00,Planned,Preventive Maintenance,
+DT00480,EQ0088,A05,,2026-01-01 07:14:00,2026-01-01 19:45:00,Planned,Preventive Maintenance,
+DT00481,EQ0055,A02,,2026-01-01 08:47:00,2026-01-01 21:34:00,Planned,Preventive Maintenance,
+DT00482,EQ0065,A03,,2026-01-06 09:18:00,2026-01-06 17:53:00,Planned,Preventive Maintenance,
+DT00483,EQ0025,A04,W014,2026-01-07 07:19:00,2026-01-07 12:24:00,Planned,Preventive Maintenance,
+DT00484,EQ0076,A04,,2026-01-08 07:28:00,2026-01-09 05:22:00,Planned,Preventive Maintenance,
+DT00485,EQ0061,A03,,2026-01-09 08:02:00,2026-01-09 21:32:00,Planned,Preventive Maintenance,
+DT00486,EQ0020,A03,W011,2026-01-12 08:24:00,2026-01-12 13:47:00,Planned,Preventive Maintenance,
+DT00487,EQ0051,A01,,2026-01-13 09:33:00,2026-01-13 19:31:00,Planned,Preventive Maintenance,
+DT00488,EQ0006,A01,W003,2026-01-13 07:16:00,2026-01-13 11:54:00,Planned,Preventive Maintenance,
+DT00489,EQ0092,A06,,2026-01-14 09:24:00,2026-01-14 16:25:00,Planned,Preventive Maintenance,
+DT00490,EQ0041,A06,W023,2026-01-16 07:21:00,2026-01-16 17:26:00,Planned,Preventive Maintenance,
+DT00491,EQ0017,A02,W009,2026-01-18 07:13:00,2026-01-18 12:19:00,Planned,Preventive Maintenance,
+DT00492,EQ0046,A01,,2026-01-18 07:01:00,2026-01-18 15:13:00,Planned,Preventive Maintenance,
+DT00493,EQ0050,A01,,2026-01-20 07:51:00,2026-01-20 21:42:00,Planned,Preventive Maintenance,
+DT00494,EQ0016,A02,W009,2026-01-20 09:06:00,2026-01-20 16:06:00,Planned,Preventive Maintenance,
+DT00495,EQ0059,A02,,2026-01-21 08:36:00,2026-01-21 17:00:00,Planned,Preventive Maintenance,
+DT00496,EQ0047,A01,,2026-01-21 07:39:00,2026-01-21 20:49:00,Planned,Preventive Maintenance,
+DT00497,EQ0040,A06,W022,2026-01-24 07:24:00,2026-01-24 11:53:00,Planned,Preventive Maintenance,
+DT00498,EQ0081,A05,,2026-01-28 07:48:00,2026-01-28 20:55:00,Planned,Preventive Maintenance,
+DT00499,EQ0027,A04,W015,2026-01-29 08:52:00,2026-01-29 15:26:00,Planned,Preventive Maintenance,
+DT00500,EQ0084,A05,,2026-01-29 07:53:00,2026-01-29 18:37:00,Planned,Preventive Maintenance,
+DT00501,EQ0054,A02,,2026-01-29 08:21:00,2026-01-29 15:09:00,Planned,Preventive Maintenance,
+DT00502,EQ0077,A04,,2026-01-31 08:00:00,2026-01-31 14:28:00,Planned,Preventive Maintenance,
+DT00503,EQ0079,A04,,2026-02-02 08:11:00,2026-02-02 16:33:00,Planned,Preventive Maintenance,
+DT00504,EQ0078,A04,,2026-02-03 08:55:00,2026-02-03 19:22:00,Planned,Preventive Maintenance,
+DT00505,EQ0028,A04,W015,2026-02-06 08:20:00,2026-02-06 12:06:00,Planned,Preventive Maintenance,
+DT00506,EQ0071,A04,,2026-02-07 08:36:00,2026-02-07 18:33:00,Planned,Preventive Maintenance,
+DT00507,EQ0009,A01,W005,2026-02-08 07:30:00,2026-02-08 11:43:00,Planned,Preventive Maintenance,
+DT00508,EQ0062,A03,,2026-02-09 07:37:00,2026-02-09 19:11:00,Planned,Preventive Maintenance,
+DT00509,EQ0035,A05,W020,2026-02-12 08:03:00,2026-02-12 14:17:00,Planned,Preventive Maintenance,
+DT00510,EQ0058,A02,,2026-02-12 08:55:00,2026-02-12 22:18:00,Planned,Preventive Maintenance,
+DT00511,EQ0074,A04,,2026-02-13 07:15:00,2026-02-13 16:41:00,Planned,Preventive Maintenance,
+DT00512,EQ0049,A01,,2026-02-15 07:05:00,2026-02-15 14:59:00,Planned,Preventive Maintenance,
+DT00513,EQ0082,A05,,2026-02-15 07:16:00,2026-02-15 18:30:00,Planned,Preventive Maintenance,
+DT00514,EQ0085,A05,,2026-02-16 07:54:00,2026-02-16 16:05:00,Planned,Preventive Maintenance,
+DT00515,EQ0064,A03,,2026-02-16 08:05:00,2026-02-16 18:03:00,Planned,Preventive Maintenance,
+DT00516,EQ0019,A03,W010,2026-02-17 08:23:00,2026-02-17 11:48:00,Planned,Preventive Maintenance,
+DT00517,EQ0069,A03,,2026-02-17 09:30:00,2026-02-17 18:03:00,Planned,Preventive Maintenance,
+DT00518,EQ0083,A05,,2026-02-20 08:46:00,2026-02-21 05:56:00,Planned,Preventive Maintenance,
+DT00519,EQ0093,A06,,2026-02-20 09:12:00,2026-02-20 21:31:00,Planned,Preventive Maintenance,
+DT00520,EQ0014,A02,W008,2026-02-27 08:02:00,2026-02-27 18:29:00,Planned,Preventive Maintenance,
+DT00521,EQ0037,A05,W021,2026-03-03 08:00:00,2026-03-03 15:29:00,Planned,Preventive Maintenance,
+DT00522,EQ0053,A02,,2026-03-04 08:49:00,2026-03-05 16:54:00,Planned,Preventive Maintenance,
+DT00523,EQ0073,A04,,2026-03-08 07:27:00,2026-03-09 03:16:00,Planned,Preventive Maintenance,
+DT00524,EQ0096,A06,,2026-03-08 08:27:00,2026-03-08 21:52:00,Planned,Preventive Maintenance,
+DT00525,EQ0057,A02,,2026-03-08 09:12:00,2026-03-08 19:20:00,Planned,Preventive Maintenance,
+DT00526,EQ0045,A01,,2026-03-11 07:15:00,2026-03-12 03:08:00,Planned,Preventive Maintenance,
+DT00527,EQ0061,A03,,2026-03-12 08:34:00,2026-03-12 22:12:00,Planned,Preventive Maintenance,
+DT00528,EQ0089,A05,,2026-03-13 08:00:00,2026-03-13 17:51:00,Planned,Preventive Maintenance,
+DT00529,EQ0075,A04,,2026-03-16 07:13:00,2026-03-16 16:41:00,Planned,Preventive Maintenance,
+DT00530,EQ0067,A03,,2026-03-18 07:14:00,2026-03-18 14:40:00,Planned,Preventive Maintenance,
+DT00531,EQ0095,A06,,2026-03-19 09:16:00,2026-03-19 20:07:00,Planned,Preventive Maintenance,
+DT00532,EQ0066,A03,,2026-03-20 07:01:00,2026-03-21 13:05:00,Planned,Preventive Maintenance,
+DT00533,EQ0087,A05,,2026-03-21 07:36:00,2026-03-21 16:30:00,Planned,Preventive Maintenance,
+DT00534,EQ0088,A05,,2026-04-01 07:01:00,2026-04-01 15:28:00,Planned,Preventive Maintenance,
+DT00535,EQ0055,A02,,2026-04-03 07:58:00,2026-04-03 20:16:00,Planned,Preventive Maintenance,
+DT00536,EQ0030,A04,W016,2026-04-03 09:00:00,2026-04-03 13:37:00,Planned,Preventive Maintenance,
+DT00537,EQ0044,A06,W024,2026-04-06 07:18:00,2026-04-06 11:35:00,Planned,Preventive Maintenance,
+DT00538,EQ0097,A06,,2026-04-06 08:40:00,2026-04-06 19:36:00,Planned,Preventive Maintenance,
+DT00539,EQ0015,A02,W008,2026-04-08 08:46:00,2026-04-08 12:26:00,Planned,Preventive Maintenance,
+DT00540,EQ0065,A03,,2026-04-09 09:03:00,2026-04-09 19:37:00,Planned,Preventive Maintenance,
+DT00541,EQ0043,A06,W024,2026-04-09 07:39:00,2026-04-09 17:30:00,Planned,Preventive Maintenance,
+DT00542,EQ0072,A04,,2026-04-10 08:25:00,2026-04-10 20:51:00,Planned,Preventive Maintenance,
+DT00543,EQ0022,A03,W012,2026-04-11 08:00:00,2026-04-11 15:14:00,Planned,Preventive Maintenance,
+DT00544,EQ0062,A03,,2026-04-13 07:03:00,2026-04-13 15:41:00,Planned,Preventive Maintenance,
+DT00545,EQ0092,A06,,2026-04-16 07:42:00,2026-04-16 17:54:00,Planned,Preventive Maintenance,
+DT00546,EQ0082,A05,,2026-04-17 09:11:00,2026-04-17 20:43:00,Planned,Preventive Maintenance,
+DT00547,EQ0046,A01,,2026-04-19 09:31:00,2026-04-19 20:29:00,Planned,Preventive Maintenance,
+DT00548,EQ0050,A01,,2026-04-22 08:20:00,2026-04-22 21:10:00,Planned,Preventive Maintenance,
+DT00549,EQ0016,A02,W009,2026-04-23 07:00:00,2026-04-23 14:41:00,Planned,Preventive Maintenance,
+DT00550,EQ0047,A01,,2026-04-23 07:35:00,2026-04-23 16:56:00,Planned,Preventive Maintenance,
+DT00551,EQ0002,A01,W001,2026-04-27 08:37:00,2026-04-27 13:05:00,Planned,Preventive Maintenance,
+DT00552,EQ0034,A05,W019,2026-04-27 07:59:00,2026-04-27 13:33:00,Planned,Preventive Maintenance,
+DT00553,EQ0054,A02,,2026-04-30 09:05:00,2026-04-30 20:00:00,Planned,Preventive Maintenance,
+DT00554,EQ0077,A04,,2026-05-03 07:25:00,2026-05-03 17:13:00,Planned,Preventive Maintenance,
+DT00555,EQ0023,A03,W012,2026-05-04 08:32:00,2026-05-04 13:12:00,Planned,Preventive Maintenance,
+DT00556,EQ0013,A02,W007,2026-05-05 08:29:00,2026-05-05 13:35:00,Planned,Preventive Maintenance,
+DT00557,EQ0079,A04,,2026-05-06 07:29:00,2026-05-06 18:31:00,Planned,Preventive Maintenance,
+DT00558,EQ0078,A04,,2026-05-06 08:53:00,2026-05-06 17:52:00,Planned,Preventive Maintenance,
+DT00559,EQ0032,A04,W017,2026-05-10 07:35:00,2026-05-10 13:11:00,Planned,Preventive Maintenance,
+DT00560,EQ0094,A06,,2026-05-13 08:42:00,2026-05-14 04:40:00,Planned,Preventive Maintenance,
+DT00561,EQ0074,A04,,2026-05-14 08:18:00,2026-05-14 18:18:00,Planned,Preventive Maintenance,
+DT00562,EQ0058,A02,,2026-05-14 08:16:00,2026-05-14 17:38:00,Planned,Preventive Maintenance,
+DT00563,EQ0051,A01,,2026-05-16 07:32:00,2026-05-16 15:25:00,Planned,Preventive Maintenance,
+DT00564,EQ0026,A04,W014,2026-05-17 07:05:00,2026-05-17 11:29:00,Planned,Preventive Maintenance,
+DT00565,EQ0049,A01,,2026-05-18 08:59:00,2026-05-18 18:49:00,Planned,Preventive Maintenance,
+DT00566,EQ0069,A03,,2026-05-18 09:17:00,2026-05-18 20:25:00,Planned,Preventive Maintenance,
+DT00567,EQ0004,A01,W002,2026-05-19 07:46:00,2026-05-19 11:40:00,Planned,Preventive Maintenance,
+DT00568,EQ0093,A06,,2026-05-23 08:52:00,2026-05-23 19:32:00,Planned,Preventive Maintenance,
+DT00569,EQ0071,A04,,2026-05-26 09:30:00,2026-05-26 17:45:00,Planned,Preventive Maintenance,
+DT00570,EQ0024,A03,W013,2026-05-31 09:12:00,2026-05-31 14:06:00,Planned,Preventive Maintenance,
+DT00571,EQ0042,A06,W023,2026-06-01 09:23:00,2026-06-01 14:15:00,Planned,Preventive Maintenance,
+DT00572,EQ0081,A05,,2026-06-01 08:07:00,2026-06-01 21:01:00,Planned,Preventive Maintenance,
+DT00573,EQ0096,A06,,2026-06-07 09:27:00,2026-06-07 21:42:00,Planned,Preventive Maintenance,
+DT00574,EQ0061,A03,,2026-06-09 09:20:00,2026-06-09 23:00:00,Planned,Preventive Maintenance,
+DT00575,EQ0068,A03,,2026-06-09 08:38:00,2026-06-09 21:08:00,Planned,Preventive Maintenance,
+DT00576,EQ0064,A03,,2026-06-14 07:28:00,2026-06-14 16:30:00,Planned,Preventive Maintenance,
+DT00577,EQ0089,A05,,2026-06-14 07:19:00,2026-06-14 15:55:00,Planned,Preventive Maintenance,
+DT00578,EQ0075,A04,,2026-06-14 07:23:00,2026-06-14 16:18:00,Planned,Preventive Maintenance,
+DT00579,EQ0085,A05,,2026-06-14 07:11:00,2026-06-14 18:02:00,Planned,Preventive Maintenance,
+DT00580,EQ0021,A03,W011,2026-06-16 09:21:00,2026-06-16 14:37:00,Planned,Preventive Maintenance,
+DT00581,EQ0082,A05,,2026-06-17 08:20:00,2026-06-17 20:23:00,Planned,Preventive Maintenance,
+DT00582,EQ0067,A03,,2026-06-18 07:49:00,2026-06-18 18:47:00,Planned,Preventive Maintenance,
+DT00583,EQ0095,A06,,2026-06-20 09:04:00,2026-06-20 18:22:00,Planned,Preventive Maintenance,
+DT00584,EQ0087,A05,,2026-06-21 09:11:00,2026-06-21 19:07:00,Planned,Preventive Maintenance,
+DT00585,EQ0031,A04,W017,2026-06-24 09:05:00,2026-06-24 14:43:00,Planned,Preventive Maintenance,
+DT00586,EQ0018,A03,W010,2026-06-29 08:25:00,2026-06-29 13:21:00,Planned,Preventive Maintenance,
+DT00587,EQ0033,A05,W018,2026-06-29 07:53:00,2026-06-29 11:06:00,Planned,Preventive Maintenance,
+DT00588,EQ0011,A02,W006,2026-06-30 08:50:00,2026-06-30 13:26:00,Planned,Preventive Maintenance,
+DT00589,EQ0088,A05,,2026-07-02 09:28:00,2026-07-02 20:27:00,Planned,Preventive Maintenance,
+DT00590,EQ0055,A02,,2026-07-04 07:09:00,2026-07-04 18:13:00,Planned,Preventive Maintenance,
+DT00591,EQ0014,A02,W008,2026-07-10 09:12:00,2026-07-10 16:28:00,Planned,Preventive Maintenance,
+DT00592,EQ0065,A03,,2026-07-10 08:44:00,2026-07-10 22:24:00,Planned,Preventive Maintenance,
+DT00593,EQ0043,A06,W024,2026-07-10 08:36:00,2026-07-10 18:34:00,Planned,Preventive Maintenance,
+DT00594,EQ0020,A03,W011,2026-07-13 09:22:00,2026-07-13 16:28:00,Planned,Preventive Maintenance,
+DT00595,EQ0092,A06,,2026-07-15 08:43:00,2026-07-15 17:13:00,Planned,Preventive Maintenance,
+DT00596,EQ0017,A02,W009,2026-07-18 08:00:00,2026-07-18 12:49:00,Planned,Preventive Maintenance,
+DT00597,EQ0086,A05,,2026-07-18 07:48:00,2026-07-19 09:28:00,Planned,Preventive Maintenance,
+DT00598,EQ0072,A04,,2026-07-18 07:18:00,2026-07-18 21:02:00,Planned,Preventive Maintenance,
+DT00599,EQ0046,A01,,2026-07-20 09:00:00,2026-07-20 16:37:00,Planned,Preventive Maintenance,
+DT00600,EQ0050,A01,,2026-07-21 08:47:00,2026-07-21 18:51:00,Planned,Preventive Maintenance,
+DT00601,EQ0047,A01,,2026-07-23 08:25:00,2026-07-23 20:47:00,Planned,Preventive Maintenance,
+DT00602,EQ0063,A03,,2026-07-24 08:49:00,2026-07-25 09:54:00,Planned,Preventive Maintenance,
+DT00603,EQ0016,A02,W009,2026-07-24 08:50:00,2026-07-24 15:17:00,Planned,Preventive Maintenance,
+DT00604,EQ0071,A04,,2026-07-27 09:11:00,2026-07-27 20:39:00,Planned,Preventive Maintenance,
+DT00605,EQ0062,A03,,2026-07-28 08:27:00,2026-07-28 20:53:00,Planned,Preventive Maintenance,
+DT00606,EQ0054,A02,,2026-07-31 07:25:00,2026-07-31 17:33:00,Planned,Preventive Maintenance,
+DT00607,EQ0057,A02,,2026-07-31 08:22:00,2026-07-31 16:40:00,Planned,Preventive Maintenance,
+DT00608,EQ0077,A04,,2026-08-02 07:29:00,2026-08-02 17:35:00,Planned,Preventive Maintenance,
+DT00609,EQ0081,A05,,2026-08-03 07:41:00,2026-08-03 19:55:00,Planned,Preventive Maintenance,
+DT00610,EQ0079,A04,,2026-08-06 08:01:00,2026-08-06 15:22:00,Planned,Preventive Maintenance,
+DT00611,EQ0028,A04,W015,2026-08-06 08:07:00,2026-08-06 11:47:00,Planned,Preventive Maintenance,
+DT00612,EQ0009,A01,W005,2026-08-08 07:56:00,2026-08-08 12:27:00,Planned,Preventive Maintenance,
+DT00613,EQ0025,A04,W014,2026-08-09 08:44:00,2026-08-09 16:56:00,Planned,Preventive Maintenance,
+DT00614,EQ0048,A01,,2026-08-09 09:28:00,2026-08-10 10:28:00,Planned,Preventive Maintenance,
+DT00615,EQ0061,A03,,2026-08-10 08:39:00,2026-08-10 18:33:00,Planned,Preventive Maintenance,
+DT00616,EQ0035,A05,W020,2026-08-11 09:16:00,2026-08-11 15:45:00,Planned,Preventive Maintenance,
+DT00617,EQ0074,A04,,2026-08-13 07:04:00,2026-08-13 15:34:00,Planned,Preventive Maintenance,
+DT00618,EQ0058,A02,,2026-08-14 07:48:00,2026-08-14 17:38:00,Planned,Preventive Maintenance,
+DT00619,EQ0006,A01,W003,2026-08-15 08:53:00,2026-08-15 13:02:00,Planned,Preventive Maintenance,
+DT00620,EQ0051,A01,,2026-08-15 07:15:00,2026-08-15 17:03:00,Planned,Preventive Maintenance,
+DT00621,EQ0056,A02,,2026-08-16 07:28:00,2026-08-17 03:28:00,Planned,Preventive Maintenance,
+DT00622,EQ0082,A05,,2026-08-17 08:29:00,2026-08-17 19:11:00,Planned,Preventive Maintenance,
+DT00623,EQ0049,A01,,2026-08-17 09:06:00,2026-08-17 17:43:00,Planned,Preventive Maintenance,
+DT00624,EQ0019,A03,W010,2026-08-17 08:55:00,2026-08-17 13:20:00,Planned,Preventive Maintenance,
+DT00625,EQ0069,A03,,2026-08-19 08:42:00,2026-08-19 19:50:00,Planned,Preventive Maintenance,
+DT00626,EQ0093,A06,,2026-08-23 08:59:00,2026-08-23 20:41:00,Planned,Preventive Maintenance,
+DT00627,EQ0059,A02,,2026-08-24 09:23:00,2026-08-24 18:12:00,Planned,Preventive Maintenance,
+DT00628,EQ0027,A04,W015,2026-08-27 09:20:00,2026-08-27 16:25:00,Planned,Preventive Maintenance,
+DT00629,EQ0037,A05,W021,2026-08-31 07:34:00,2026-08-31 14:07:00,Planned,Preventive Maintenance,
+DT00630,EQ0096,A06,,2026-09-05 07:26:00,2026-09-05 20:29:00,Planned,Preventive Maintenance,
+DT00631,EQ0064,A03,,2026-09-13 09:23:00,2026-09-13 20:24:00,Planned,Preventive Maintenance,
+DT00632,EQ0085,A05,,2026-09-14 09:14:00,2026-09-14 19:32:00,Planned,Preventive Maintenance,
+DT00633,EQ0040,A06,W022,2026-09-17 07:57:00,2026-09-17 13:20:00,Planned,Preventive Maintenance,
+DT00634,EQ0072,A04,,2026-09-18 08:44:00,2026-09-18 22:04:00,Planned,Preventive Maintenance,
+DT00635,EQ0067,A03,,2026-09-18 08:11:00,2026-09-18 16:06:00,Planned,Preventive Maintenance,
+DT00636,EQ0078,A04,,2026-09-20 08:39:00,2026-09-20 22:09:00,Planned,Preventive Maintenance,
+DT00637,EQ0087,A05,,2026-09-20 08:53:00,2026-09-20 18:23:00,Planned,Preventive Maintenance,
+DT00638,EQ0095,A06,,2026-09-21 07:51:00,2026-09-21 17:50:00,Planned,Preventive Maintenance,
+DT00639,EQ0041,A06,W023,2026-09-23 08:31:00,2026-09-23 18:59:00,Planned,Preventive Maintenance,
+DT00640,EQ0071,A04,,2026-09-27 08:25:00,2026-09-27 22:16:00,Planned,Preventive Maintenance,
+DT00641,EQ0030,A04,W016,2026-10-01 07:09:00,2026-10-01 10:49:00,Planned,Preventive Maintenance,
+DT00642,EQ0081,A05,,2026-10-03 08:27:00,2026-10-03 20:34:00,Planned,Preventive Maintenance,
+DT00643,EQ0075,A04,,2026-10-03 09:12:00,2026-10-03 22:25:00,Planned,Preventive Maintenance,
+DT00644,EQ0055,A02,,2026-10-04 09:35:00,2026-10-04 19:51:00,Planned,Preventive Maintenance,
+DT00645,EQ0044,A06,W024,2026-10-05 07:09:00,2026-10-05 12:23:00,Planned,Preventive Maintenance,
+DT00646,EQ0038,A05,W021,2026-10-06 08:41:00,2026-10-06 12:41:00,Planned,Preventive Maintenance,
+DT00647,EQ0015,A02,W008,2026-10-07 07:43:00,2026-10-07 11:02:00,Planned,Preventive Maintenance,
+DT00648,EQ0065,A03,,2026-10-09 09:29:00,2026-10-09 20:48:00,Planned,Preventive Maintenance,
+DT00649,EQ0043,A06,W024,2026-10-09 07:03:00,2026-10-09 17:37:00,Planned,Preventive Maintenance,
+DT00650,EQ0061,A03,,2026-10-10 07:21:00,2026-10-10 20:06:00,Planned,Preventive Maintenance,
+DT00651,EQ0084,A05,,2026-10-11 08:43:00,2026-10-11 19:32:00,Planned,Preventive Maintenance,
+DT00652,EQ0082,A05,,2026-10-17 09:34:00,2026-10-17 18:26:00,Planned,Preventive Maintenance,
+DT00653,EQ0046,A01,,2026-10-19 07:29:00,2026-10-19 14:24:00,Planned,Preventive Maintenance,
+DT00654,EQ0050,A01,,2026-10-19 07:57:00,2026-10-19 16:24:00,Planned,Preventive Maintenance,
+DT00655,EQ0062,A03,,2026-10-20 09:35:00,2026-10-20 18:37:00,Planned,Preventive Maintenance,
+DT00656,EQ0047,A01,,2026-10-23 09:01:00,2026-10-23 20:13:00,Planned,Preventive Maintenance,
+DT00657,EQ0016,A02,W009,2026-10-25 07:39:00,2026-10-25 15:29:00,Planned,Preventive Maintenance,
+DT00658,EQ0002,A01,W001,2026-10-25 09:01:00,2026-10-25 13:24:00,Planned,Preventive Maintenance,
+DT00659,EQ0034,A05,W019,2026-10-26 08:14:00,2026-10-26 12:56:00,Planned,Preventive Maintenance,
+DT00660,EQ0097,A06,,2026-10-29 08:16:00,2026-10-29 15:21:00,Planned,Preventive Maintenance,
+DT00661,EQ0023,A03,W012,2026-11-01 07:08:00,2026-11-01 11:52:00,Planned,Preventive Maintenance,
+DT00662,EQ0013,A02,W007,2026-11-03 09:30:00,2026-11-03 14:12:00,Planned,Preventive Maintenance,
+DT00663,EQ0068,A03,,2026-11-03 07:34:00,2026-11-03 16:48:00,Planned,Preventive Maintenance,
+DT00664,EQ0079,A04,,2026-11-05 08:51:00,2026-11-05 17:24:00,Planned,Preventive Maintenance,
+DT00665,EQ0032,A04,W017,2026-11-08 07:21:00,2026-11-08 11:43:00,Planned,Preventive Maintenance,
+DT00666,EQ0022,A03,W012,2026-11-11 08:22:00,2026-11-11 15:47:00,Planned,Preventive Maintenance,
+DT00667,EQ0074,A04,,2026-11-13 07:39:00,2026-11-13 17:44:00,Planned,Preventive Maintenance,
+DT00668,EQ0092,A06,,2026-11-13 07:23:00,2026-11-13 18:30:00,Planned,Preventive Maintenance,
+DT00669,EQ0026,A04,W014,2026-11-14 07:12:00,2026-11-14 12:43:00,Planned,Preventive Maintenance,
+DT00670,EQ0058,A02,,2026-11-15 07:20:00,2026-11-15 16:55:00,Planned,Preventive Maintenance,
+DT00671,EQ0049,A01,,2026-11-16 08:48:00,2026-11-16 19:09:00,Planned,Preventive Maintenance,
+DT00672,EQ0072,A04,,2026-11-19 09:26:00,2026-11-19 20:30:00,Planned,Preventive Maintenance,
+DT00673,EQ0069,A03,,2026-11-20 07:55:00,2026-11-20 15:10:00,Planned,Preventive Maintenance,
+DT00674,EQ0059,A02,,2026-11-22 08:04:00,2026-11-22 14:31:00,Planned,Preventive Maintenance,
+DT00675,EQ0024,A03,W013,2026-11-29 07:32:00,2026-11-29 10:51:00,Planned,Preventive Maintenance,
+DT90000,EQ9999,A04,W015,2024-12-14 09:21:00,2024-12-14 14:18:00,Planned,Preventive Maintenance,
+DT90001,EQ9999,A04,W015,2025-06-14 09:16:00,2025-06-14 15:41:00,Planned,Preventive Maintenance,
+DT90002,EQ9999,A03,,2025-10-10 08:10:00,2025-10-10 17:50:00,Planned,Preventive Maintenance,
+DT00571,EQ0042,A06,W023,2026-06-01 09:23:00,2026-06-01 14:15:00,Planned,Preventive Maintenance,
+DT00203,EQ0078,A04,,2026-09-25 21:16:00,2026-09-26 06:26:00,Unplanned,Equipment Failure,Governor fault
+DT00301,EQ0089,A05,,2025-03-14 09:03:00,2025-03-14 15:31:00,Planned,Preventive Maintenance,
+DT00625,EQ0069,A03,,2026-08-19 08:42:00,2026-08-19 19:50:00,Planned,Preventive Maintenance,
+DT00089,EQ0065,A03,,2025-09-15 16:12:00,2025-09-16 09:07:00,Unplanned,Equipment Failure,Fuel system fault
+DT00616,EQ0035,A05,W020,2026-08-11 09:16:00,2026-08-11 15:45:00,Planned,Preventive Maintenance,

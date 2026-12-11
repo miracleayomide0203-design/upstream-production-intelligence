@@ -1,0 +1,9 @@
+item,true,estimated,ci,note
+Weibull beta - Crude Export Pump,1.5,1.46,"[1.06, 2.05]",Renewal fit; PM age resets mean estimate is not a pure lifetime beta
+Weibull beta - ESP,1.6,2.23,"[1.50, 4.33]",Renewal fit; PM age resets mean estimate is not a pure lifetime beta
+Weibull beta - Gas Compressor,1.3,1.22,"[1.01, 1.51]",Renewal fit; PM age resets mean estimate is not a pure lifetime beta
+Weibull beta - Power Generator,1.2,1.08,"[0.91, 1.37]",Renewal fit; PM age resets mean estimate is not a pure lifetime beta
+Weibull beta - Rod Pump Unit,1.4,0.69,"[0.50, 1.22]",Renewal fit; PM age resets mean estimate is not a pure lifetime beta
+Weibull beta - Water Injection Pump,1.4,1.4,"[1.02, 2.39]",Renewal fit; PM age resets mean estimate is not a pure lifetime beta
+Weibull beta - Wellhead & Choke,1.0,0.89,"[0.61, 1.53]",Renewal fit; PM age resets mean estimate is not a pure lifetime beta
+Overdue-PM hazard multiplier (wear-out classes),1.5,1.64,"[0.90, 2.77]",Pooled across all PM classes incl. random-failure classes (dilutes effect)

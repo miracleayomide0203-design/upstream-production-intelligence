@@ -1,0 +1,120 @@
+{
+  "splits": {
+    "train": [
+      "2024-12-01",
+      "2026-02-28"
+    ],
+    "valid": [
+      "2026-03-15",
+      "2026-05-17"
+    ],
+    "test": [
+      "2026-06-01",
+      "2026-11-16"
+    ]
+  },
+  "horizon_days": 14,
+  "rows": {
+    "train": 44269,
+    "valid": 6234,
+    "test": 16412
+  },
+  "positives": {
+    "train": 1861,
+    "valid": 202,
+    "test": 866
+  },
+  "base_rate_test": 0.05276626858396295,
+  "valid_gbm": {
+    "precision": 0.6190476190476191,
+    "recall": 0.12871287128712872,
+    "f1": 0.21311475409836064,
+    "roc_auc": 0.5387898206266251,
+    "pr_auc": 0.1610612190024536,
+    "alerts": 42,
+    "threshold": 0.7486177009973304
+  },
+  "test_comparison": {
+    "Baseline A: sensor alarm rule": {
+      "precision": 0.4707259953161593,
+      "recall": 0.23210161662817552,
+      "f1": 0.3109048723897912,
+      "roc_auc": 0.6831876656597465,
+      "pr_auc": 0.23762548843428336,
+      "alerts": 427,
+      "threshold": 1.0,
+      "events_caught": 41,
+      "events_total": 71,
+      "event_recall": 0.5774647887323944,
+      "alerts_per_week": 17.68639053254438
+    },
+    "Baseline B: history-only logistic": {
+      "precision": 0.10027855153203342,
+      "recall": 0.04157043879907621,
+      "f1": 0.05877551020408163,
+      "roc_auc": 0.6399282439450351,
+      "pr_auc": 0.08244863216403911,
+      "alerts": 359,
+      "threshold": 0.7590072500430725,
+      "events_caught": 4,
+      "events_total": 71,
+      "event_recall": 0.056338028169014086,
+      "alerts_per_week": 14.8698224852071
+    },
+    "Gradient boosting (sensors + history)": {
+      "precision": 0.6229508196721312,
+      "recall": 0.3071593533487298,
+      "f1": 0.411446249033256,
+      "roc_auc": 0.6765234308729602,
+      "pr_auc": 0.3817920139570494,
+      "alerts": 427,
+      "threshold": 0.7486177009973304,
+      "events_caught": 41,
+      "events_total": 71,
+      "event_recall": 0.5774647887323944,
+      "alerts_per_week": 17.68639053254438
+    }
+  },
+  "top_features": [
+    {
+      "feature": "vibration_mm_s_max7_rel",
+      "importance": 0.04025932468275989,
+      "std": 0.003505806179123927
+    },
+    {
+      "feature": "vibration_mm_s_slope14",
+      "importance": 0.038640094056108264,
+      "std": 0.0035403623991036174
+    },
+    {
+      "feature": "vibration_mm_s_rel7",
+      "importance": 0.03133131961957876,
+      "std": 0.002502046469934326
+    },
+    {
+      "feature": "temperature_c_slope14",
+      "importance": 0.01403804787456483,
+      "std": 0.0016860841513690046
+    },
+    {
+      "feature": "pressure_bar_slope14",
+      "importance": 0.012276531248140488,
+      "std": 0.0011612153000789569
+    },
+    {
+      "feature": "pressure_bar_rel7",
+      "importance": 0.010923764659132784,
+      "std": 0.001093300826094335
+    },
+    {
+      "feature": "temperature_c_m7",
+      "importance": 0.008988338354221082,
+      "std": 0.0034208133406601624
+    },
+    {
+      "feature": "load_pct_m7",
+      "importance": 0.007959029627645432,
+      "std": 0.0007965094196833423
+    }
+  ]
+}

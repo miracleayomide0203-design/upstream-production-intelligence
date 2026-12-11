@@ -1,0 +1,7 @@
+asset_id,field_id,asset_name,asset_type,commission_year,design_capacity_bopd
+A01,F01,Aurora Central Processing Facility,CPF,1992,10000
+A02,F01,Aurora North Flow Station,Flow Station,1998,6000
+A03,F02,Boreal Flow Station 1,Flow Station,1997,8000
+A04,F02,Boreal Flow Station 2,Flow Station,2003,7100
+A05,F03,Cobalt Production Platform,Offshore Platform,2012,10100
+A06,F04,Dunmore Flow Station,Flow Station,2005,4500

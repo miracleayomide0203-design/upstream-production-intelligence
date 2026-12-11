@@ -1,0 +1,146 @@
+month,equipment_class,failures
+2024-12,Control System,1
+2024-12,Crude Export Pump,1
+2024-12,Gas Compressor,3
+2024-12,Gas Lift System,1
+2024-12,Production Separator,1
+2024-12,Rod Pump Unit,1
+2024-12,Water Injection Pump,1
+2024-12,Wellhead & Choke,1
+2025-01,Control System,1
+2025-01,ESP,3
+2025-01,Gas Compressor,2
+2025-01,Power Generator,1
+2025-01,Production Separator,1
+2025-01,Rod Pump Unit,1
+2025-02,Control System,1
+2025-02,Crude Export Pump,1
+2025-02,Gas Compressor,2
+2025-02,Gas Lift System,1
+2025-02,Production Separator,1
+2025-02,Water Injection Pump,1
+2025-03,Crude Export Pump,1
+2025-03,ESP,1
+2025-03,Gas Compressor,1
+2025-03,Power Generator,1
+2025-03,Production Separator,1
+2025-03,Water Injection Pump,1
+2025-03,Wellhead & Choke,3
+2025-04,Crude Export Pump,1
+2025-04,Power Generator,3
+2025-04,Production Separator,1
+2025-04,Rod Pump Unit,2
+2025-04,Wellhead & Choke,1
+2025-05,Crude Export Pump,2
+2025-05,Power Generator,2
+2025-05,Rod Pump Unit,1
+2025-05,Wellhead & Choke,1
+2025-06,Gas Compressor,2
+2025-06,Gas Lift System,1
+2025-06,Rod Pump Unit,2
+2025-07,Control System,1
+2025-07,Crude Export Pump,2
+2025-07,Gas Compressor,1
+2025-07,Gas Lift System,1
+2025-07,Power Generator,4
+2025-07,Production Separator,1
+2025-07,Rod Pump Unit,1
+2025-07,Wellhead & Choke,3
+2025-08,Crude Export Pump,4
+2025-08,Gas Compressor,2
+2025-08,Gas Lift System,1
+2025-08,Power Generator,2
+2025-08,Rod Pump Unit,1
+2025-08,Water Injection Pump,1
+2025-08,Wellhead & Choke,3
+2025-09,Control System,4
+2025-09,Crude Export Pump,1
+2025-09,ESP,2
+2025-09,Gas Compressor,2
+2025-09,Power Generator,3
+2025-09,Rod Pump Unit,1
+2025-10,Crude Export Pump,2
+2025-10,ESP,1
+2025-10,Gas Compressor,1
+2025-10,Power Generator,1
+2025-10,Rod Pump Unit,1
+2025-11,Control System,1
+2025-11,Crude Export Pump,2
+2025-11,Gas Compressor,3
+2025-11,Power Generator,2
+2025-11,Production Separator,1
+2025-11,Water Injection Pump,2
+2025-11,Wellhead & Choke,1
+2025-12,Control System,1
+2025-12,Crude Export Pump,2
+2025-12,ESP,2
+2025-12,Gas Compressor,2
+2025-12,Power Generator,1
+2025-12,Rod Pump Unit,1
+2025-12,Water Injection Pump,2
+2025-12,Wellhead & Choke,1
+2026-01,Crude Export Pump,1
+2026-01,ESP,1
+2026-01,Gas Compressor,2
+2026-01,Power Generator,3
+2026-01,Production Separator,1
+2026-02,Gas Compressor,1
+2026-02,Production Separator,2
+2026-02,Water Injection Pump,1
+2026-03,Crude Export Pump,1
+2026-03,ESP,1
+2026-03,Gas Compressor,3
+2026-03,Gas Lift System,1
+2026-03,Power Generator,4
+2026-03,Production Separator,1
+2026-03,Wellhead & Choke,1
+2026-04,ESP,1
+2026-04,Gas Compressor,1
+2026-04,Power Generator,1
+2026-04,Wellhead & Choke,2
+2026-05,Crude Export Pump,2
+2026-05,ESP,1
+2026-05,Gas Compressor,1
+2026-05,Rod Pump Unit,1
+2026-05,Water Injection Pump,1
+2026-05,Wellhead & Choke,1
+2026-06,Crude Export Pump,1
+2026-06,ESP,1
+2026-06,Gas Compressor,1
+2026-06,Gas Lift System,1
+2026-06,Power Generator,6
+2026-06,Production Separator,1
+2026-06,Wellhead & Choke,3
+2026-07,Crude Export Pump,2
+2026-07,Gas Compressor,1
+2026-07,Gas Lift System,1
+2026-07,Power Generator,1
+2026-07,Production Separator,1
+2026-07,Water Injection Pump,2
+2026-07,Wellhead & Choke,2
+2026-08,Crude Export Pump,1
+2026-08,ESP,1
+2026-08,Gas Compressor,1
+2026-08,Gas Lift System,1
+2026-08,Power Generator,2
+2026-08,Production Separator,1
+2026-08,Wellhead & Choke,1
+2026-09,Crude Export Pump,1
+2026-09,ESP,1
+2026-09,Gas Compressor,1
+2026-09,Power Generator,6
+2026-09,Rod Pump Unit,1
+2026-09,Water Injection Pump,1
+2026-09,Wellhead & Choke,3
+2026-10,ESP,2
+2026-10,Gas Compressor,3
+2026-10,Power Generator,4
+2026-10,Production Separator,1
+2026-10,Water Injection Pump,2
+2026-10,Wellhead & Choke,1
+2026-11,Crude Export Pump,3
+2026-11,ESP,1
+2026-11,Gas Compressor,5
+2026-11,Gas Lift System,1
+2026-11,Power Generator,1
+2026-11,Wellhead & Choke,2

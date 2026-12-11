@@ -1,0 +1,120 @@
+field_name,asset_id,well_id,loss_category,lost_oil_bbl
+Aurora,A01,W001,Planned Maintenance,18749.8
+Aurora,A01,W001,Third-Party Export Restriction,23253.9
+Aurora,A01,W001,Unplanned Equipment Failure,21717.8
+Aurora,A01,W001,Weather / Flooding,2971.1
+Aurora,A01,W002,Planned Maintenance,20166.3
+Aurora,A01,W002,Third-Party Export Restriction,24805.399999999998
+Aurora,A01,W002,Unplanned Equipment Failure,24233.5
+Aurora,A01,W002,Weather / Flooding,3231.4
+Aurora,A01,W002,Well / Reservoir Intervention,29602.5
+Aurora,A01,W003,Planned Maintenance,10619.3
+Aurora,A01,W003,Third-Party Export Restriction,12999.2
+Aurora,A01,W003,Unplanned Equipment Failure,23861.8
+Aurora,A01,W003,Weather / Flooding,1588.5
+Aurora,A01,W003,Well / Reservoir Intervention,12538.5
+Aurora,A01,W004,Planned Maintenance,10794.1
+Aurora,A01,W004,Third-Party Export Restriction,13695.1
+Aurora,A01,W004,Unplanned Equipment Failure,20497.3
+Aurora,A01,W004,Weather / Flooding,1791.6
+Aurora,A01,W004,Well / Reservoir Intervention,1664.3
+Aurora,A01,W005,Planned Maintenance,12932.6
+Aurora,A01,W005,Third-Party Export Restriction,21500.1
+Aurora,A01,W005,Unplanned Equipment Failure,4194.1
+Aurora,A01,W005,Weather / Flooding,2860.2
+Aurora,A01,W005,Well / Reservoir Intervention,1709.0
+Aurora,A02,W006,Planned Maintenance,14592.3
+Aurora,A02,W006,Third-Party Export Restriction,9676.9
+Aurora,A02,W006,Unplanned Equipment Failure,43543.2
+Aurora,A02,W006,Weather / Flooding,4774.0
+Aurora,A02,W006,Well / Reservoir Intervention,10632.9
+Aurora,A02,W007,Planned Maintenance,16549.8
+Aurora,A02,W007,Third-Party Export Restriction,10299.0
+Aurora,A02,W007,Unplanned Equipment Failure,14850.5
+Aurora,A02,W007,Weather / Flooding,5096.6
+Aurora,A02,W007,Well / Reservoir Intervention,23327.2
+Aurora,A02,W008,Planned Maintenance,7135.4
+Aurora,A02,W008,Third-Party Export Restriction,3708.0
+Aurora,A02,W008,Unplanned Equipment Failure,6259.8
+Aurora,A02,W008,Weather / Flooding,1924.3
+Aurora,A02,W008,Well / Reservoir Intervention,4875.3
+Aurora,A02,W009,Planned Maintenance,6727.7
+Aurora,A02,W009,Third-Party Export Restriction,3446.4
+Aurora,A02,W009,Unplanned Equipment Failure,3615.3
+Aurora,A02,W009,Weather / Flooding,1751.0
+Aurora,A02,W009,Well / Reservoir Intervention,4271.9
+Boreal,A03,W010,Planned Maintenance,16820.7
+Boreal,A03,W010,Third-Party Export Restriction,22190.2
+Boreal,A03,W010,Unplanned Equipment Failure,14389.8
+Boreal,A03,W010,Weather / Flooding,5251.0
+Boreal,A03,W010,Well / Reservoir Intervention,18647.4
+Boreal,A03,W011,Planned Maintenance,18440.2
+Boreal,A03,W011,Third-Party Export Restriction,23738.1
+Boreal,A03,W011,Unplanned Equipment Failure,14637.0
+Boreal,A03,W011,Weather / Flooding,5550.8
+Boreal,A03,W011,Well / Reservoir Intervention,13271.2
+Boreal,A03,W012,Planned Maintenance,18340.5
+Boreal,A03,W012,Third-Party Export Restriction,24535.0
+Boreal,A03,W012,Unplanned Equipment Failure,14096.5
+Boreal,A03,W012,Weather / Flooding,5652.5
+Boreal,A03,W012,Well / Reservoir Intervention,13152.9
+Boreal,A03,W013,Planned Maintenance,8369.6
+Boreal,A03,W013,Third-Party Export Restriction,15774.3
+Boreal,A03,W013,Unplanned Equipment Failure,2597.6
+Boreal,A03,W013,Weather / Flooding,3737.2999999999997
+Boreal,A03,W013,Well / Reservoir Intervention,6393.2
+Boreal,A04,W014,Planned Maintenance,12277.3
+Boreal,A04,W014,Third-Party Export Restriction,13427.7
+Boreal,A04,W014,Unplanned Equipment Failure,15579.5
+Boreal,A04,W014,Weather / Flooding,4523.7
+Boreal,A04,W014,Well / Reservoir Intervention,6597.0
+Boreal,A04,W015,Planned Maintenance,13774.1
+Boreal,A04,W015,Third-Party Export Restriction,14712.5
+Boreal,A04,W015,Unplanned Equipment Failure,14734.4
+Boreal,A04,W015,Weather / Flooding,5109.4
+Boreal,A04,W015,Well / Reservoir Intervention,4766.4
+Boreal,A04,W016,Planned Maintenance,16443.0
+Boreal,A04,W016,Third-Party Export Restriction,17749.7
+Boreal,A04,W016,Unplanned Equipment Failure,18761.5
+Boreal,A04,W016,Weather / Flooding,6038.2
+Boreal,A04,W016,Well / Reservoir Intervention,8651.8
+Boreal,A04,W017,Planned Maintenance,9697.2
+Boreal,A04,W017,Third-Party Export Restriction,10099.5
+Boreal,A04,W017,Unplanned Equipment Failure,11581.1
+Boreal,A04,W017,Weather / Flooding,3511.8
+Boreal,A04,W017,Well / Reservoir Intervention,3358.8
+Cobalt,A05,W018,Planned Maintenance,14144.0
+Cobalt,A05,W018,Third-Party Export Restriction,10883.8
+Cobalt,A05,W018,Unplanned Equipment Failure,6303.3
+Cobalt,A05,W018,Weather / Flooding,1118.1999999999998
+Cobalt,A05,W018,Well / Reservoir Intervention,9086.8
+Cobalt,A05,W019,Planned Maintenance,7498.3
+Cobalt,A05,W019,Third-Party Export Restriction,5875.1
+Cobalt,A05,W019,Unplanned Equipment Failure,3910.7
+Cobalt,A05,W019,Weather / Flooding,592.8
+Cobalt,A05,W019,Well / Reservoir Intervention,9312.5
+Cobalt,A05,W020,Planned Maintenance,21068.7
+Cobalt,A05,W020,Third-Party Export Restriction,11069.3
+Cobalt,A05,W020,Unplanned Equipment Failure,25063.1
+Cobalt,A05,W020,Weather / Flooding,1108.0
+Cobalt,A05,W020,Well / Reservoir Intervention,18113.6
+Cobalt,A05,W021,Planned Maintenance,20428.1
+Cobalt,A05,W021,Third-Party Export Restriction,10493.4
+Cobalt,A05,W021,Unplanned Equipment Failure,25902.4
+Cobalt,A05,W021,Weather / Flooding,1054.9
+Cobalt,A05,W021,Well / Reservoir Intervention,12081.4
+Dunmore,A06,W022,Planned Maintenance,13226.4
+Dunmore,A06,W022,Third-Party Export Restriction,12000.4
+Dunmore,A06,W022,Unplanned Equipment Failure,21110.6
+Dunmore,A06,W022,Weather / Flooding,2162.8
+Dunmore,A06,W022,Well / Reservoir Intervention,13036.6
+Dunmore,A06,W023,Planned Maintenance,13457.7
+Dunmore,A06,W023,Third-Party Export Restriction,10743.9
+Dunmore,A06,W023,Unplanned Equipment Failure,7566.4
+Dunmore,A06,W023,Weather / Flooding,1896.1
+Dunmore,A06,W023,Well / Reservoir Intervention,7472.8
+Dunmore,A06,W024,Planned Maintenance,10284.3
+Dunmore,A06,W024,Third-Party Export Restriction,8529.8
+Dunmore,A06,W024,Unplanned Equipment Failure,7867.7
+Dunmore,A06,W024,Weather / Flooding,1571.5
+Dunmore,A06,W024,Well / Reservoir Intervention,3690.8

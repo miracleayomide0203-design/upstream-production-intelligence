@@ -1,0 +1,21 @@
+loss_category,loss_subcategory,lost_oil_bbl,share_pct,cumulative_pct
+Third-Party Export Restriction,Third-Party Export Restriction,335207.0,24.91,24.91
+Well / Reservoir Intervention,Well / Reservoir Intervention,236255.0,17.56,42.46
+Unplanned Equipment Failure,ESP,129521.0,9.62,52.09
+Planned Maintenance,Planned Turnaround,116242.0,8.64,60.73
+Unplanned Equipment Failure,Gas Compressor,101673.0,7.56,68.28
+Weather / Flooding,Weather / Flooding,74868.0,5.56,73.85
+Planned Maintenance,Production Separator,59425.0,4.42,78.26
+Unplanned Equipment Failure,Crude Export Pump,45055.0,3.35,81.61
+Planned Maintenance,Gas Compressor,44869.0,3.33,84.94
+Planned Maintenance,Crude Export Pump,43251.0,3.21,88.16
+Planned Maintenance,Power Generator,37559.0,2.79,90.95
+Unplanned Equipment Failure,Power Generator,25788.0,1.92,92.86
+Unplanned Equipment Failure,Production Separator,22645.0,1.68,94.55
+Planned Maintenance,Wellhead & Choke,17993.0,1.34,95.88
+Unplanned Equipment Failure,Wellhead & Choke,17047.0,1.27,97.15
+Unplanned Equipment Failure,Rod Pump Unit,12781.0,0.95,98.1
+Unplanned Equipment Failure,Control System,7339.0,0.55,98.65
+Planned Maintenance,Gas Lift System,7261.0,0.54,99.19
+Planned Maintenance,Rod Pump Unit,5937.0,0.44,99.63
+Unplanned Equipment Failure,Gas Lift System,5026.0,0.37,100.0

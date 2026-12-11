@@ -1,0 +1,25 @@
+well_id,field_id,lost_oil_bbl,well_name,lift_type
+W002,F01,102039.1,Aurora-02,ESP
+W006,F01,83219.3,Aurora-06,ESP
+W010,F02,77299.1,Boreal-10,Gas Lift
+W020,F03,76422.7,Cobalt-20,Gas Lift
+W012,F02,75777.4,Boreal-12,Gas Lift
+W011,F02,75637.3,Boreal-11,Gas Lift
+W007,F01,70123.1,Aurora-07,ESP
+W021,F03,69960.2,Cobalt-21,Gas Lift
+W016,F02,67644.2,Boreal-16,Gas Lift
+W001,F01,66692.6,Aurora-01,ESP
+W003,F01,61607.3,Aurora-03,ESP
+W022,F04,61536.8,Dunmore-22,ESP
+W015,F02,53096.8,Boreal-15,Gas Lift
+W014,F02,52405.2,Boreal-14,Gas Lift
+W004,F01,48442.4,Aurora-04,ESP
+W005,F01,43196.0,Aurora-05,Natural Flow
+W018,F03,41536.1,Cobalt-18,Natural Flow
+W023,F04,41136.9,Dunmore-23,Rod Pump
+W017,F02,38248.4,Boreal-17,Gas Lift
+W013,F02,36872.0,Boreal-13,Natural Flow
+W024,F04,31944.1,Dunmore-24,Rod Pump
+W019,F03,27189.4,Cobalt-19,Natural Flow
+W008,F01,23902.8,Aurora-08,Rod Pump
+W009,F01,19812.3,Aurora-09,Rod Pump

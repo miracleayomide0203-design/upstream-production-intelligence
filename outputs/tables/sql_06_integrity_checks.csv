@@ -1,0 +1,9 @@
+check_name,violations
+production -> wells,0
+downtime -> equipment,0
+work_orders -> equipment,0
+costs -> work_orders,0
+losses -> wells,0
+"duplicate (well,date)",0
+negative volumes,0
+event end before start,0

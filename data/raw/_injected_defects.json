@@ -1,0 +1,19 @@
+{
+  "production_alt_date_format": 175,
+  "production_wellid_format": 60,
+  "production_missing_oil": 105,
+  "production_negative_water": 15,
+  "production_oil_10x_spike": 12,
+  "production_gas_in_mmscf": 719,
+  "production_duplicates": 40,
+  "downtime_start_end_swapped": 8,
+  "downtime_missing_end": 5,
+  "downtime_orphan_equipment": 3,
+  "downtime_duplicates": 6,
+  "cost_duplicates": 12,
+  "workorder_orphan_equipment": 4,
+  "params_missing": 1430,
+  "params_sentinel_9999": 40,
+  "params_temp_in_fahrenheit": 1037,
+  "fluid_watercut_as_fraction": 18
+}

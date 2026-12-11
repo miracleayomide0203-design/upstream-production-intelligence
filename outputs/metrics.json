@@ -1,0 +1,235 @@
+{
+  "disclaimer": "Independent portfolio project. All data is synthetic and generated programmatically (seed 42). Results do not represent any real company.",
+  "period": {
+    "start": "2024-12-01",
+    "end": "2026-11-30",
+    "days": 730,
+    "n_wells": 24,
+    "n_equipment": 98,
+    "n_daily_records": 17520
+  },
+  "production": {
+    "actual_oil_bbl": 18822809.65,
+    "target_oil_bbl": 20416428.0,
+    "attainment_pct": 92.19443112183971,
+    "attainment_y1_pct": 94.66178598624924,
+    "attainment_y2_pct": 89.33625810808583,
+    "avg_bopd": 25784.670753424656,
+    "avg_bopd_y1": 28417.603013698634,
+    "avg_bopd_y2": 23151.738493150686,
+    "gap_bbl": 1593618.3500000015,
+    "logged_loss_bbl": 1345741.5,
+    "efficiency_pct": 93.32752516533643,
+    "water_cut_start_pct": 44.29486814006022,
+    "water_cut_end_pct": 54.50611657575914,
+    "total_gas_mscf": 22186320.6,
+    "total_boe": 22520529.75
+  },
+  "losses": {
+    "by_category": {
+      "Unplanned Equipment Failure": 366874.9,
+      "Third-Party Export Restriction": 335206.7,
+      "Planned Maintenance": 332537.4,
+      "Well / Reservoir Intervention": 236254.8,
+      "Weather / Flooding": 74867.7
+    },
+    "top_drivers": [
+      {
+        "driver": "Third-Party Export Restriction",
+        "lost_oil_bbl": 335206.7,
+        "share_pct": 24.908699033209572
+      },
+      {
+        "driver": "Well / Reservoir Intervention",
+        "lost_oil_bbl": 236254.8,
+        "share_pct": 17.555734143592957
+      },
+      {
+        "driver": "ESP failure",
+        "lost_oil_bbl": 129521.4,
+        "share_pct": 9.62453784772187
+      },
+      {
+        "driver": "Planned: Planned Turnaround",
+        "lost_oil_bbl": 116242.1,
+        "share_pct": 8.637773301930572
+      },
+      {
+        "driver": "Gas Compressor failure",
+        "lost_oil_bbl": 101672.6,
+        "share_pct": 7.555135960360887
+      },
+      {
+        "driver": "Weather / Flooding",
+        "lost_oil_bbl": 74867.7,
+        "share_pct": 5.563304691131246
+      },
+      {
+        "driver": "Planned: Production Separator",
+        "lost_oil_bbl": 59425.3,
+        "share_pct": 4.415803480831943
+      },
+      {
+        "driver": "Crude Export Pump failure",
+        "lost_oil_bbl": 45055.4,
+        "share_pct": 3.3479981110785393
+      }
+    ],
+    "waterfall": [
+      {
+        "component": "Business-plan target",
+        "bbl": 20416428.0,
+        "share_of_gap_pct": NaN
+      },
+      {
+        "component": "Plan vs test potential (decline / plan optimism)",
+        "bbl": 2137.050000000745,
+        "share_of_gap_pct": 0.13410048899102744
+      },
+      {
+        "component": "Unplanned Equipment Failure",
+        "bbl": 366874.9,
+        "share_of_gap_pct": 23.021503235075052
+      },
+      {
+        "component": "Third-Party Export Restriction",
+        "bbl": 335206.7,
+        "share_of_gap_pct": 21.0343147717896
+      },
+      {
+        "component": "Planned Maintenance",
+        "bbl": 332537.4,
+        "share_of_gap_pct": 20.86681544549231
+      },
+      {
+        "component": "Well / Reservoir Intervention",
+        "bbl": 236254.8,
+        "share_of_gap_pct": 14.825055195931936
+      },
+      {
+        "component": "Weather / Flooding",
+        "bbl": 74867.7,
+        "share_of_gap_pct": 4.697969247153807
+      },
+      {
+        "component": "Unlogged loss & allocation variance",
+        "bbl": 245739.8000000005,
+        "share_of_gap_pct": 15.420241615566255
+      },
+      {
+        "component": "Actual production",
+        "bbl": 18822809.65,
+        "share_of_gap_pct": NaN
+      }
+    ]
+  },
+  "reliability": {
+    "n_failures": 233,
+    "unplanned_downtime_hrs": 7804.916666666666,
+    "repeat_failure_rate_pct": 26.180257510729614,
+    "fleet_availability_pct": 99.30277059453918,
+    "failure_trend": {
+      "failures_y1": 113,
+      "failures_y2": 120,
+      "rate_ratio": 1.0619469026548674,
+      "rr_ci_low": 0.8144500427084607,
+      "rr_ci_high": 1.385422794187296,
+      "p_value": 0.6943539507711092
+    },
+    "n_bad_actors": 7,
+    "bad_actor_failure_share_pct": 12.446351931330472,
+    "bad_actor_share_of_fleet_pct": 7.142857142857143
+  },
+  "pm": {
+    "rate_ratio": 1.638273503038808,
+    "rr_ci_low": 0.8999170924419314,
+    "rr_ci_high": 2.768148506814348,
+    "p_value": 0.06657047334678573,
+    "overdue_failures": 15,
+    "overdue_eq_days": 2922,
+    "ontime_failures": 199,
+    "ontime_eq_days": 63508,
+    "pm_compliance_pct": {
+      "Y1": 85.09803921568627,
+      "Y2": 74.45887445887446
+    }
+  },
+  "maintenance": {
+    "total_cost_usd": 12891821.010000002,
+    "cost_in_window_usd": 12834465.870000001,
+    "cost_per_boe": 0.5699007089298155,
+    "corrective_share_pct": 76.01000620780415,
+    "preventive_share_pct": 8.294991445898145,
+    "esp_cost_share_pct": 39.51656671348712,
+    "backlog_start": {
+      "date": "2024-12-01",
+      "open_wos": 17,
+      "open_labour_hrs": 211.9,
+      "backlog_crew_weeks": 7.0633333333333335,
+      "open_over_30d": 0
+    },
+    "backlog_end": {
+      "date": "2026-11-29",
+      "open_wos": 79,
+      "open_labour_hrs": 623.7,
+      "backlog_crew_weeks": 20.790000000000003,
+      "open_over_30d": 45
+    },
+    "backlog_crew_capacity_hrs_per_week": 30.0,
+    "cost_y1": 5499726.92,
+    "cost_y2": 7334738.949999999
+  },
+  "rca": {
+    "r2": 0.7488999024747552,
+    "n_obs": 576,
+    "top": [
+      {
+        "feature": "well_equip_failure_hrs",
+        "std_coef": 3.2395601096255824,
+        "ci_low": 2.8118851903137605,
+        "ci_high": 3.671547293982148,
+        "r2_drop": 0.18143140916314537
+      },
+      {
+        "feature": "well_intervention_hrs",
+        "std_coef": 2.9238734406985234,
+        "ci_low": 2.5632988261665393,
+        "ci_high": 3.2769457950157226,
+        "r2_drop": 0.15354013365576658
+      },
+      {
+        "feature": "month_index",
+        "std_coef": 2.8901791643583583,
+        "ci_low": 2.535003775027729,
+        "ci_high": 3.1651504324056523,
+        "r2_drop": 0.13830539682983245
+      },
+      {
+        "feature": "export_restriction_hrs",
+        "std_coef": 2.329063740172802,
+        "ci_low": 2.0750973568079143,
+        "ci_high": 2.627879329802124,
+        "r2_drop": 0.09550650859471244
+      },
+      {
+        "feature": "weather_hrs",
+        "std_coef": 1.34996100433935,
+        "ci_low": 0.7589301401007517,
+        "ci_high": 1.8543064793275874,
+        "r2_drop": 0.03129048796204992
+      },
+      {
+        "feature": "facility_equip_failure_hrs",
+        "std_coef": 1.2879978789299062,
+        "ci_low": 0.8409568500610688,
+        "ci_high": 1.702523808726026,
+        "r2_drop": 0.025931258586505357
+      }
+    ]
+  },
+  "scenario_base": {
+    "actual_12m": 8450384.55,
+    "target_12m": 9459076.0,
+    "attainment_12m": 89.33625810808583
+  }
+}

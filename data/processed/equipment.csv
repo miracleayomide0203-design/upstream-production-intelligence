@@ -1,0 +1,99 @@
+equipment_id,equipment_tag,equipment_class,asset_id,well_id,manufacturer,install_date,criticality,pm_interval_days
+EQ0001,Aurora-01-E,ESP,A01,W001,Vendor D,2015-08-04,A,
+EQ0002,Aurora-01-WH,Wellhead & Choke,A01,W001,Vendor D,2023-02-18,A,180.0
+EQ0003,Aurora-02-E,ESP,A01,W002,Vendor B,2017-05-16,A,
+EQ0004,Aurora-02-WH,Wellhead & Choke,A01,W002,Vendor A,2014-08-30,A,180.0
+EQ0005,Aurora-03-E,ESP,A01,W003,Vendor D,2022-09-05,A,
+EQ0006,Aurora-03-WH,Wellhead & Choke,A01,W003,Vendor C,2022-06-04,A,180.0
+EQ0007,Aurora-04-E,ESP,A01,W004,Vendor C,2022-07-25,A,
+EQ0008,Aurora-04-WH,Wellhead & Choke,A01,W004,Vendor C,2024-02-15,A,180.0
+EQ0009,Aurora-05-WH,Wellhead & Choke,A01,W005,Vendor A,2022-04-26,A,180.0
+EQ0010,Aurora-06-E,ESP,A02,W006,Vendor B,2017-05-31,A,
+EQ0011,Aurora-06-WH,Wellhead & Choke,A02,W006,Vendor D,2019-09-27,A,180.0
+EQ0012,Aurora-07-E,ESP,A02,W007,Vendor D,2018-06-07,A,
+EQ0013,Aurora-07-WH,Wellhead & Choke,A02,W007,Vendor D,2014-05-09,A,180.0
+EQ0014,Aurora-08-RPU,Rod Pump Unit,A02,W008,Vendor B,2022-03-27,A,90.0
+EQ0015,Aurora-08-WH,Wellhead & Choke,A02,W008,Vendor A,2021-06-08,A,180.0
+EQ0016,Aurora-09-RPU,Rod Pump Unit,A02,W009,Vendor D,2019-06-22,A,90.0
+EQ0017,Aurora-09-WH,Wellhead & Choke,A02,W009,Vendor A,2019-12-22,A,180.0
+EQ0018,Boreal-10-GLS,Gas Lift System,A03,W010,Vendor D,2023-03-05,A,180.0
+EQ0019,Boreal-10-WH,Wellhead & Choke,A03,W010,Vendor A,2023-10-05,A,180.0
+EQ0020,Boreal-11-GLS,Gas Lift System,A03,W011,Vendor C,2023-03-16,A,180.0
+EQ0021,Boreal-11-WH,Wellhead & Choke,A03,W011,Vendor D,2013-09-29,A,180.0
+EQ0022,Boreal-12-GLS,Gas Lift System,A03,W012,Vendor B,2014-12-06,A,180.0
+EQ0023,Boreal-12-WH,Wellhead & Choke,A03,W012,Vendor C,2016-10-22,A,180.0
+EQ0024,Boreal-13-WH,Wellhead & Choke,A03,W013,Vendor C,2022-10-15,A,180.0
+EQ0025,Boreal-14-GLS,Gas Lift System,A04,W014,Vendor B,2018-04-26,A,180.0
+EQ0026,Boreal-14-WH,Wellhead & Choke,A04,W014,Vendor D,2018-12-03,A,180.0
+EQ0027,Boreal-15-GLS,Gas Lift System,A04,W015,Vendor C,2016-11-03,A,180.0
+EQ0028,Boreal-15-WH,Wellhead & Choke,A04,W015,Vendor A,2022-09-22,A,180.0
+EQ0029,Boreal-16-GLS,Gas Lift System,A04,W016,Vendor A,2019-06-19,A,180.0
+EQ0030,Boreal-16-WH,Wellhead & Choke,A04,W016,Vendor B,2020-01-17,A,180.0
+EQ0031,Boreal-17-GLS,Gas Lift System,A04,W017,Vendor C,2020-07-07,A,180.0
+EQ0032,Boreal-17-WH,Wellhead & Choke,A04,W017,Vendor A,2016-04-19,A,180.0
+EQ0033,Cobalt-18-WH,Wellhead & Choke,A05,W018,Vendor D,2013-03-14,A,180.0
+EQ0034,Cobalt-19-WH,Wellhead & Choke,A05,W019,Vendor D,2018-09-17,A,180.0
+EQ0035,Cobalt-20-GLS,Gas Lift System,A05,W020,Vendor B,2018-01-25,A,180.0
+EQ0036,Cobalt-20-WH,Wellhead & Choke,A05,W020,Vendor B,2016-09-08,A,180.0
+EQ0037,Cobalt-21-GLS,Gas Lift System,A05,W021,Vendor C,2018-02-06,A,180.0
+EQ0038,Cobalt-21-WH,Wellhead & Choke,A05,W021,Vendor A,2020-12-23,A,180.0
+EQ0039,Dunmore-22-E,ESP,A06,W022,Vendor A,2021-12-27,A,
+EQ0040,Dunmore-22-WH,Wellhead & Choke,A06,W022,Vendor C,2014-03-28,A,180.0
+EQ0041,Dunmore-23-RPU,Rod Pump Unit,A06,W023,Vendor D,2017-02-20,A,90.0
+EQ0042,Dunmore-23-WH,Wellhead & Choke,A06,W023,Vendor C,2015-10-30,A,180.0
+EQ0043,Dunmore-24-RPU,Rod Pump Unit,A06,W024,Vendor C,2013-05-09,A,90.0
+EQ0044,Dunmore-24-WH,Wellhead & Choke,A06,W024,Vendor D,2013-01-30,A,180.0
+EQ0045,A01-V-201,Production Separator,A01,,Vendor B,2017-05-20,A,365.0
+EQ0046,A01-P-301,Crude Export Pump,A01,,Vendor D,2015-01-05,B,90.0
+EQ0047,A01-G-401,Power Generator,A01,,Vendor A,2021-05-22,A,90.0
+EQ0048,A01-V-202,Production Separator,A01,,Vendor A,2023-04-03,A,365.0
+EQ0049,A01-P-302,Crude Export Pump,A01,,Vendor A,2022-05-10,B,90.0
+EQ0050,A01-G-402,Power Generator,A01,,Vendor A,2017-08-19,A,90.0
+EQ0051,A01-P-501,Water Injection Pump,A01,,Vendor C,2018-03-21,C,90.0
+EQ0052,A01-DCS,Control System,A01,,Vendor D,2014-12-18,A,180.0
+EQ0053,A02-V-201,Production Separator,A02,,Vendor A,2017-04-24,A,365.0
+EQ0054,A02-P-301,Crude Export Pump,A02,,Vendor D,2022-12-18,B,90.0
+EQ0055,A02-G-401,Power Generator,A02,,Vendor C,2023-05-04,A,90.0
+EQ0056,A02-V-202,Production Separator,A02,,Vendor C,2019-06-11,A,365.0
+EQ0057,A02-P-302,Crude Export Pump,A02,,Vendor A,2016-06-20,B,90.0
+EQ0058,A02-G-402,Power Generator,A02,,Vendor C,2013-10-18,A,90.0
+EQ0059,A02-P-501,Water Injection Pump,A02,,Vendor C,2021-03-09,C,90.0
+EQ0060,A02-DCS,Control System,A02,,Vendor C,2020-09-01,A,180.0
+EQ0061,A03-K-101,Gas Compressor,A03,,Vendor D,2022-08-19,B,60.0
+EQ0062,A03-K-102,Gas Compressor,A03,,Vendor C,2019-03-21,B,60.0
+EQ0063,A03-V-201,Production Separator,A03,,Vendor A,2015-10-13,A,365.0
+EQ0064,A03-P-301,Crude Export Pump,A03,,Vendor D,2013-05-08,B,90.0
+EQ0065,A03-G-401,Power Generator,A03,,Vendor C,2018-09-23,A,90.0
+EQ0066,A03-V-202,Production Separator,A03,,Vendor C,2012-10-03,A,365.0
+EQ0067,A03-P-302,Crude Export Pump,A03,,Vendor D,2013-03-04,B,90.0
+EQ0068,A03-G-402,Power Generator,A03,,Vendor B,2014-05-11,A,90.0
+EQ0069,A03-P-501,Water Injection Pump,A03,,Vendor A,2022-12-08,C,90.0
+EQ0070,A03-DCS,Control System,A03,,Vendor A,2016-04-17,A,180.0
+EQ0071,A04-K-101,Gas Compressor,A04,,Vendor A,2019-01-09,B,60.0
+EQ0072,A04-K-102,Gas Compressor,A04,,Vendor B,2020-11-22,B,60.0
+EQ0073,A04-V-201,Production Separator,A04,,Vendor B,2019-03-02,A,365.0
+EQ0074,A04-P-301,Crude Export Pump,A04,,Vendor C,2013-07-23,B,90.0
+EQ0075,A04-G-401,Power Generator,A04,,Vendor C,2023-01-26,A,90.0
+EQ0076,A04-V-202,Production Separator,A04,,Vendor A,2014-01-08,A,365.0
+EQ0077,A04-P-302,Crude Export Pump,A04,,Vendor D,2014-07-09,B,90.0
+EQ0078,A04-G-402,Power Generator,A04,,Vendor C,2012-08-10,A,90.0
+EQ0079,A04-P-501,Water Injection Pump,A04,,Vendor A,2016-09-19,C,90.0
+EQ0080,A04-DCS,Control System,A04,,Vendor C,2013-10-23,A,180.0
+EQ0081,A05-K-101,Gas Compressor,A05,,Vendor A,2021-07-15,B,60.0
+EQ0082,A05-K-102,Gas Compressor,A05,,Vendor D,2015-03-24,B,60.0
+EQ0083,A05-V-201,Production Separator,A05,,Vendor A,2013-08-26,A,365.0
+EQ0084,A05-P-301,Crude Export Pump,A05,,Vendor D,2023-12-12,B,90.0
+EQ0085,A05-G-401,Power Generator,A05,,Vendor A,2023-10-06,A,90.0
+EQ0086,A05-V-202,Production Separator,A05,,Vendor D,2014-12-08,A,365.0
+EQ0087,A05-P-302,Crude Export Pump,A05,,Vendor B,2014-05-16,B,90.0
+EQ0088,A05-G-402,Power Generator,A05,,Vendor C,2014-12-10,A,90.0
+EQ0089,A05-P-501,Water Injection Pump,A05,,Vendor A,2015-04-13,C,90.0
+EQ0090,A05-DCS,Control System,A05,,Vendor D,2014-07-04,A,180.0
+EQ0091,A06-V-201,Production Separator,A06,,Vendor B,2021-12-30,A,365.0
+EQ0092,A06-P-301,Crude Export Pump,A06,,Vendor C,2018-06-07,B,90.0
+EQ0093,A06-G-401,Power Generator,A06,,Vendor C,2016-12-14,A,90.0
+EQ0094,A06-V-202,Production Separator,A06,,Vendor B,2022-07-18,A,365.0
+EQ0095,A06-P-302,Crude Export Pump,A06,,Vendor A,2022-02-05,B,90.0
+EQ0096,A06-G-402,Power Generator,A06,,Vendor A,2016-01-06,A,90.0
+EQ0097,A06-P-501,Water Injection Pump,A06,,Vendor C,2017-03-04,C,90.0
+EQ0098,A06-DCS,Control System,A06,,Vendor A,2017-02-11,A,180.0

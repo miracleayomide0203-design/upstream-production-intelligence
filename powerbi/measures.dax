@@ -1,0 +1,84 @@
+// ============================================================
+// Upstream Production & Asset Reliability - DAX measures
+// Author: Olumuyiwa Ayomide Olorunfemi
+// Create a table named _Measures and paste these one by one.
+// ============================================================
+
+// ---------- Date table (Modeling > New table) ----------
+DimDate =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 12, 1 ), DATE ( 2026, 11, 30 ) ),
+    "Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Month Label", FORMAT ( [Date], "MMM YY" ),
+    "Year Label", IF ( [Date] < DATE ( 2025, 12, 1 ), "Year 1", "Year 2" ),
+    "Days In Month", DAY ( EOMONTH ( [Date], 0 ) )
+)
+
+// ---------- Production ----------
+Oil Actual (bbl)        = SUM ( daily_production[oil_bbl] )
+Oil Target (bbl)        = SUM ( production_targets[target_oil_bbl] )
+Attainment %            = DIVIDE ( [Oil Actual (bbl)], [Oil Target (bbl)] )
+Gap to Target (bbl)     = [Oil Target (bbl)] - [Oil Actual (bbl)]
+Days in Context         = COUNTROWS ( VALUES ( DimDate[Date] ) )
+Avg Oil Rate (bopd)     = DIVIDE ( [Oil Actual (bbl)], [Days in Context] )
+Target Rate (bopd)      = DIVIDE ( [Oil Target (bbl)], [Days in Context] )
+Water (bbl)             = SUM ( daily_production[water_bbl] )
+Water Cut %             = DIVIDE ( [Water (bbl)], [Water (bbl)] + [Oil Actual (bbl)] )
+Gas (boe)               = SUM ( daily_production[gas_mscf] ) / 6
+Total boe               = SUM ( daily_production[boe] )
+
+// ---------- Losses ----------
+Logged Loss (bbl)       = SUM ( production_losses[lost_oil_bbl] )
+Production Efficiency % = DIVIDE ( [Oil Actual (bbl)], [Oil Actual (bbl)] + [Logged Loss (bbl)] )
+Unexplained Gap (bbl)   = [Gap to Target (bbl)] - [Logged Loss (bbl)]
+Loss Share %            = DIVIDE ( [Logged Loss (bbl)], CALCULATE ( [Logged Loss (bbl)], ALL ( production_losses[loss_category], production_losses[loss_subcategory] ) ) )
+
+// ---------- Reliability ----------
+Failures =
+CALCULATE ( COUNTROWS ( downtime_events ), downtime_events[downtime_type] = "Unplanned" )
+Unplanned Downtime (h) =
+CALCULATE ( SUM ( downtime_events[duration_hrs] ), downtime_events[downtime_type] = "Unplanned" )
+Planned Downtime (h) =
+CALCULATE ( SUM ( downtime_events[duration_hrs] ), downtime_events[downtime_type] = "Planned" )
+Equipment Count         = DISTINCTCOUNT ( equipment[equipment_id] )
+Calendar Hours          = [Equipment Count] * [Days in Context] * 24
+Operating Hours         = [Calendar Hours] - [Unplanned Downtime (h)] - [Planned Downtime (h)]
+Availability %          = DIVIDE ( [Operating Hours], [Calendar Hours] )
+MTBF (days)             = DIVIDE ( [Operating Hours], [Failures] ) / 24
+MTTR (h)                = DIVIDE ( [Unplanned Downtime (h)], [Failures] )
+Failures per Eq-Year    = DIVIDE ( [Failures], [Calendar Hours] / 8760 )
+
+// ---------- Maintenance ----------
+Maintenance Cost (USD)  = SUM ( maintenance_costs[amount_usd] )
+Cost per boe            = DIVIDE ( [Maintenance Cost (USD)], [Total boe] )
+Corrective Share % =
+DIVIDE (
+    CALCULATE ( [Maintenance Cost (USD)], work_orders[wo_type] = "Corrective" ),
+    [Maintenance Cost (USD)]
+)
+Open Work Orders =
+VAR d = MAX ( DimDate[Date] )
+RETURN
+    CALCULATE (
+        COUNTROWS ( work_orders ),
+        work_orders[status] <> "Cancelled",
+        work_orders[created_ts] <= d,
+        OR ( ISBLANK ( work_orders[actual_finish_ts] ), work_orders[actual_finish_ts] > d ),
+        ALL ( DimDate )
+    )
+PM Compliance % =
+VAR pm = FILTER ( work_orders, work_orders[wo_type] = "Preventive" && work_orders[status] <> "Open" )
+VAR ontime = FILTER ( pm, NOT ISBLANK ( work_orders[actual_start_ts] )
+                         && DATEDIFF ( work_orders[scheduled_date], work_orders[actual_start_ts], DAY ) <= 7 )
+RETURN DIVIDE ( COUNTROWS ( ontime ), COUNTROWS ( pm ) )
+
+// ---------- Prior-period comparison (KPI cards) ----------
+Attainment % PY Delta =
+VAR cur = [Attainment %]
+VAR prev = CALCULATE ( [Attainment %], DATEADD ( DimDate[Date], -12, MONTH ) )
+RETURN IF ( ISBLANK ( prev ), BLANK (), cur - prev )
+
+// ---------- Scenario (What-if parameter "Reduction %" 0-0.30 step 0.05) ----------
+Recovered Oil (bbl)     = [Logged Loss (bbl)] * 'Reduction %'[Reduction % Value]
+Recovered (bopd)        = DIVIDE ( [Recovered Oil (bbl)], [Days in Context] )
+Illustrative Value (USD) = [Recovered Oil (bbl)] * 'Oil Price'[Oil Price Value]

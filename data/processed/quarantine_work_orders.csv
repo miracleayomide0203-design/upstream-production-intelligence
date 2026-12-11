@@ -1,0 +1,5 @@
+wo_id,equipment_id,event_id,wo_type,priority,created_ts,scheduled_date,actual_start_ts,actual_finish_ts,status,labour_hours,failure_mode,crew,cancelled_ts
+WO999990,EQ8888,,Corrective (Deferrable),P4,2025-05-01 12:18:00,2025-05-15,2025-06-18 22:21:00,2025-06-19 04:00:00,Completed,11.3,Minor defect,Mech-1,
+WO999991,EQ8888,,Corrective (Deferrable),P4,2025-08-06 03:49:00,2025-08-20,2025-08-11 16:13:00,2025-08-11 19:25:00,Completed,6.4,Minor defect,Mech-1,
+WO999992,EQ8888,DT00354,Preventive,P3,2025-04-06 15:11:00,2025-04-20,2025-06-01 01:43:00,2025-06-01 08:43:00,Completed,14.0,,E&I-1,
+WO999993,EQ8888,,Corrective (Deferrable),P4,2026-03-05 05:04:00,2026-03-19,2026-03-06 08:19:00,2026-03-06 09:46:00,Completed,2.9,Minor defect,Mech-2,

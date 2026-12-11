@@ -1,0 +1,11 @@
+equipment_class,n_equipment,n_failures,unplanned_downtime_hrs,mttr_hrs,failures_per_eq_year
+Power Generator,12,48,758.6,15.8,2.0
+Gas Compressor,6,41,1657.3,40.4,3.417
+Crude Export Pump,12,31,755.1,24.4,1.292
+Wellhead & Choke,24,30,385.3,12.8,0.625
+ESP,7,19,2912.2,153.3,1.357
+Water Injection Pump,6,15,395.8,26.4,1.25
+Production Separator,12,15,258.4,17.2,0.625
+Rod Pump Unit,4,14,462.3,33.0,1.75
+Gas Lift System,9,10,175.8,17.6,0.556
+Control System,6,10,44.3,4.4,0.833

@@ -1,0 +1,184 @@
+month,wo_type,cost_type,cost_usd,month_cost_per_boe
+2024-12,Corrective,Labour,23522.0,0.201
+2024-12,Corrective,Logistics,7794.0,0.201
+2024-12,Corrective,Spare Parts,100662.0,0.201
+2024-12,Corrective (Deferrable),Labour,16948.0,0.201
+2024-12,Corrective (Deferrable),Spare Parts,36924.0,0.201
+2024-12,Preventive,Labour,27161.0,0.201
+2024-12,Preventive,Spare Parts,21991.0,0.201
+2025-01,Corrective,Contractor / Rig,204617.0,0.901
+2025-01,Corrective,Labour,56943.0,0.901
+2025-01,Corrective,Logistics,43460.0,0.901
+2025-01,Corrective,Spare Parts,517419.0,0.901
+2025-01,Corrective (Deferrable),Labour,29773.0,0.901
+2025-01,Corrective (Deferrable),Spare Parts,72608.0,0.901
+2025-01,Preventive,Labour,23703.0,0.901
+2025-01,Preventive,Spare Parts,19878.0,0.901
+2025-02,Corrective,Labour,27493.0,0.249
+2025-02,Corrective,Logistics,7385.0,0.249
+2025-02,Corrective,Spare Parts,100778.0,0.249
+2025-02,Corrective (Deferrable),Labour,21052.0,0.249
+2025-02,Corrective (Deferrable),Spare Parts,39437.0,0.249
+2025-02,Preventive,Labour,28044.0,0.249
+2025-02,Preventive,Spare Parts,24859.0,0.249
+2025-03,Corrective,Contractor / Rig,78023.0,0.474
+2025-03,Corrective,Labour,36642.0,0.474
+2025-03,Corrective,Logistics,17423.0,0.474
+2025-03,Corrective,Spare Parts,267341.0,0.474
+2025-03,Corrective (Deferrable),Labour,29631.0,0.474
+2025-03,Corrective (Deferrable),Spare Parts,57050.0,0.474
+2025-03,Preventive,Labour,18801.0,0.474
+2025-03,Preventive,Spare Parts,15476.0,0.474
+2025-04,Corrective,Labour,24719.0,0.265
+2025-04,Corrective,Logistics,7301.0,0.265
+2025-04,Corrective,Spare Parts,104894.0,0.265
+2025-04,Corrective (Deferrable),Labour,28225.0,0.265
+2025-04,Corrective (Deferrable),Spare Parts,73022.0,0.265
+2025-04,Preventive,Labour,20777.0,0.265
+2025-04,Preventive,Spare Parts,18346.0,0.265
+2025-05,Corrective,Labour,16901.0,0.25
+2025-05,Corrective,Logistics,6427.0,0.25
+2025-05,Corrective,Spare Parts,99980.0,0.25
+2025-05,Corrective (Deferrable),Labour,29716.0,0.25
+2025-05,Corrective (Deferrable),Spare Parts,55322.0,0.25
+2025-05,Preventive,Labour,31901.0,0.25
+2025-05,Preventive,Spare Parts,27566.0,0.25
+2025-06,Corrective,Labour,25508.0,0.23
+2025-06,Corrective,Logistics,6770.0,0.23
+2025-06,Corrective,Spare Parts,80728.0,0.23
+2025-06,Corrective (Deferrable),Labour,27645.0,0.23
+2025-06,Corrective (Deferrable),Spare Parts,57301.0,0.23
+2025-06,Preventive,Labour,21356.0,0.23
+2025-06,Preventive,Spare Parts,17502.0,0.23
+2025-07,Corrective,Labour,29412.0,0.422
+2025-07,Corrective,Logistics,13190.0,0.422
+2025-07,Corrective,Spare Parts,234358.0,0.422
+2025-07,Corrective (Deferrable),Labour,28405.0,0.422
+2025-07,Corrective (Deferrable),Spare Parts,59453.0,0.422
+2025-07,Preventive,Labour,31056.0,0.422
+2025-07,Preventive,Spare Parts,26640.0,0.422
+2025-08,Corrective,Labour,43976.0,0.481
+2025-08,Corrective,Logistics,13370.0,0.481
+2025-08,Corrective,Spare Parts,265834.0,0.481
+2025-08,Corrective (Deferrable),Labour,29830.0,0.481
+2025-08,Corrective (Deferrable),Spare Parts,60120.0,0.481
+2025-08,Preventive,Labour,33374.0,0.481
+2025-08,Preventive,Spare Parts,27583.0,0.481
+2025-09,Corrective,Contractor / Rig,86930.0,0.95
+2025-09,Corrective,Labour,32196.0,0.95
+2025-09,Corrective,Logistics,36622.0,0.95
+2025-09,Corrective,Spare Parts,611692.0,0.95
+2025-09,Corrective (Deferrable),Labour,27693.0,0.95
+2025-09,Corrective (Deferrable),Spare Parts,62304.0,0.95
+2025-09,Preventive,Labour,13091.0,0.95
+2025-09,Preventive,Spare Parts,12871.0,0.95
+2025-10,Corrective,Contractor / Rig,79285.0,0.505
+2025-10,Corrective,Labour,27731.0,0.505
+2025-10,Corrective,Logistics,17984.0,0.505
+2025-10,Corrective,Spare Parts,257739.0,0.505
+2025-10,Corrective (Deferrable),Labour,26695.0,0.505
+2025-10,Corrective (Deferrable),Spare Parts,59103.0,0.505
+2025-10,Preventive,Labour,19665.0,0.505
+2025-10,Preventive,Spare Parts,19469.0,0.505
+2025-11,Corrective,Labour,60857.0,0.489
+2025-11,Corrective,Logistics,16645.0,0.489
+2025-11,Corrective,Spare Parts,237729.0,0.489
+2025-11,Corrective (Deferrable),Labour,24263.0,0.489
+2025-11,Corrective (Deferrable),Spare Parts,62550.0,0.489
+2025-11,Preventive,Labour,31645.0,0.489
+2025-11,Preventive,Spare Parts,23632.0,0.489
+2025-12,Corrective,Contractor / Rig,44409.0,0.478
+2025-12,Corrective,Labour,35929.0,0.478
+2025-12,Corrective,Logistics,22320.0,0.478
+2025-12,Corrective,Spare Parts,217864.0,0.478
+2025-12,Corrective (Deferrable),Labour,29127.0,0.478
+2025-12,Corrective (Deferrable),Spare Parts,65043.0,0.478
+2025-12,Preventive,Labour,18886.0,0.478
+2025-12,Preventive,Spare Parts,17420.0,0.478
+2026-01,Corrective,Contractor / Rig,110536.0,0.853
+2026-01,Corrective,Labour,45363.0,0.853
+2026-01,Corrective,Logistics,33148.0,0.853
+2026-01,Corrective,Spare Parts,451703.0,0.853
+2026-01,Corrective (Deferrable),Labour,27180.0,0.853
+2026-01,Corrective (Deferrable),Spare Parts,55859.0,0.853
+2026-01,Preventive,Labour,36566.0,0.853
+2026-01,Preventive,Spare Parts,23773.0,0.853
+2026-02,Corrective,Labour,15818.0,0.196
+2026-02,Corrective,Logistics,3635.0,0.196
+2026-02,Corrective,Spare Parts,66080.0,0.196
+2026-02,Corrective (Deferrable),Labour,10194.0,0.196
+2026-02,Corrective (Deferrable),Spare Parts,27333.0,0.196
+2026-02,Preventive,Labour,19000.0,0.196
+2026-02,Preventive,Spare Parts,20995.0,0.196
+2026-03,Corrective,Labour,49201.0,0.45
+2026-03,Corrective,Logistics,15482.0,0.45
+2026-03,Corrective,Spare Parts,212635.0,0.45
+2026-03,Corrective (Deferrable),Labour,29061.0,0.45
+2026-03,Corrective (Deferrable),Spare Parts,59596.0,0.45
+2026-03,Preventive,Labour,13110.0,0.45
+2026-03,Preventive,Spare Parts,14170.0,0.45
+2026-04,Corrective,Contractor / Rig,122949.0,0.992
+2026-04,Corrective,Labour,36613.0,0.992
+2026-04,Corrective,Logistics,23693.0,0.992
+2026-04,Corrective,Spare Parts,563558.0,0.992
+2026-04,Corrective (Deferrable),Labour,25821.0,0.992
+2026-04,Corrective (Deferrable),Spare Parts,51130.0,0.992
+2026-04,Preventive,Labour,24539.0,0.992
+2026-04,Preventive,Spare Parts,22359.0,0.992
+2026-05,Corrective,Labour,20359.0,0.282
+2026-05,Corrective,Logistics,6330.0,0.282
+2026-05,Corrective,Spare Parts,112449.0,0.282
+2026-05,Corrective (Deferrable),Labour,22164.0,0.282
+2026-05,Corrective (Deferrable),Spare Parts,53059.0,0.282
+2026-05,Preventive,Labour,22230.0,0.282
+2026-05,Preventive,Spare Parts,20147.0,0.282
+2026-06,Corrective,Contractor / Rig,77472.0,1.302
+2026-06,Corrective,Labour,38323.0,1.302
+2026-06,Corrective,Logistics,42925.0,1.302
+2026-06,Corrective,Spare Parts,794314.0,1.302
+2026-06,Corrective (Deferrable),Labour,30866.0,1.302
+2026-06,Corrective (Deferrable),Spare Parts,51038.0,1.302
+2026-06,Preventive,Labour,25337.0,1.302
+2026-06,Preventive,Spare Parts,24329.0,1.302
+2026-07,Corrective,Labour,32129.0,0.422
+2026-07,Corrective,Logistics,10179.0,0.422
+2026-07,Corrective,Spare Parts,143707.0,0.422
+2026-07,Corrective (Deferrable),Labour,37630.0,0.422
+2026-07,Corrective (Deferrable),Spare Parts,79059.0,0.422
+2026-07,Preventive,Labour,26857.0,0.422
+2026-07,Preventive,Spare Parts,20502.0,0.422
+2026-08,Corrective,Contractor / Rig,44029.0,0.776
+2026-08,Corrective,Labour,22126.0,0.776
+2026-08,Corrective,Logistics,22963.0,0.776
+2026-08,Corrective,Spare Parts,420904.0,0.776
+2026-08,Corrective (Deferrable),Labour,24092.0,0.776
+2026-08,Corrective (Deferrable),Spare Parts,54574.0,0.776
+2026-08,Preventive,Labour,27987.0,0.776
+2026-08,Preventive,Spare Parts,23648.0,0.776
+2026-09,Corrective,Contractor / Rig,71454.0,0.858
+2026-09,Corrective,Labour,39938.0,0.858
+2026-09,Corrective,Logistics,28453.0,0.858
+2026-09,Corrective,Spare Parts,352036.0,0.858
+2026-09,Corrective (Deferrable),Labour,31816.0,0.858
+2026-09,Corrective (Deferrable),Spare Parts,81200.0,0.858
+2026-09,Preventive,Labour,15286.0,0.858
+2026-09,Preventive,Spare Parts,13947.0,0.858
+2026-10,Corrective,Contractor / Rig,69703.0,0.917
+2026-10,Corrective,Labour,44166.0,0.917
+2026-10,Corrective,Logistics,29917.0,0.917
+2026-10,Corrective,Spare Parts,468545.0,0.917
+2026-10,Corrective (Deferrable),Labour,20625.0,0.917
+2026-10,Corrective (Deferrable),Spare Parts,54346.0,0.917
+2026-10,Preventive,Labour,24111.0,0.917
+2026-10,Preventive,Spare Parts,25932.0,0.917
+2026-11,Corrective,Contractor / Rig,102789.0,1.231
+2026-11,Corrective,Labour,61579.0,1.231
+2026-11,Corrective,Logistics,40687.0,1.231
+2026-11,Corrective,Spare Parts,645036.0,1.231
+2026-11,Corrective (Deferrable),Labour,30543.0,1.231
+2026-11,Corrective (Deferrable),Spare Parts,56951.0,1.231
+2026-11,Preventive,Labour,17385.0,1.231
+2026-11,Preventive,Spare Parts,14478.0,1.231
+2026-12,Corrective,Labour,11020.0,
+2026-12,Corrective,Logistics,3221.0,
+2026-12,Corrective,Spare Parts,43115.0,

@@ -1,0 +1,5 @@
+check,sql_value,pandas_value,abs_diff_pct,pass
+Total oil (SQL vs pandas),18822816.0,18822809.65,0.0,True
+Total logged loss (SQL vs pandas),1345742.0,1345741.5,0.0,True
+Total maintenance cost (SQL vs pandas),12891842.0,12891821.010000002,0.0002,True
+Integrity violations (should be 0),0.0,0.0,0.0,True

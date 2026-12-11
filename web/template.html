@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upstream Production &amp; Reliability Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--or:#F7931E;--or2:#FFB547;--orl:#FFF1E0;--blk:#151515;--card:#F6F6F7;--ink:#151515;--mut:#7C818B;--line:#ECECEF;--grn:#169B45;--red:#E5484D;--frame:#0E0E0F;--side:#141415}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--frame);color:var(--ink);font:14px/1.45 "Plus Jakarta Sans","Inter",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button,select{font:inherit}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh;gap:0}
+@media(max-width:900px){.app{grid-template-columns:1fr}.side{display:none!important}}
+</style>
+</head>
+<body>
+<style>
+.side{background:var(--side);color:#E9E9EB;padding:22px 14px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;height:100vh}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;padding:4px 10px 18px}
+.logo svg{flex:none}
+.nav a{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:12px;color:#B9BCC3;text-decoration:none;font-weight:500;font-size:14px}
+.nav a:hover{background:#1E1E20;color:#fff}
+.nav a.on{background:#2A1E10;color:var(--or)}
+.nav svg{width:18px;height:18px;flex:none}
+.author{margin-top:auto;background:#1E1E20;border-radius:16px;padding:16px}
+.author b{display:block;font-size:14px;color:#fff;margin:8px 0 4px}
+.author p{margin:0 0 12px;color:#9EA2AA;font-size:12px}
+.author button{background:var(--or);color:#151515;border:0;border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer;width:100%}
+</style>
+<div class="app">
+<aside class="side">
+  <div class="logo"><svg width="30" height="30" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#F7931E"/><path d="M16 6c4 5 7 8.6 7 12.4A7 7 0 0 1 9 18.4C9 14.6 12 11 16 6z" fill="#151515"/></svg>Upstream IQ</div>
+  <nav class="nav" id="nav"></nav>
+  <div class="author">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="#F7931E"><path d="M3 18h18l-2-9-4.5 4L12 6l-2.5 7L5 9z"/></svg>
+    <b>Olumuyiwa Ayomide Olorunfemi</b>
+    <p>Author · Upstream analytics portfolio project</p>
+    <button id="aboutBtn">About this dashboard</button>
+  </div>
+</aside>
+
+<main>
+<style>
+.top{display:flex;align-items:center;gap:12px;padding:16px 26px 14px;color:#E9E9EB;flex-wrap:wrap}
+.pill{display:flex;align-items:center;gap:8px;background:#1C1C1E;border:1px solid #2A2A2D;border-radius:999px;padding:6px 8px 6px 14px;color:#C9CCD2}
+.pill select{background:transparent;color:#fff;border:0;outline:0;padding:6px 4px;cursor:pointer;font-weight:600}
+.pill select option{color:#151515}
+.pill:focus-within{border-color:var(--or)}
+.grow{flex:1}
+.who{display:flex;align-items:center;gap:10px}
+.av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--or2));color:#151515;display:grid;place-items:center;font-weight:800}
+.who small{display:block;color:#9EA2AA;font-size:11.5px}
+.panel{background:#fff;border-radius:26px;margin:0 16px 16px;padding:26px 26px 18px;min-height:calc(100vh - 86px)}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.head h1{font-size:30px;line-height:1.1;margin:0 0 6px;font-weight:800;letter-spacing:-.4px}
+.head p{margin:0;color:var(--mut);max-width:760px}
+.btn{background:var(--blk);color:#fff;border:0;border-radius:12px;padding:11px 16px;font-weight:700;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.btn i{color:var(--or);font-style:normal}
+.btn:focus-visible,.nav a:focus-visible,select:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.foot{color:var(--mut);font-size:12px;padding:14px 4px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:18px}
+</style>
+<div class="top">
+  <div class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9EA2AA" stroke-width="2"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg>Field<select id="fField"></select></div>
+  <div class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9EA2AA" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Period<select id="fPer"></select></div>
+  <div class="grow"></div>
+  <div class="who"><div class="av">OO</div><div><b>Olumuyiwa A. Olorunfemi</b><small>Author</small></div></div>
+</div>
+<section class="panel">
+  <div class="head"><div><h1 id="title">Executive Overview</h1><p id="sub"></p></div><button class="btn" id="copyBtn"><i>⧉</i><span>Copy page data (CSV)</span></button></div>
+  <style>
+  .g{display:grid;gap:16px;margin-bottom:16px}
+  .k4{grid-template-columns:repeat(4,minmax(0,1fr))}.c21{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.c11{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c12{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+  @media(max-width:1100px){.k4{grid-template-columns:repeat(2,minmax(0,1fr))}.c21,.c12,.c3{grid-template-columns:1fr}}
+  @media(max-width:640px){.k4,.c11{grid-template-columns:1fr}.panel{padding:18px 14px;margin:0 6px 8px}}
+  .card{background:var(--card);border-radius:18px;padding:18px;position:relative}
+  .card.w{background:#fff;border:1px solid var(--line)}
+  .card h3{margin:0;font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:9px}
+  .card .q{color:var(--mut);font-size:12.5px;margin:3px 0 10px}
+  .ic{width:30px;height:30px;border-radius:9px;background:var(--orl);display:grid;place-items:center;flex:none}
+  .kpi{min-height:150px}
+  .kpi .kt{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;gap:8px}
+  .kpi .l{color:var(--mut);font-size:13px;font-weight:500}
+  .kpi .v{font-size:28px;font-weight:800;letter-spacing:-.5px;line-height:1.15;margin:2px 0 6px}
+  .kpi .d{font-size:12px;color:var(--mut)}.d .up{color:var(--grn);font-weight:700}.d .dn{color:var(--red);font-weight:700}
+  .kpi svg.sp{width:110px;height:42px;flex:none}
+  .kpi.hero{background:var(--blk);color:#fff}.kpi.hero .l,.kpi.hero .d{color:#B3B6BD}.kpi.hero .ic{background:#2A1E10}
+  .kpi.hero .d .up{color:#3DDC84}.kpi.hero .d .dn{color:#FF8A8F}
+  .chart{width:100%;display:block}
+  .tip{position:fixed;pointer-events:none;background:var(--blk);color:#fff;border-radius:10px;padding:8px 10px;font-size:12px;z-index:9;display:none;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:260px}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:#3C4048;margin:4px 0 8px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+  .bars .row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) 92px;gap:10px;align-items:center;padding:7px 0;font-size:13px}
+  .bars .tr{background:#EBEBEE;border-radius:999px;height:10px;overflow:hidden}.bars .tr div{height:100%;border-radius:999px}
+  .bars .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.bars .n small{display:block;color:var(--mut);font-weight:500}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{text-align:left;color:var(--mut);font-weight:600;font-size:12px;padding:8px 8px;border-bottom:1px solid var(--line)}
+  td{padding:9px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+  td.r,th.r{text-align:right}
+  .tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:700}
+  .t-good{background:#E6F6EC;color:#127A39}.t-warn{background:#FFF3DC;color:#A35C00}.t-bad{background:#FDE8E8;color:#B42318}.t-neu{background:#EEEEF1;color:#4B4F57}
+  .note{background:var(--orl);border-radius:14px;padding:12px 14px;font-size:13px;color:#3A2A14}
+  .note b{color:#151515}
+  .scroll{overflow-x:auto}
+  .donutwrap{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;align-items:center}
+  @media(max-width:520px){.donutwrap{grid-template-columns:1fr}}
+  .dl .row{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:12.5px;padding:4px 0}
+  .dl i{width:10px;height:10px;border-radius:50%}
+  .seg{display:inline-flex;background:#EDEDF0;border-radius:999px;padding:3px}
+  .seg button{border:0;background:transparent;padding:6px 14px;border-radius:999px;cursor:pointer;font-weight:600;color:#55595F}
+  .seg button.on{background:var(--blk);color:#fff}
+  .hm{display:grid;gap:2px;font-size:10.5px}
+  .hm div{border-radius:3px;min-height:18px}
+  .hm .lab{background:none;color:var(--mut);display:flex;align-items:center;font-size:11px;white-space:nowrap;overflow:hidden}
+  .rng{width:100%;accent-color:var(--or)}
+  .sl{display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:4px 10px;align-items:center;font-size:13px;margin:6px 0}
+  .sl b{text-align:right}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;place-items:center;z-index:20;padding:16px}
+  .modal .box{background:#fff;border-radius:20px;max-width:620px;padding:24px;max-height:90vh;overflow:auto}
+  .modal h2{margin:0 0 8px}
+  .big{font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1}
+  </style>
+  <div id="page"></div>
+  <div class="foot"><span>Author: <b>Olumuyiwa Ayomide Olorunfemi</b> · Upstream Production &amp; Asset Reliability Intelligence Platform</span><span>Synthetic data (seed 42), independent portfolio project, not actual company results</span></div>
+</section>
+</main>
+</div>
+<div class="tip" id="tip"></div>
+<div class="modal" id="modal"><div class="box">
+  <h2>About this dashboard</h2>
+  <p><b>Author:</b> Olumuyiwa Ayomide Olorunfemi</p>
+  <p>An integrated analytics platform for a <b>fictional</b> upstream operator (4 fields, 6 facilities, 24 wells, 98 equipment items, 24 months). All data was generated programmatically in Python with a fixed seed, cleaned through an audited pipeline (17 defect types detected), analysed with SQL and Python, and modelled with survival analysis, gradient boosting and a backtested decline forecast.</p>
+  <p>Every number on this page is computed from the project's outputs. Relationships are associations in simulated data and do not prove causation. Financial values are illustrative at an assumed USD 65/bbl.</p>
+  <p>Stack: Python (pandas, scikit-learn, SciPy), SQL (SQLite), Streamlit/Plotly, Power BI-ready star schema, python-pptx.</p>
+  <button class="btn" id="closeM">Close</button>
+</div></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const M = D.months, NM = M.length;
+const OR='#F7931E', OR2='#FFB547', BLK='#151515', GR='#BDBEC3', AMB='#FBBF24', LOR='#FFD9A8', GRN='#169B45', RED='#E5484D', MUT='#7C818B';
+const CATC = {'Unplanned Equipment Failure':OR,'Third-Party Export Restriction':BLK,'Planned Maintenance':AMB,'Well / Reservoir Intervention':GR,'Weather / Flooding':LOR};
+const FC = {F01:OR,F02:BLK,F03:AMB,F04:GR};
+const SH={'Third-Party Export Restriction':'Export restriction','Well / Reservoir Intervention':'Well intervention','Unplanned Equipment Failure':'Equipment failure','Planned Maintenance':'Planned maintenance','Weather / Flooding':'Weather / flooding'};
+const sh = k => SH[k]||k.replace('Planned: Production Separator','Planned: separator').replace('Planned: Crude Export Pump','Planned: export pump').replace('Planned: Gas Compressor','Planned: compressor').replace('Planned: Power Generator','Planned: generator');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = (v,d=0) => v==null||isNaN(v)?'n/a':Number(v).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
+const kfm = v => Math.abs(v)>=1e6?(v/1e6).toFixed(2)+'M':Math.abs(v)>=1e4?(v/1e3).toFixed(1)+'k':fmt(v);
+const mlab = m => {const [y,mo]=m.split('-');return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+mo-1]+' '+y.slice(2)};
+const sum = a => a.reduce((x,y)=>x+(y||0),0);
+const tip = document.getElementById('tip');
+const showTip=(e,h)=>{tip.innerHTML=h;tip.style.display='block';const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'};
+const hideTip=()=>tip.style.display='none';
+const ICON = {
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+ prod:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',
+ loss:'<path d="M3 4h18l-7 9v7l-4-2v-5z"/>',
+ rel:'<path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/>',
+ pdm:'<path d="M12 3a9 9 0 1 0 9 9M12 7v5l3 3M17 3h4v4"/>',
+ cost:'<path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',
+ fc:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
+ sc:'<path d="M4 6h16M4 12h10M4 18h6M18 10v10M15 17l3 3 3-3"/>'};
+const svgI = (k,c='currentColor') => `<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
+const icBox = k => `<span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${OR}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg></span>`;
+const PAGES = [
+ ['overview','Executive Overview','home','Are we delivering the plan, and what is holding production back?'],
+ ['production','Production Performance','prod','Which fields and wells deliver, and how is the reservoir behaving?'],
+ ['losses','Loss Intelligence','loss','Which fields, wells, equipment and events cost the most oil?'],
+ ['reliability','Asset Reliability','rel','Which equipment fails most, takes longest to fix and keeps coming back?'],
+ ['pdm','Predictive Maintenance','pdm','Which equipment is most likely to fail in the next 14 days?'],
+ ['cost','Maintenance Cost','cost','Where does maintenance money go, and is the backlog under control?'],
+ ['forecast','Forecasting','fc','What should we expect over the next 28 days, and how far can we trust it?'],
+ ['scenario','Scenario Modelling','sc','How much oil could we recover by reducing selected downtime?']];
+document.getElementById('nav').innerHTML = PAGES.map(p=>`<a href="#${p[0]}" id="n-${p[0]}">${svgI(p[2])}${p[1]}</a>`).join('');
+const fF = document.getElementById('fField'), fP = document.getElementById('fPer');
+fF.innerHTML = '<option value="all">All fields</option>'+Object.entries(D.fields).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join('');
+const PER = {all:['All 24 months',0,NM],y1:['Year 1 (Dec 24–Nov 25)',0,12],y2:['Year 2 (Dec 25–Nov 26)',12,24],l6:['Last 6 months',NM-6,NM],l3:['Last 3 months',NM-3,NM]};
+fP.innerHTML = Object.entries(PER).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
+
+/* ---------- state + aggregation ---------- */
+const S = {page:'overview'};
+const flds = () => fF.value==='all'?Object.keys(D.fields):[fF.value];
+const per = () => PER[fP.value];
+function agg(i0,i1){ // field-month aggregation over selected fields
+  const F=flds(), o={oil:[],tgt:[],water:[],boe:[],loss:{},days:D.days.slice(i0,i1),months:M.slice(i0,i1)};
+  for(let i=i0;i<i1;i++){o.oil.push(sum(F.map(f=>D.fm[f].oil[i])));o.tgt.push(sum(F.map(f=>D.fm[f].target[i])));o.water.push(sum(F.map(f=>D.fm[f].water[i])));o.boe.push(sum(F.map(f=>D.fm[f].boe[i])))}
+  D.cats.forEach(c=>o.loss[c]=Array.from({length:i1-i0},(_,j)=>sum(F.map(f=>D.fm[f].loss[c][i0+j]))));
+  o.O=sum(o.oil);o.T=sum(o.tgt);o.L=sum(D.cats.map(c=>sum(o.loss[c])));o.W=sum(o.water);o.B=sum(o.boe);o.N=sum(o.days);
+  o.att=100*o.O/o.T;o.bopd=o.O/o.N;o.eff=100*o.O/(o.O+o.L);o.wc=100*o.W/(o.W+o.O);
+  return o;
+}
+function prev(){const [,a,b]=per();const n=b-a;return a-n>=0?agg(a-n,a):null}
+const inMonths=(m)=>{const [,a,b]=per();return M.indexOf(m)>=a&&M.indexOf(m)<b};
+const fldOK = f => fF.value==='all'||f===fF.value;
+function costAgg(){return D.costs.filter(r=>fldOK(r[0])&&inMonths(r[1]))}
+function failAgg(){return D.fails.filter(r=>fldOK(r[0])&&inMonths(r[1]))}
+function drvAgg(){const m={};D.drivers.filter(r=>fldOK(r[0])&&inMonths(r[1])).forEach(r=>{m[r[2]]=m[r[2]]||{v:0,c:r[3]};m[r[2]].v+=r[4]});return Object.entries(m).map(([k,x])=>({k,c:x.c,v:x.v})).sort((a,b)=>b.v-a.v)}
+function wellsAgg(){const [,a,b]=per();return D.wells.filter(w=>fldOK(w.field)).map(w=>{const o=sum(w.oil.slice(a,b)),t=sum(w.tgt.slice(a,b)),wa=sum(w.water.slice(a,b)),h=sum(w.hrs.slice(a,b)),l=sum(w.loss.slice(a,b)),d=sum(D.days.slice(a,b));return {...w,O:o,T:t,att:100*o/t,wc:100*wa/(wa+o),up:100*h/(24*d),rate:o/(h/24||1),L:l}})}
+
+/* ---------- chart primitives (SVG) ---------- */
+function frame(el,h){const W=el.clientWidth||600;el.innerHTML=`<svg class="chart" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}"></svg>`;return [el.firstChild,W]}
+function ticks(min,max,n=5){const span=max-min||1,step=Math.pow(10,Math.floor(Math.log10(span/n)));const err=span/n/step;const s=step*(err>=7.5?10:err>=3.5?5:err>=1.5?2:1);const out=[];for(let v=Math.ceil(min/s)*s;v<=max+1e-9;v+=s)out.push(+v.toFixed(10));return out}
+function lineChart(el,{x,series,h=280,yfmt=kfm,ymin=null,ymax=null,band=null,xlab=v=>v,area=true,xticks=8,note=null}){
+  const [svg,W]=frame(el,h),L=52,R=14,Tp=14,B=28,iw=W-L-R,ih=h-Tp-B;
+  let vals=series.flatMap(s=>s.v).filter(v=>v!=null); if(band)vals=vals.concat(band.lo,band.hi);
+  let lo=ymin??Math.min(...vals),hi=ymax??Math.max(...vals); if(ymin==null){lo=lo-(hi-lo)*.08} hi=hi+(hi-lo)*.06;
+  const tk=ticks(lo,hi,5); lo=Math.min(lo,tk[0]); hi=Math.max(hi,tk[tk.length-1]);
+  const X=i=>L+(x.length<2?iw/2:i*iw/(x.length-1)), Y=v=>Tp+ih-(v-lo)/(hi-lo)*ih;
+  let g=tk.map(t=>`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#ECECEF"/><text x="${L-8}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="${MUT}">${yfmt(t)}</text>`).join('');
+  const every=Math.max(1,Math.ceil(x.length/xticks));
+  g+=x.map((v,i)=>i%every===0||i===x.length-1&&x.length<20?`<text x="${X(i)}" y="${h-8}" text-anchor="middle" font-size="11" fill="${MUT}">${esc(xlab(v))}</text>`:'').join('');
+  if(band){const pts=band.lo.map((v,j)=>[X(band.i0+j),Y(v)]),pts2=band.hi.map((v,j)=>[X(band.i0+j),Y(v)]).reverse();g+=`<path d="M${pts.concat(pts2).map(p=>p.join(',')).join('L')}Z" fill="${OR}" opacity=".16"/>`}
+  series.forEach((s,k)=>{const P=s.v.map((v,i)=>v==null?null:[X(i),Y(v)]).filter(Boolean);if(!P.length)return;const id='gr'+Math.random().toString(36).slice(2);
+    if(area&&s.fill!==false&&k===0)g+=`<defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${s.c}" stop-opacity=".28"/><stop offset="1" stop-color="${s.c}" stop-opacity="0"/></linearGradient></defs><path d="M${P[0][0]},${Tp+ih}L${P.map(p=>p.join(',')).join('L')}L${P[P.length-1][0]},${Tp+ih}Z" fill="url(#${id})"/>`;
+    g+=`<path d="M${P.map(p=>p.join(',')).join('L')}" fill="none" stroke="${s.c}" stroke-width="${s.w||2.6}" ${s.dash?'stroke-dasharray="6 5"':''} stroke-linejoin="round" ${s.step?'':''}/>`});
+  if(note)g+=note(X,Y);
+  g+=`<line id="xh" x1="0" x2="0" y1="${Tp}" y2="${Tp+ih}" stroke="${BLK}" stroke-dasharray="3 3" opacity="0"/><g id="dots"></g><rect x="${L}" y="${Tp}" width="${iw}" height="${ih}" fill="transparent" id="hit"/>`;
+  svg.innerHTML=g;
+  const hit=svg.querySelector('#hit'),xh=svg.querySelector('#xh'),dots=svg.querySelector('#dots');
+  hit.addEventListener('mousemove',e=>{const r=svg.getBoundingClientRect();const i=Math.max(0,Math.min(x.length-1,Math.round((e.clientX-r.left-L)/iw*(x.length-1))));xh.setAttribute('x1',X(i));xh.setAttribute('x2',X(i));xh.setAttribute('opacity','.5');
+    dots.innerHTML=series.map(s=>s.v[i]==null?'':`<circle cx="${X(i)}" cy="${Y(s.v[i])}" r="5" fill="#fff" stroke="${s.c}" stroke-width="2.5"/>`).join('');
+    showTip(e,`<b>${esc(xlab(x[i]))}</b><br>`+series.filter(s=>s.v[i]!=null).map(s=>`<span style="color:${s.c==BLK?'#fff':s.c}">●</span> ${esc(s.n)}: <b>${yfmt(s.v[i])}</b>`).join('<br>'))});
+  hit.addEventListener('mouseleave',()=>{hideTip();xh.setAttribute('opacity','0');dots.innerHTML=''});
+}
+function colChart(el,{cats,series,h=260,yfmt=kfm,stack=false,hl=null,labels=false}){
+  const [svg,W]=frame(el,h),L=50,R=10,Tp=16,B=30,iw=W-L-R,ih=h-Tp-B;
+  const tot=cats.map((_,i)=>stack?sum(series.map(s=>Math.max(0,s.v[i]))):Math.max(...series.map(s=>s.v[i])));
+  const mn=Math.min(0,...series.flatMap(s=>s.v));const tk=ticks(mn,Math.max(...tot)*1.08,5);const lo=tk[0],hi=tk[tk.length-1];
+  const Y=v=>Tp+ih-(v-lo)/(hi-lo)*ih,bw=iw/cats.length;
+  let g=tk.map(t=>`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#ECECEF"/><text x="${L-8}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="${MUT}">${yfmt(t)}</text>`).join('');
+  const every=Math.max(1,Math.ceil(cats.length/12));
+  cats.forEach((c,i)=>{let base=0;const gw=bw*.68,x0=L+i*bw+(bw-gw)/2;
+    series.forEach((s,k)=>{const v=s.v[i]||0;let x,y,hh,w;
+      if(stack){y=Y(base+v);hh=Y(base)-Y(base+v);x=x0;w=gw;base+=v}else{w=gw/series.length;x=x0+k*w;y=Y(Math.max(v,0));hh=Math.abs(Y(v)-Y(0))}
+      const col=hl!=null&&i===hl?OR:s.c;g+=`<rect x="${x+1}" y="${y}" width="${Math.max(1,w-2)}" height="${Math.max(0,hh)}" rx="${stack?2:5}" fill="${col}" data-t="${esc(c)}|${esc(s.n)}|${yfmt(v)}"/>`;
+      if(labels&&!stack)g+=`<text x="${x+w/2}" y="${y-5}" text-anchor="middle" font-size="10.5" fill="${BLK}" font-weight="600">${yfmt(v)}</text>`});
+    if(i%every===0)g+=`<text x="${L+i*bw+bw/2}" y="${h-10}" text-anchor="middle" font-size="11" fill="${MUT}">${esc(c)}</text>`});
+  svg.innerHTML=g;
+  svg.querySelectorAll('rect[data-t]').forEach(r=>{r.addEventListener('mousemove',e=>{const [a,b,c]=r.dataset.t.split('|');showTip(e,`<b>${a}</b><br>${b}: <b>${c}</b>`)});r.addEventListener('mouseleave',hideTip)});
+}
+function donut(el,items,center,sub){const tot=sum(items.map(i=>i.v));let a=-Math.PI/2;const R=82,r=56,c=95;
+  const arcs=items.map(it=>{const a2=a+it.v/tot*Math.PI*2,lg=a2-a>Math.PI?1:0;const p=(rr,t)=>[c+rr*Math.cos(t),c+rr*Math.sin(t)];const [x1,y1]=p(R,a),[x2,y2]=p(R,a2-.012),[x3,y3]=p(r,a2-.012),[x4,y4]=p(r,a);a=a2;
+    return `<path d="M${x1},${y1}A${R},${R} 0 ${lg} 1 ${x2},${y2}L${x3},${y3}A${r},${r} 0 ${lg} 0 ${x4},${y4}Z" fill="${it.c}" data-t="${esc(it.k)}|${kfm(it.v)} bbl (${(100*it.v/tot).toFixed(0)}%)"/>`}).join('');
+  el.innerHTML=`<div class="donutwrap"><svg viewBox="0 0 190 190" width="190" height="190">${arcs}<text x="95" y="92" text-anchor="middle" font-size="22" font-weight="800" fill="${BLK}">${center}</text><text x="95" y="112" text-anchor="middle" font-size="11" fill="${MUT}">${sub}</text></svg>
+  <div class="dl">${items.map(it=>`<div class="row"><i style="background:${it.c}"></i><span>${esc(it.k)}</span><b>${(100*it.v/tot).toFixed(0)}%</b></div>`).join('')}</div></div>`;
+  el.querySelectorAll('path[data-t]').forEach(p=>{p.addEventListener('mousemove',e=>{const [a,b]=p.dataset.t.split('|');showTip(e,`<b>${a}</b><br>${b}`)});p.addEventListener('mouseleave',hideTip)});}
+function bars(el,rows,{fmtv=kfm,max=null}={}){const mx=max??Math.max(...rows.map(r=>r.v));el.innerHTML=`<div class="bars">${rows.map(r=>`<div class="row"><span>${esc(r.k)}</span><div class="tr"><div style="width:${Math.max(1,100*r.v/mx)}%;background:${r.c||OR}"></div></div><span class="n">${fmtv(r.v)}${r.s?`<small>${esc(r.s)}</small>`:''}</span></div>`).join('')}</div>`}
+function spark(vals,c=OR,dark=false){const w=96,h=56,mn=Math.min(...vals),mx=Math.max(...vals),X=i=>i*w/(vals.length-1),Y=v=>h-4-(v-mn)/((mx-mn)||1)*(h-10);const P=vals.map((v,i)=>[X(i),Y(v)]);const id='s'+Math.random().toString(36).slice(2);
+  return `<svg class="sp" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".45"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs><path d="M0,${h}L${P.map(p=>p.join(',')).join('L')}L${w},${h}Z" fill="url(#${id})"/><path d="M${P.map(p=>p.join(',')).join('L')}" fill="none" stroke="${c}" stroke-width="2.4"/></svg>`}
+function kpi(o){const has='d' in o;const d=!has?'':(o.d==null||isNaN(o.d)?'<span>Select a shorter period to compare</span>':`<span class="${(o.d>=0)===(o.good!==false)?'up':'dn'}">${o.d>=0?'↑':'↓'} ${Math.abs(o.d).toFixed(1)}${o.u||'%'}</span> vs prior period`);
+  return `<div class="card kpi ${o.hero?'hero':''}"><div class="kt">${icBox(o.i)}${o.sp?spark(o.sp):''}</div><div class="l">${esc(o.l)}</div><div class="v">${o.v}</div><div class="d">${o.sub?esc(o.sub):''}${o.sub&&d?'<br>':''}${d}</div></div>`}
+function tbl(cols,rows){return `<div class="scroll"><table><thead><tr>${cols.map(c=>`<th class="${c.r?'r':''}">${esc(c.h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${cols.map(c=>`<td class="${c.r?'r':''}">${c.html?c.f(r):esc(c.f(r))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
+const pct=(a,b)=>b?100*(a-b)/Math.abs(b):null;
+const tagAtt=v=>v>=95?'<span class="tag t-good">On plan</span>':v>=90?'<span class="tag t-warn">Watch</span>':'<span class="tag t-bad">Below plan</span>';
+let CSV='';
+const toCSV=(cols,rows)=>[cols.join(',')].concat(rows.map(r=>r.map(v=>/[,"]/.test(String(v))?`"${String(v).replace(/"/g,'""')}"`:v).join(','))).join('\n');
+const card=(id,title,q,ic,cls='')=>`<div class="card ${cls}"><h3>${ic?icBox(ic):''}${esc(title)}</h3><div class="q">${esc(q)}</div><div id="${id}"></div></div>`;
+
+/* ---------- pages ---------- */
+const R={};
+R.overview=()=>{const [,a,b]=per(),A=agg(a,b),P=prev();
+  const page=document.getElementById('page');
+  page.innerHTML=`<div class="g k4">
+   ${kpi({hero:1,i:'home',l:'Production attainment',v:A.att.toFixed(1)+'%',sub:`${kfm(A.O)} of ${kfm(A.T)} bbl target`,d:P?A.att-P.att:null,u:' pts',sp:A.oil.map((o,i)=>100*o/A.tgt[i])})}
+   ${kpi({i:'prod',l:'Average oil rate',v:kfm(A.bopd)+' bopd',sub:`target ${kfm(A.T/A.N)} bopd`,d:P?pct(A.bopd,P.bopd):null,sp:A.oil.map((o,i)=>o/A.days[i])})}
+   ${kpi({i:'loss',l:'Logged production loss',v:kfm(A.L)+' bbl',sub:`efficiency ${A.eff.toFixed(1)}% of potential`,d:P?pct(A.L,P.L):null,good:false,sp:A.months.map((_,i)=>sum(D.cats.map(c=>A.loss[c][i])))})}
+   ${kpi({i:'fc',l:'Water cut',v:A.wc.toFixed(1)+'%',sub:'water ÷ total liquid',d:P?A.wc-P.wc:null,u:' pts',good:false,sp:A.oil.map((o,i)=>100*A.water[i]/(A.water[i]+o))})}
+  </div>
+  <div class="g c21">${card('ovTrend','Production overview','Monthly oil rate vs business-plan target (bopd). Hover for detail.','prod')}${card('ovDonut','Losses by category','Where logged deferment comes from','loss')}</div>
+  <div class="g c3">${card('ovDrv','Top loss drivers','Largest contributors in the selection','loss','w')}${card('ovWells','Weakest wells','Lowest attainment vs plan','prod','w')}${card('ovField','Attainment by field','Share of plan delivered','home','w')}</div>
+  <div class="note"><b>Key insight.</b> Across the full 24 months attainment fell from <b>${D.metrics.production.attainment_y1_pct.toFixed(1)}%</b> (year 1) to <b>${D.metrics.production.attainment_y2_pct.toFixed(1)}%</b> (year 2). In year 2 the plan assumed a gentler decline than the wells delivered, and ${D.waterfall.find(w=>w.component.startsWith('Unlogged')).share_of_gap_pct.toFixed(0)}% of the gap has no loss record. Equipment is only part of the story.</div>`;
+  lineChart(document.getElementById('ovTrend'),{x:A.months,xlab:mlab,series:[{n:'Actual',v:A.oil.map((o,i)=>o/A.days[i]),c:OR},{n:'Target',v:A.tgt.map((o,i)=>o/A.days[i]),c:BLK,dash:1,w:1.8,fill:false}],h:290});
+  const lc=D.cats.map(c=>({k:c,v:sum(A.loss[c]),c:CATC[c]})).filter(x=>x.v>0).sort((x,y)=>y.v-x.v);
+  donut(document.getElementById('ovDonut'),lc.map(x=>({...x,k:sh(x.k)})),kfm(A.L),'bbl lost');
+  const dr=drvAgg().slice(0,6);bars(document.getElementById('ovDrv'),dr.map(d=>({k:sh(d.k),v:d.v,c:CATC[d.c],s:(100*d.v/A.L).toFixed(0)+'% of loss'})));
+  const W=wellsAgg().sort((x,y)=>x.att-y.att).slice(0,5);
+  document.getElementById('ovWells').innerHTML=tbl([{h:'Well',f:r=>r.name},{h:'Lift',f:r=>r.lift},{h:'Attain.',r:1,f:r=>r.att.toFixed(1)+'%'},{h:'Status',html:1,f:r=>tagAtt(r.att)}],W);
+  const fr=Object.keys(D.fields).filter(fldOK).map(f=>{const o=sum(D.fm[f].oil.slice(a,b)),t=sum(D.fm[f].target.slice(a,b));return {k:D.fields[f],v:100*o/t,c:FC[f],s:kfm(o)+' bbl'}}).sort((x,y)=>y.v-x.v);
+  bars(document.getElementById('ovField'),fr,{fmtv:v=>v.toFixed(1)+'%',max:100});
+  CSV=toCSV(['month','oil_bbl','target_bbl','logged_loss_bbl','water_bbl'],A.months.map((m,i)=>[m,A.oil[i],A.tgt[i],sum(D.cats.map(c=>A.loss[c][i])),A.water[i]]));
+};
+R.production=()=>{const [,a,b]=per(),A=agg(a,b),P=prev();
+  document.getElementById('page').innerHTML=`<div class="g k4">
+   ${kpi({hero:1,i:'prod',l:'Oil produced',v:kfm(A.O)+' bbl',sub:`${kfm(A.bopd)} bopd average`,d:P?pct(A.O,P.O):null,sp:A.oil})}
+   ${kpi({i:'home',l:'Production efficiency',v:A.eff.toFixed(1)+'%',sub:'actual ÷ (actual + logged loss)',d:P?A.eff-P.eff:null,u:' pts'})}
+   ${kpi({i:'loss',l:'Gap to target',v:kfm(A.T-A.O)+' bbl',sub:`attainment ${A.att.toFixed(1)}%`,d:P?pct(A.T-A.O,P.T-P.O):null,good:false})}
+   ${kpi({i:'fc',l:'Gas produced',v:kfm(A.B-A.O)+' boe',sub:'gas at 6 Mscf/boe',sp:A.boe.map((x,i)=>x-A.oil[i])})}
+  </div>
+  <div class="g c21">${card('prField','Production by field','Monthly oil rate by field, stacked (bopd)','prod')}${card('prScatter','Well productivity vs water cut','Each dot is a well; size = oil volume','prod')}</div>
+  <div class="card w" style="margin-bottom:16px"><h3>${icBox('home')}Attainment heatmap: well × month</h3><div class="q">Red = below plan, grey = on plan, blue = above. Hover a cell.</div><div class="legend"><span><i style="background:#E5484D"></i>≤ 80%</span><span><i style="background:#F0F0F2"></i>100%</span><span><i style="background:#2B6CB0"></i>≥ 110%</span></div><div id="prHeat" class="scroll"></div></div>
+  <div class="card w">${''}<h3>${icBox('prod')}Well scorecard</h3><div class="q">Sorted by attainment, weakest first</div><div id="prTbl"></div></div>`;
+  const F=flds(),months=A.months;
+  colChart(document.getElementById('prField'),{cats:months.map(mlab),stack:true,series:F.map(f=>({n:D.fields[f],c:FC[f],v:D.fm[f].oil.slice(a,b).map((o,i)=>o/A.days[i])}))});
+  document.getElementById('prField').insertAdjacentHTML('afterbegin',`<div class="legend">${F.map(f=>`<span><i style="background:${FC[f]}"></i>${esc(D.fields[f])}</span>`).join('')}</div>`);
+  const W=wellsAgg();
+  { const el=document.getElementById('prScatter');const [svg,Wd]=frame(el,300),L=44,Rr=12,Tp=12,B=34,iw=Wd-L-Rr,ih=300-Tp-B;
+    const xs=W.map(w=>w.wc),ys=W.map(w=>w.rate),x0=0,x1=Math.ceil(Math.max(...xs)/10)*10,y1=Math.ceil(Math.max(...ys)/500)*500,mxO=Math.max(...W.map(w=>w.O));
+    const X=v=>L+(v-x0)/(x1-x0)*iw,Y=v=>Tp+ih-v/y1*ih;
+    let g=ticks(0,y1,5).map(t=>`<line x1="${L}" x2="${Wd-Rr}" y1="${Y(t)}" y2="${Y(t)}" stroke="#ECECEF"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="${MUT}">${kfm(t)}</text>`).join('')+ticks(0,x1,5).map(t=>`<text x="${X(t)}" y="${300-16}" text-anchor="middle" font-size="11" fill="${MUT}">${t}%</text>`).join('')+`<text x="${L+iw/2}" y="298" text-anchor="middle" font-size="11" fill="${MUT}">Water cut</text>`;
+    g+=W.map(w=>`<circle cx="${X(w.wc)}" cy="${Y(w.rate)}" r="${5+12*Math.sqrt(w.O/mxO)}" fill="${FC[w.field]}" fill-opacity=".8" stroke="#fff" stroke-width="2" data-t="${esc(w.name)}|${w.lift} · ${w.att.toFixed(1)}% of plan · ${kfm(w.rate)} bopd on stream"/>`).join('');
+    svg.innerHTML=g;svg.querySelectorAll('circle').forEach(c=>{c.addEventListener('mousemove',e=>{const [x,y]=c.dataset.t.split('|');showTip(e,`<b>${x}</b><br>${y}`)});c.addEventListener('mouseleave',hideTip)});}
+  { const ws=W.sort((x,y)=>x.att-y.att);const col=v=>{if(v==null||isNaN(v))return '#fff';if(v<100){const t=Math.min(1,(100-v)/20);return `rgb(${240+(229-240)*t|0},${240+(72-240)*t|0},${242+(77-242)*t|0})`}const t=Math.min(1,(v-100)/10);return `rgb(${240+(43-240)*t|0},${240+(108-240)*t|0},${242+(176-242)*t|0})`};
+    let h=`<div class="hm" style="grid-template-columns:110px repeat(${b-a},minmax(16px,1fr));min-width:${110+18*(b-a)}px">`;
+    ws.forEach(w=>{h+=`<div class="lab">${esc(w.name)}</div>`;for(let i=a;i<b;i++){const v=100*w.oil[i]/w.tgt[i];h+=`<div style="background:${col(v)}" data-t="${esc(w.name)} · ${mlab(M[i])}|${v.toFixed(1)}% of target"></div>`}});
+    h+=`<div class="lab"></div>`+M.slice(a,b).map((m,i)=>`<div class="lab" style="justify-content:center">${(b-a)>12&&i%3?'':mlab(m).split(' ')[0]}</div>`).join('')+'</div>';
+    const el=document.getElementById('prHeat');el.innerHTML=h;el.querySelectorAll('[data-t]').forEach(c=>{c.addEventListener('mousemove',e=>{const [x,y]=c.dataset.t.split('|');showTip(e,`<b>${x}</b><br>${y}`)});c.addEventListener('mouseleave',hideTip)});}
+  document.getElementById('prTbl').innerHTML=tbl([{h:'Well',f:r=>r.name},{h:'Field',f:r=>D.fields[r.field]},{h:'Lift',f:r=>r.lift},{h:'Oil (bbl)',r:1,f:r=>fmt(r.O)},{h:'Target (bbl)',r:1,f:r=>fmt(r.T)},{h:'Attain.',r:1,f:r=>r.att.toFixed(1)+'%'},{h:'Uptime',r:1,f:r=>r.up.toFixed(1)+'%'},{h:'Water cut',r:1,f:r=>r.wc.toFixed(1)+'%'},{h:'Logged loss',r:1,f:r=>fmt(r.L)},{h:'Status',html:1,f:r=>tagAtt(r.att)}],W.sort((x,y)=>x.att-y.att));
+  CSV=toCSV(['well','field','lift','oil_bbl','target_bbl','attainment_pct','uptime_pct','water_cut_pct','logged_loss_bbl'],W.map(w=>[w.name,D.fields[w.field],w.lift,Math.round(w.O),Math.round(w.T),w.att.toFixed(2),w.up.toFixed(2),w.wc.toFixed(2),Math.round(w.L)]));
+};
+R.losses=()=>{const [,a,b]=per(),A=agg(a,b),P=prev(),dr=drvAgg();
+  document.getElementById('page').innerHTML=`<div class="g k4">
+   ${kpi({hero:1,i:'loss',l:'Gap to target',v:kfm(A.T-A.O)+' bbl',sub:`attainment ${A.att.toFixed(1)}%`,d:P?pct(A.T-A.O,P.T-P.O):null,good:false})}
+   ${kpi({i:'loss',l:'Logged losses',v:kfm(A.L)+' bbl',sub:`${(100*A.L/(A.T-A.O)).toFixed(0)}% of the gap`,d:P?pct(A.L,P.L):null,good:false})}
+   ${kpi({i:'rel',l:'Unexplained gap',v:kfm(A.T-A.O-A.L)+' bbl',sub:'gap − logged losses (plan variance + unlogged)'})}
+   ${kpi({i:'prod',l:'Top driver',v:dr[0]?(100*dr[0].v/A.L).toFixed(0)+'%':'n/a',sub:dr[0]?sh(dr[0].k):''})}
+  </div>
+  <div class="g c11">${card('loPareto','Pareto of loss drivers','Bars ranked by volume; label shows share of logged loss','loss','w')}${card('loWf','Target-to-actual bridge (full portfolio, 24 months)','Where the gap went. Uses well tests to separate plan variance from unlogged loss.','home','w')}</div>
+  <div class="card">${''}<h3>${icBox('loss')}Monthly logged loss by category</h3><div class="q">Stacked bbl per month</div><div class="legend">${D.cats.map(c=>`<span><i style="background:${CATC[c]}"></i>${esc(sh(c))}</span>`).join('')}</div><div id="loMonth"></div></div>`;
+  bars(document.getElementById('loPareto'),dr.slice(0,10).map(d=>({k:sh(d.k),v:d.v,c:CATC[d.c],s:(100*d.v/A.L).toFixed(1)+'%'})));
+  { const w=D.waterfall,el=document.getElementById('loWf');const [svg,W]=frame(el,330),L=50,Rr=8,Tp=24,B=46,iw=W-L-Rr,ih=330-Tp-B;
+    const lo=17e6,hi=20.6e6,Y=v=>Tp+ih-(v-lo)/(hi-lo)*ih,bw=iw/w.length,lab=[['Target'],['Plan vs','potential'],['Equip.','failure'],['Export','restr.'],['Planned','maint.'],['Well','interv.'],['Weather'],['Unlogged','/ alloc.'],['Actual']];
+    let lvl=w[0].bbl,g=ticks(lo,hi,5).map(t=>`<line x1="${L}" x2="${W-Rr}" y1="${Y(t)}" y2="${Y(t)}" stroke="#ECECEF"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="${MUT}">${(t/1e6).toFixed(1)}M</text>`).join('');
+    w.forEach((r,i)=>{const x=L+i*bw+bw*.15,ww=bw*.7;let y0,y1,c,t;if(r.kind==='total'){y0=Y(r.bbl);y1=Y(lo);c=i?OR:BLK;t=kfm(r.bbl)}else{y0=Y(lvl);y1=Y(lvl-r.bbl);lvl-=r.bbl;c='#E5484D';t='−'+kfm(r.bbl)}
+      g+=`<rect x="${x}" y="${Math.min(y0,y1)}" width="${ww}" height="${Math.max(1.5,Math.abs(y1-y0))}" rx="4" fill="${c}"/><text x="${x+ww/2}" y="${Math.min(y0,y1)-6}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${BLK}">${t}</text>`;
+      const parts=lab[i];g+=parts.map((p,k)=>`<text x="${x+ww/2}" y="${330-B+16+k*12}" text-anchor="middle" font-size="10.5" fill="${MUT}">${p}</text>`).join('')});
+    g+=`<text x="${L}" y="12" font-size="10.5" fill="${MUT}">Million bbl · axis starts at 17M to make the steps visible</text>`;svg.innerHTML=g;}
+  colChart(document.getElementById('loMonth'),{cats:A.months.map(mlab),stack:true,series:D.cats.map(c=>({n:c,c:CATC[c],v:A.loss[c]}))});
+  CSV=toCSV(['driver','category','lost_oil_bbl','share_pct'],dr.map(d=>[d.k,d.c,Math.round(d.v),(100*d.v/A.L).toFixed(2)]));
+};
+R.reliability=()=>{const fl=failAgg(),byC={};fl.forEach(r=>{byC[r[2]]=byC[r[2]]||{n:0,h:0};byC[r[2]].n+=r[3];byC[r[2]].h+=r[4]});
+  const rel=[...D.rel].sort((x,y)=>y.dt-x.dt),gc=D.rel.find(r=>r.c==='Gas Compressor'),esp=D.rel.find(r=>r.c==='ESP'),m=D.metrics.reliability;
+  const nF=sum(Object.values(byC).map(x=>x.n)),hF=sum(Object.values(byC).map(x=>x.h));
+  document.getElementById('page').innerHTML=`<div class="g k4">
+   ${kpi({hero:1,i:'rel',l:'Unplanned failures',v:fmt(nF),sub:`${kfm(hF)} hours of downtime in selection`})}
+   ${kpi({i:'rel',l:'Gas compressor MTBF',v:gc.mtbf+' days',sub:`${gc.rep}% repeat within 90 days`})}
+   ${kpi({i:'cost',l:'ESP mean time to repair',v:fmt(esp.mttr)+' h',sub:'rig-dependent workover'})}
+   ${kpi({i:'home',l:'Fleet repeat-failure rate',v:m.repeat_failure_rate_pct.toFixed(0)+'%',sub:`${m.n_bad_actors} bad actors = ${m.bad_actor_failure_share_pct.toFixed(0)}% of failures`})}
+  </div>
+  <div class="g c11">${card('reFail','Failures by equipment class (selection)','Count of unplanned failures; hover for downtime','rel','w')}${card('reKm','Survival after repair (Kaplan-Meier, 24 months)','Probability a unit is still running, by days since repair','rel','w')}</div>
+  <div class="g c11"><div class="card w"><h3>${icBox('rel')}Reliability scorecard (24 months)</h3><div class="q">Availability, MTBF, MTTR and repeat failures by class</div><div id="reTbl"></div></div><div class="card w"><h3>${icBox('loss')}Failure pattern and bad actors</h3><div class="q">Weibull β &gt; 1 = wear-out (time-based PM helps); ≈ 1 = random (monitor condition)</div><div id="reWb"></div><div id="reBad" style="margin-top:12px"></div></div></div>`;
+  const cl=Object.entries(byC).sort((x,y)=>y[1].n-x[1].n);
+  bars(document.getElementById('reFail'),cl.map(c=>({k:c[0],v:c[1].n,s:fmt(c[1].h)+' h down'})),{fmtv:v=>fmt(v)});
+  { const pick=['Gas Compressor','Power Generator','Crude Export Pump','ESP'],cols=[OR,BLK,AMB,'#9AA0A8'];const el=document.getElementById('reKm');const mx=Math.max(...pick.flatMap(p=>D.km[p].map(q=>q[0])));
+    const xs=Array.from({length:Math.ceil(mx/10)+1},(_,i)=>i*10);const val=(p,t)=>{let s=1;for(const q of D.km[p]){if(q[0]<=t)s=q[1];else break}return s};
+    el.innerHTML=`<div class="legend">${pick.map((p,i)=>`<span><i style="background:${cols[i]}"></i>${p}</span>`).join('')}</div><div id="reKm2"></div>`;
+    lineChart(document.getElementById('reKm2'),{x:xs,xlab:v=>v+'d',series:pick.map((p,i)=>({n:p,c:cols[i],v:xs.map(t=>val(p,t)),fill:false})),yfmt:v=>(v*100).toFixed(0)+'%',ymin:0,ymax:1,area:false,h:260});}
+  document.getElementById('reTbl').innerHTML=tbl([{h:'Class',f:r=>r.c},{h:'Failures',r:1,f:r=>r.f},{h:'Avail.',r:1,f:r=>r.av.toFixed(2)+'%'},{h:'MTBF (d)',r:1,f:r=>fmt(r.mtbf)},{h:'MTTR (h)',r:1,f:r=>fmt(r.mttr,1)},{h:'Repeat',r:1,f:r=>r.rep+'%'}],rel);
+  document.getElementById('reWb').innerHTML=tbl([{h:'Class',f:r=>r.c},{h:'β',r:1,f:r=>r.b==null?'–':r.b.toFixed(2)},{h:'90% interval',r:1,f:r=>r.b==null?'–':`${r.lo.toFixed(2)}–${r.hi.toFixed(2)}`},{h:'Pattern',html:1,f:r=>`<span class="tag ${r.p.startsWith('Wear')?'t-warn':r.p.startsWith('Too')?'t-neu':'t-good'}">${esc(r.p.replace(' (beta>1)','').replace('Random / inconclusive','Random').replace('Too few observed failures (<8) for a stable fit','Too few failures'))}</span>`}],D.wb);
+  document.getElementById('reBad').innerHTML=tbl([{h:'Bad actor',f:r=>r.tag},{h:'Class',f:r=>r.c},{h:'Failures',r:1,f:r=>r.f},{h:'Downtime h',r:1,f:r=>fmt(r.dt)}],D.bad);
+  CSV=toCSV(['class','failures','availability_pct','mtbf_days','mttr_hrs','repeat_pct','downtime_hrs'],rel.map(r=>[r.c,r.f,r.av,r.mtbf,r.mttr,r.rep,r.dt]));
+};
+R.pdm=()=>{const P=D.pdm,c=Object.fromEntries(D.pdm_cmp.map(r=>[r.model,r])),g=c['Gradient boosting (sensors + history)'],ru=c['Baseline A: sensor alarm rule'],hi=c['Baseline B: history-only logistic'];
+  const top=D.pdm_lift[D.pdm_lift.length-1];
+  document.getElementById('page').innerHTML=`<div class="g k4">
+   ${kpi({hero:1,i:'pdm',l:'PR-AUC (unseen test window)',v:g.pr_auc.toFixed(2),sub:`rule ${ru.pr_auc.toFixed(2)} · history-only ${hi.pr_auc.toFixed(2)} · base rate ${(100*P.base_rate_test).toFixed(1)}%`})}
+   ${kpi({i:'rel',l:'Alert precision',v:(100*g.precision).toFixed(0)+'%',sub:`sensor rule ${(100*ru.precision).toFixed(0)}%`})}
+   ${kpi({i:'loss',l:'Failures warned in advance',v:`${g.events_caught} / ${g.events_total}`,sub:`same as rule; ~half have no sensor precursor`})}
+   ${kpi({i:'prod',l:'Top-decile lift',v:top.lift_vs_base.toFixed(1)+'×',sub:`${top.failure_rate_pct.toFixed(1)}% failure rate in the riskiest 10%`})}
+  </div>
+  <div class="g c12"><div class="card w"><h3>${icBox('pdm')}Model comparison</h3><div class="q">Test window Jun–Nov 2026, never used for training</div><div id="pdCmp"></div><div class="note" style="margin-top:12px"><b>Validation.</b> Time split with 14-day embargo; threshold tuned on validation months only; features use data up to the scoring day.</div></div>
+  <div class="card w"><h3>${icBox('pdm')}Current risk register (14-day failure risk)</h3><div class="q">Scored on the last day of data. Use it to rank inspections, not as a certainty.</div><div id="pdReg"></div></div></div>
+  <div class="g c11">${card('pdPr','Precision-recall curves','Higher and further right is better','pdm','w')}${card('pdLift','Observed failure rate by risk decile','Decile 10 = highest predicted risk; dashed line = base rate','pdm','w')}</div>`;
+  const mk=['Baseline A: sensor alarm rule','Baseline B: history-only logistic','Gradient boosting (sensors + history)'];
+  colChart(document.getElementById('pdCmp'),{cats:['PR-AUC','Precision','Recall','Event recall'],series:mk.map((m,i)=>({n:m.replace('Baseline A: ','').replace('Baseline B: ',''),c:[BLK,GR,OR][i],v:[c[m].pr_auc,c[m].precision,c[m].recall,c[m].event_recall]})),yfmt:v=>(v*100).toFixed(0)+'%',labels:true,h:250});
+  document.getElementById('pdCmp').insertAdjacentHTML('afterbegin',`<div class="legend"><span><i style="background:${BLK}"></i>Sensor rule</span><span><i style="background:${GR}"></i>History-only</span><span><i style="background:${OR}"></i>Gradient boosting</span></div>`);
+  document.getElementById('pdReg').innerHTML=tbl([{h:'Equipment',f:r=>r.equipment_tag},{h:'Class',f:r=>r.equipment_class},{h:'Asset',f:r=>r.asset_id},{h:'Risk',r:1,f:r=>(100*r.failure_risk_14d).toFixed(0)+'%'},{h:'Band',html:1,f:r=>`<span class="tag ${r.risk_band==='High'?'t-bad':r.risk_band==='Elevated'?'t-warn':'t-good'}">${esc(r.risk_band)}</span>`},{h:'Vib. vs base',r:1,f:r=>r.vibration_mm_s_rel7===''?'–':(+r.vibration_mm_s_rel7).toFixed(2)+'×'},{h:'PM overdue',f:r=>r.pm_overdue?'Yes':'No'}],D.pdm_reg.filter(r=>fldOK(D.wells.find(w=>w.asset===r.asset_id)?.field)).slice(0,10));
+  { const ms=['Sensor alarm rule','History-only logistic','Gradient boosting'],cl=[BLK,GR,OR];const el=document.getElementById('pdPr');const [svg,W]=frame(el,280),L=44,Rr=12,Tp=10,B=32,iw=W-L-Rr,ih=280-Tp-B,X=v=>L+v*iw,Y=v=>Tp+ih-v*ih;
+    let g2=[0,.25,.5,.75,1].map(t=>`<line x1="${L}" x2="${W-Rr}" y1="${Y(t)}" y2="${Y(t)}" stroke="#ECECEF"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="${MUT}">${t*100}%</text><text x="${X(t)}" y="${280-14}" text-anchor="middle" font-size="11" fill="${MUT}">${t*100}%</text>`).join('');
+    g2+=ms.map((m,i)=>`<path d="M${D.pdm_pr[m].map(q=>[X(q[0]),Y(q[1])].join(',')).join('L')}" fill="none" stroke="${cl[i]}" stroke-width="2.4"/>`).join('')+`<text x="${L+iw/2}" y="278" text-anchor="middle" font-size="11" fill="${MUT}">Recall</text>`;svg.innerHTML=g2;
+    el.insertAdjacentHTML('afterbegin',`<div class="legend">${ms.map((m,i)=>`<span><i style="background:${cl[i]}"></i>${m}</span>`).join('')}</div>`);}
+  colChart(document.getElementById('pdLift'),{cats:D.pdm_lift.map(r=>String(r.decile)),series:[{n:'14-day failure rate',c:'#FFD9A8',v:D.pdm_lift.map(r=>r.failure_rate_pct)}],hl:9,yfmt:v=>v.toFixed(0)+'%',labels:true,h:280});
+  { const svg=document.querySelector('#pdLift svg'),W=+svg.getAttribute('width'),ih=280-46,lo=0,hi=ticks(0,Math.max(...D.pdm_lift.map(r=>r.failure_rate_pct))*1.08,5).pop(),y=16+ih-(100*P.base_rate_test)/hi*ih;svg.insertAdjacentHTML('beforeend',`<line x1="50" x2="${W-10}" y1="${y}" y2="${y}" stroke="${BLK}" stroke-dasharray="4 4"/><text x="${W-12}" y="${y-5}" text-anchor="end" font-size="10.5" fill="${BLK}">base rate ${(100*P.base_rate_test).toFixed(1)}%</text>`);}
+  CSV=toCSV(['model','precision','recall','f1','roc_auc','pr_auc','events_caught','events_total'],D.pdm_cmp.map(r=>[r.model,r.precision,r.recall,r.f1,r.roc_auc,r.pr_auc,r.events_caught,r.events_total]));
+};
+R.cost=()=>{const cs=costAgg(),[,a,b]=per(),A=agg(a,b);const tot=sum(cs.map(r=>r[4])),corr=sum(cs.filter(r=>r[2]==='Corrective').map(r=>r[4])),pm=sum(cs.filter(r=>r[2]==='Preventive').map(r=>r[4]));
+  const mm=A.months.map(m=>({m,c:sum(cs.filter(r=>r[1]===m&&r[2]==='Corrective').map(r=>r[4])),p:sum(cs.filter(r=>r[1]===m&&r[2]==='Preventive').map(r=>r[4])),d:sum(cs.filter(r=>r[1]===m&&r[2]==='Corrective (Deferrable)').map(r=>r[4]))}));
+  const byC={};cs.forEach(r=>byC[r[3]]=(byC[r[3]]||0)+r[4]);const mt=D.metrics.maintenance,pmc=D.metrics.pm.pm_compliance_pct;
+  document.getElementById('page').innerHTML=`<div class="g k4">
+   ${kpi({hero:1,i:'cost',l:'Maintenance spend',v:'$'+kfm(tot),sub:'labour, parts, rig, logistics',sp:mm.map(x=>x.c+x.p+x.d)})}
+   ${kpi({i:'prod',l:'Cost per boe',v:'$'+(tot/A.B).toFixed(2),sub:'direct maintenance only'})}
+   ${kpi({i:'loss',l:'Reactive share',v:(100*corr/tot).toFixed(0)+'%',sub:`preventive only ${(100*pm/tot).toFixed(0)}% of spend`})}
+   ${kpi({i:'rel',l:'PM compliance (portfolio)',v:pmc.Y2.toFixed(0)+'%',sub:`year 2; was ${pmc.Y1.toFixed(0)}% in year 1`,d:pmc.Y2-pmc.Y1,u:' pts'})}
+  </div>
+  <div class="g c21"><div class="card w"><h3>${icBox('cost')}Monthly maintenance cost by work type</h3><div class="q">Stacked USD. Large spikes are ESP workovers.</div><div class="legend"><span><i style="background:${OR}"></i>Corrective</span><span><i style="background:${BLK}"></i>Preventive</span><span><i style="background:${AMB}"></i>Deferrable defects</span></div><div id="coM"></div></div>${card('coCls','Spend by equipment class','Where the money goes','cost','w')}</div>
+  <div class="card w"><h3>${icBox('rel')}Maintenance backlog (weekly, portfolio)</h3><div class="q">Open work orders and those older than 30 days: backlog grew from ${mt.backlog_start.open_wos} to ${mt.backlog_end.open_wos}</div><div class="legend"><span><i style="background:${OR}"></i>Open work orders</span><span><i style="background:${BLK}"></i>Open more than 30 days</span></div><div id="coBl"></div></div>`;
+  colChart(document.getElementById('coM'),{cats:A.months.map(mlab),stack:true,series:[{n:'Corrective',c:OR,v:mm.map(x=>x.c)},{n:'Preventive',c:BLK,v:mm.map(x=>x.p)},{n:'Deferrable',c:AMB,v:mm.map(x=>x.d)}],yfmt:v=>'$'+kfm(v),h:290});
+  bars(document.getElementById('coCls'),Object.entries(byC).sort((x,y)=>y[1]-x[1]).map(([k,v])=>({k,v,s:(100*v/tot).toFixed(0)+'%'})),{fmtv:v=>'$'+kfm(v)});
+  lineChart(document.getElementById('coBl'),{x:D.backlog.map(r=>r[0]),xlab:d=>mlab(d.slice(0,7)),series:[{n:'Open WOs',c:OR,v:D.backlog.map(r=>r[1])},{n:'Open > 30 days',c:BLK,v:D.backlog.map(r=>r[2]),fill:false}],yfmt:v=>fmt(v),ymin:0,h:250,xticks:8});
+  CSV=toCSV(['month','corrective_usd','preventive_usd','deferrable_usd'],mm.map(x=>[x.m,x.c,x.p,x.d]));
+};
+R.forecast=()=>{const s=fF.value==='all'?'Company':fF.value,h=D.fc_hist[s],f=D.fc_fwd[s],met=D.fc_met.filter(r=>r.series===s),dec=met.find(r=>r.model==='Decline x uptime'),n7=met.find(r=>r.model==='Naive (7-day mean)');
+  const fm=sum(f.map(r=>r[1]))/f.length;
+  document.getElementById('page').innerHTML=`<div class="g k4">
+   ${kpi({hero:1,i:'fc',l:'Next 28 days (expected)',v:kfm(fm)+' bopd',sub:`P10–P90 ${kfm(sum(f.map(r=>r[2]))/f.length)}–${kfm(sum(f.map(r=>r[3]))/f.length)} · ${s==='Company'?'company':esc(D.fields[s])}`})}
+   ${kpi({i:'prod',l:'Backtest error (MAE)',v:fmt(dec.MAE)+' bopd',sub:`naive 7-day mean ${fmt(n7.MAE)}`})}
+   ${kpi({i:'rel',l:'Skill vs naive',v:(dec.MAE_skill_vs_naive7_pct>=0?'+':'')+dec.MAE_skill_vs_naive7_pct.toFixed(1)+'%',sub:'lower error than 7-day naive'})}
+   ${kpi({i:'loss',l:'Backtest MAPE',v:dec.MAPE==null?'n/a':dec.MAPE.toFixed(1)+'%',sub:dec.MAPE==null?'zero-production days make % error unstable':'27 weekly origins × 28 days'})}
+  </div>
+  <div class="card w" style="margin-bottom:16px"><h3>${icBox('fc')}Daily oil: last 120 days and 28-day forecast</h3><div class="q">The field filter selects the series; the band is the backtest's empirical P10–P90</div><div class="legend"><span><i style="background:#9AA0A8"></i>Actual</span><span><i style="background:${OR}"></i>Forecast (decline × uptime)</span><span><i style="background:#FDE2C0"></i>P10–P90</span></div><div id="fcM"></div></div>
+  <div class="g c11">${card('fcH','Error by horizon (company)','MAE of each model by days ahead','fc','w')}<div class="card w"><h3>${icBox('fc')}Backtest metrics</h3><div class="q">${esc(s==='Company'?'Company total':D.fields[s])}</div><div id="fcT"></div></div></div>`;
+  const x=h.map(r=>r[0]).concat(f.map(r=>r[0])),nh=h.length;
+  lineChart(document.getElementById('fcM'),{x,xlab:d=>d.slice(5),series:[{n:'Actual',c:'#9AA0A8',v:h.map(r=>r[1]).concat(f.map(()=>null)),fill:false,w:1.6},{n:'Forecast',c:OR,v:h.map(()=>null).concat(f.map(r=>r[1])),fill:false,w:3}],band:{i0:nh,lo:f.map(r=>r[2]),hi:f.map(r=>r[3])},area:false,h:300,xticks:10});
+  const ms=['Naive (last value)','Naive (7-day mean)','Decline x uptime'],cl=[GR,BLK,OR],hz=[...new Set(D.fc_h.map(r=>r.horizon))];
+  lineChart(document.getElementById('fcH'),{x:hz,xlab:v=>v+'d',series:ms.map((m,i)=>({n:m,c:cl[i],v:D.fc_h.filter(r=>r.model===m).map(r=>r.MAE),fill:false})),area:false,yfmt:v=>fmt(v),h:250});
+  document.getElementById('fcH').insertAdjacentHTML('afterbegin',`<div class="legend">${ms.map((m,i)=>`<span><i style="background:${cl[i]}"></i>${m}</span>`).join('')}</div>`);
+  document.getElementById('fcT').innerHTML=tbl([{h:'Model',f:r=>r.model},{h:'MAE',r:1,f:r=>fmt(r.MAE)},{h:'RMSE',r:1,f:r=>fmt(r.RMSE)},{h:'MAPE',r:1,f:r=>r.MAPE==null?'n/a':r.MAPE.toFixed(1)+'%'},{h:'Skill',r:1,f:r=>(r.MAE_skill_vs_naive7_pct>=0?'+':'')+r.MAE_skill_vs_naive7_pct.toFixed(1)+'%'}],met);
+  CSV=toCSV(['date','forecast_bopd','p10','p90'],f);
+};
+const SCN=['Unplanned Equipment Failure','Third-Party Export Restriction','Planned Maintenance','Well / Reservoir Intervention','Weather / Flooding'];
+S.red=Object.fromEntries(SCN.map(c=>[c,10]));S.price=D.price;
+R.scenario=()=>{const A=agg(NM-12,NM);const base=Object.fromEntries(SCN.map(c=>[c,sum(A.loss[c])]));
+  document.getElementById('page').innerHTML=`<div class="g c3" id="scK"></div><div class="g c12"><div class="card"><h3>${icBox('sc')}Set downtime reductions</h3><div class="q">Basis: last 12 months (Dec 2025 – Nov 2026)${fF.value==='all'?'':' · '+esc(D.fields[fF.value])}</div>
+   <div class="seg" id="pre">${[5,10,15,20].map(v=>`<button data-v="${v}">−${v}%</button>`).join('')}</div>
+   <div id="sls" style="margin-top:10px"></div>
+   <div class="sl"><label for="price">Illustrative oil price (USD/bbl)</label><b id="pv"></b><input class="rng" type="range" id="price" min="30" max="120" step="5" value="${S.price}" style="grid-column:1/-1"></div></div>
+   <div><div class="card w"><h3>${icBox('prod')}Recovered oil by lever (bopd)</h3><div class="q">Recovered = baseline loss × reduction. Linear; cost of achieving it not modelled.</div><div id="scB"></div></div></div></div>
+   <div class="card w"><h3>${icBox('sc')}Standard scenarios: recovered bopd</h3><div class="q">Same formula at −5%, −10%, −15% and −20% for each category</div><div id="scStd"></div></div>`;
+  const draw=()=>{document.getElementById('sls').innerHTML=SCN.map(c=>`<div class="sl"><label for="r-${c.length}">${esc(sh(c))} <span style="color:${MUT}">(${kfm(base[c])} bbl)</span></label><b>−${S.red[c]}%</b><input class="rng" style="grid-column:1/-1" type="range" min="0" max="30" step="5" value="${S.red[c]}" id="r-${c.length}" data-c="${esc(c)}"></div>`).join('');
+    document.getElementById('pv').textContent='$'+S.price;
+    document.querySelectorAll('#sls input').forEach(i=>i.addEventListener('input',()=>{S.red[i.dataset.c]=+i.value;upd();i.previousElementSibling.textContent='−'+i.value+'%'}));upd()};
+  const upd=()=>{const rec=SCN.map(c=>({k:c,v:base[c]*S.red[c]/100}));const bbl=sum(rec.map(r=>r.v));
+    document.getElementById('scK').innerHTML=kpi({hero:1,i:'sc',l:'Oil recovered',v:fmt(bbl/365)+' bopd',sub:kfm(bbl)+' bbl per year'})+kpi({i:'prod',l:'Attainment uplift',v:'+'+(100*bbl/A.T).toFixed(2)+' pts',sub:`from ${A.att.toFixed(1)}% (last 12 months)`})+kpi({i:'cost',l:'Illustrative gross value',v:'$'+kfm(bbl*S.price),sub:`bbl × $${S.price}; before costs & royalty`});
+    bars(document.getElementById('scB'),rec.map(r=>({k:sh(r.k),v:r.v/365,c:CATC[r.k]})),{fmtv:v=>fmt(v,1)});
+    CSV=toCSV(['category','baseline_loss_bbl','reduction_pct','recovered_bbl','recovered_bopd','illustrative_value_usd'],rec.map(r=>[r.k,Math.round(base[r.k]),S.red[r.k],Math.round(r.v),(r.v/365).toFixed(1),Math.round(r.v*S.price)]))};
+  document.querySelectorAll('#pre button').forEach(b=>b.addEventListener('click',()=>{SCN.forEach(c=>S.red[c]=+b.dataset.v);draw()}));
+  document.getElementById('price').addEventListener('input',e=>{S.price=+e.target.value;document.getElementById('pv').textContent='$'+S.price;upd()});
+  draw();
+  colChart(document.getElementById('scStd'),{cats:SCN.map(c=>sh(c).replace(' / flooding','')),series:[5,10,15,20].map((r,i)=>({n:'−'+r+'%',c:['#FFE3BF','#FFC680','#F7931E','#B85F00'][i],v:SCN.map(c=>base[c]*r/100/365)})),yfmt:v=>fmt(v),h:260});
+  document.getElementById('scStd').insertAdjacentHTML('afterbegin',`<div class="legend">${[5,10,15,20].map((r,i)=>`<span><i style="background:${['#FFE3BF','#FFC680','#F7931E','#B85F00'][i]}"></i>−${r}%</span>`).join('')}</div>`);
+};
+function render(){const id=(location.hash||'#overview').slice(1),p=PAGES.find(x=>x[0]===id)||PAGES[0];S.page=p[0];
+  document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.id==='n-'+p[0]));
+  document.getElementById('title').textContent=p[1];document.getElementById('sub').textContent=p[3];
+  fP.disabled=(p[0]==='forecast'||p[0]==='scenario');fP.parentElement.style.opacity=fP.disabled?.5:1;
+  try{R[p[0]]()}catch(e){document.getElementById('page').innerHTML='<div class="note">This view could not be drawn: '+esc(e.message)+'</div>';console.error(e)}}
+addEventListener('hashchange',render);fF.addEventListener('change',render);fP.addEventListener('change',render);
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,150)});
+document.getElementById('copyBtn').addEventListener('click',async e=>{const s=e.currentTarget.querySelector('span');try{await navigator.clipboard.writeText(CSV);s.textContent='Copied ✓'}catch(_){s.textContent='Copy blocked by browser'}setTimeout(()=>s.textContent='Copy page data (CSV)',1800)});
+const modal=document.getElementById('modal');document.getElementById('aboutBtn').addEventListener('click',()=>modal.style.display='grid');document.getElementById('closeM').addEventListener('click',()=>modal.style.display='none');
+render();
+}
+</script>
+</body>
+</html>

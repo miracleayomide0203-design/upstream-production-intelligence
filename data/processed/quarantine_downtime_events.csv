@@ -1,0 +1,4 @@
+event_id,equipment_id,asset_id,well_id,start_ts,end_ts,downtime_type,event_category,failure_mode,flag_times_swapped,flag_end_from_wo
+DT90000,EQ9999,A04,W015,2024-12-14 09:21:00,2024-12-14 14:18:00,Planned,Preventive Maintenance,,False,False
+DT90001,EQ9999,A04,W015,2025-06-14 09:16:00,2025-06-14 15:41:00,Planned,Preventive Maintenance,,False,False
+DT90002,EQ9999,A03,,2025-10-10 08:10:00,2025-10-10 17:50:00,Planned,Preventive Maintenance,,False,False

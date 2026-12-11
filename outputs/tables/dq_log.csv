@@ -1,0 +1,49 @@
+table,check,rows_affected,action,severity
+fields,Primary key uniqueness (field_id),0,Unique,High
+assets,Primary key uniqueness (asset_id),0,Unique,High
+wells,Primary key uniqueness (well_id),0,Unique,High
+equipment,Primary key uniqueness (equipment_id),0,Unique,High
+assets,FK field_id -> fields,0,Valid,High
+wells,FK asset_id -> assets,0,Valid,High
+equipment,FK asset_id -> assets,0,Valid,High
+equipment,FK well_id -> wells (where populated),0,Valid,High
+daily_production,Well ID formatting (whitespace / case),60,Trimmed and upper-cased,Low
+daily_production,Non-ISO date format (dd/mm/yyyy),175,Parsed explicitly and converted to ISO,Medium
+daily_production,Unparseable dates,0,None found,High
+daily_production,Exact duplicate rows,40,Removed,High
+daily_production,"Duplicate primary key (date, well_id) after de-dup",0,None remaining,High
+daily_production,Gas reported in MMscf instead of Mscf,719,Converted x1000 to Mscf,High
+daily_production,Negative water volumes,15,Sign corrected (magnitude consistent with neighbours),Medium
+daily_production,Oil outliers (>6x 9-day rolling median and >3x well median),12,11 identified as 10x keying errors and divided by 10; rest set missing,High
+daily_production,Negative oil_bbl after fixes,0,None remaining,High
+daily_production,Negative gas_mscf after fixes,0,None remaining,High
+daily_production,Negative water_bbl after fixes,0,None remaining,High
+daily_production,hours_on outside 0-24,0,None found,Medium
+daily_production,Missing oil volumes,106,"Imputed: 0 if fully shut in, else linear interpolation within well (flagged)",Medium
+daily_production,Orphan well_id (not in well master),0,None found,High
+downtime_events,Exact duplicate events,6,Removed,High
+downtime_events,End timestamp before start,8,Start/end swapped (verified against work-order finish),High
+downtime_events,Missing end timestamp,5,Back-filled from linked work-order actual finish,High
+downtime_events,Orphan equipment_id,3,Quarantined (excluded from analysis),High
+downtime_events,Event start outside study window,0,None found,Medium
+downtime_events,Non-positive duration after fixes,0,None remaining,High
+work_orders,Orphan equipment_id,4,Quarantined,High
+work_orders,Finish before creation,0,None found,Medium
+work_orders,Completed WO without finish date,0,None found,Medium
+work_orders,FK event_id -> downtime_events,0,None found,Medium
+maintenance_costs,Exact duplicate cost lines,12,Removed (would double-count spend),High
+maintenance_costs,FK wo_id -> work_orders,0,Valid,High
+maintenance_costs,Non-USD currency,0,All USD,Low
+maintenance_costs,Negative amounts,0,None found,Medium
+production_losses,FK event_id -> downtime/operational events,0,Valid,High
+production_losses,Negative lost volumes,0,None found,High
+operational_events,End before start,0,None found,High
+fluid_measurements,Water cut recorded as fraction instead of %,18,Multiplied by 100,Medium
+fluid_measurements,Water cut inconsistent with test rates (>5 pts),0,None after fix,Medium
+equipment_parameters,Sensor fault sentinel values (9999),40,Set to missing,Medium
+equipment_parameters,Temperature reported in Fahrenheit,1037,Converted to Celsius,High
+equipment_parameters,Missing sensor readings (temperature / vibration),1430,Left missing; models use rolling statistics with min_periods,Low
+equipment_parameters,"Duplicate (equipment_id, date)",0,None found,Medium
+equipment_parameters,Orphan equipment_id,0,None found,High
+production_targets,"Duplicate (well_id, month)",0,Unique,High
+reconciliation,Well-months reconciled (target vs actual vs logged loss),576,Logged losses explain 84.4% of the gap to target,Info

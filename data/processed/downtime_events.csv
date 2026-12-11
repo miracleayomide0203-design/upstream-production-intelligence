@@ -1,0 +1,676 @@
+event_id,equipment_id,asset_id,well_id,start_ts,end_ts,downtime_type,event_category,failure_mode,flag_times_swapped,flag_end_from_wo,duration_hrs,equipment_class
+DT00001,EQ0061,A03,,2024-12-04 19:58:00,2024-12-06 08:35:00,Unplanned,Equipment Failure,Bearing failure,True,False,36.61666666666667,Gas Compressor
+DT00002,EQ0076,A04,,2024-12-10 10:45:00,2024-12-10 23:43:00,Unplanned,Equipment Failure,Internal fouling,False,False,12.966666666666667,Production Separator
+DT00003,EQ0095,A06,,2024-12-15 14:03:00,2024-12-16 03:40:00,Unplanned,Equipment Failure,Impeller wear,False,False,13.616666666666667,Crude Export Pump
+DT00004,EQ0029,A04,W016,2024-12-18 18:56:00,2024-12-19 14:33:00,Unplanned,Equipment Failure,Injection line restriction,False,False,19.616666666666667,Gas Lift System
+DT00005,EQ0072,A04,,2024-12-21 04:27:00,2024-12-22 21:08:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,40.68333333333333,Gas Compressor
+DT00006,EQ0041,A06,W023,2024-12-21 04:38:00,2024-12-23 00:20:00,Unplanned,Equipment Failure,Gearbox failure,False,False,43.7,Rod Pump Unit
+DT00007,EQ0079,A04,,2024-12-30 20:24:00,2025-01-01 14:32:00,Unplanned,Equipment Failure,Bearing failure,False,False,42.13333333333333,Water Injection Pump
+DT00008,EQ0098,A06,,2024-12-31 02:10:00,2024-12-31 15:49:00,Unplanned,Equipment Failure,Spurious trip,False,False,13.65,Control System
+DT00009,EQ0081,A05,,2024-12-31 14:47:00,2025-01-01 16:19:00,Unplanned,Equipment Failure,Valve failure,False,False,25.533333333333335,Gas Compressor
+DT00010,EQ0026,A04,W014,2024-12-31 19:37:00,2025-01-02 01:59:00,Unplanned,Equipment Failure,Valve seal leak,False,False,30.366666666666667,Wellhead & Choke
+DT00011,EQ0014,A02,W008,2025-01-05 00:34:00,2025-01-05 16:56:00,Unplanned,Equipment Failure,Rod string parted,False,False,16.366666666666667,Rod Pump Unit
+DT00012,EQ0010,A02,W006,2025-01-10 22:56:00,2025-01-22 21:04:00,Unplanned,Equipment Failure,Cable / penetrator failure,False,False,286.1333333333333,ESP
+DT00013,EQ0061,A03,,2025-01-13 22:57:00,2025-01-14 16:01:00,Unplanned,Equipment Failure,Valve failure,False,False,17.066666666666666,Gas Compressor
+DT00014,EQ0098,A06,,2025-01-16 07:48:00,2025-01-16 09:10:00,Unplanned,Equipment Failure,Sensor failure,False,False,1.3666666666666667,Control System
+DT00015,EQ0088,A05,,2025-01-18 07:17:00,2025-01-19 03:55:00,Unplanned,Equipment Failure,Starter failure,False,False,20.633333333333333,Power Generator
+DT00016,EQ0012,A02,W007,2025-01-18 20:22:00,2025-01-21 03:59:00,Unplanned,Equipment Failure,Gas lock,False,True,55.61666666666667,ESP
+DT00017,EQ0005,A01,W003,2025-01-20 00:51:00,2025-01-28 10:54:00,Unplanned,Equipment Failure,Gas lock,False,False,202.05,ESP
+DT00018,EQ0066,A03,,2025-01-26 04:34:00,2025-01-26 10:29:00,Unplanned,Equipment Failure,Internal fouling,False,False,5.916666666666667,Production Separator
+DT00019,EQ0071,A04,,2025-01-28 22:07:00,2025-01-29 20:27:00,Unplanned,Equipment Failure,Bearing failure,False,False,22.333333333333332,Gas Compressor
+DT00020,EQ0031,A04,W017,2025-02-01 00:10:00,2025-02-01 13:23:00,Unplanned,Equipment Failure,Valve stuck open,False,False,13.216666666666667,Gas Lift System
+DT00021,EQ0092,A06,,2025-02-02 03:30:00,2025-02-02 12:00:00,Unplanned,Equipment Failure,Bearing failure,False,False,8.5,Crude Export Pump
+DT00022,EQ0082,A05,,2025-02-04 16:33:00,2025-02-05 12:58:00,Unplanned,Equipment Failure,Lube oil system,False,False,20.416666666666668,Gas Compressor
+DT00023,EQ0090,A05,,2025-02-12 23:19:00,2025-02-13 00:12:00,Unplanned,Equipment Failure,Spurious trip,False,False,0.8833333333333333,Control System
+DT00024,EQ0051,A01,,2025-02-15 15:09:00,2025-02-17 05:37:00,Unplanned,Equipment Failure,Cavitation damage,False,False,38.46666666666667,Water Injection Pump
+DT00025,EQ0048,A01,,2025-02-18 09:49:00,2025-02-19 01:17:00,Unplanned,Equipment Failure,Relief valve lift,False,False,15.466666666666667,Production Separator
+DT00026,EQ0081,A05,,2025-02-22 09:21:00,2025-02-25 07:10:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,69.81666666666666,Gas Compressor
+DT00027,EQ0059,A02,,2025-03-02 23:51:00,2025-03-04 00:45:00,Unplanned,Equipment Failure,Bearing failure,True,False,24.9,Water Injection Pump
+DT00028,EQ0032,A04,W017,2025-03-06 08:37:00,2025-03-06 18:19:00,Unplanned,Equipment Failure,Actuator failure,False,False,9.7,Wellhead & Choke
+DT00029,EQ0064,A03,,2025-03-07 03:52:00,2025-03-08 12:36:00,Unplanned,Equipment Failure,Bearing failure,False,False,32.733333333333334,Crude Export Pump
+DT00030,EQ0078,A04,,2025-03-07 05:12:00,2025-03-07 16:35:00,Unplanned,Equipment Failure,Starter failure,False,False,11.383333333333333,Power Generator
+DT00031,EQ0072,A04,,2025-03-10 02:03:00,2025-03-14 11:12:00,Unplanned,Equipment Failure,High vibration trip,False,False,105.15,Gas Compressor
+DT00032,EQ0026,A04,W014,2025-03-11 12:53:00,2025-03-12 06:54:00,Unplanned,Equipment Failure,Valve seal leak,False,False,18.016666666666666,Wellhead & Choke
+DT00033,EQ0005,A01,W003,2025-03-14 15:29:00,2025-03-23 17:53:00,Unplanned,Equipment Failure,Motor burnout,False,False,218.4,ESP
+DT00034,EQ0076,A04,,2025-03-17 12:17:00,2025-03-18 06:45:00,Unplanned,Equipment Failure,Internal fouling,False,False,18.466666666666665,Production Separator
+DT00035,EQ0032,A04,W017,2025-03-24 21:11:00,2025-03-25 01:50:00,Unplanned,Equipment Failure,Actuator failure,False,False,4.65,Wellhead & Choke
+DT00036,EQ0067,A03,,2025-04-04 20:08:00,2025-04-05 21:51:00,Unplanned,Equipment Failure,Coupling failure,False,False,25.716666666666665,Crude Export Pump
+DT00037,EQ0073,A04,,2025-04-05 10:00:00,2025-04-05 20:52:00,Unplanned,Equipment Failure,Internal fouling,False,False,10.866666666666667,Production Separator
+DT00038,EQ0043,A06,W024,2025-04-06 14:33:00,2025-04-08 21:25:00,Unplanned,Equipment Failure,Gearbox failure,False,False,54.86666666666667,Rod Pump Unit
+DT00039,EQ0047,A01,,2025-04-09 08:31:00,2025-04-09 19:13:00,Unplanned,Equipment Failure,Starter failure,False,False,10.7,Power Generator
+DT00040,EQ0015,A02,W008,2025-04-17 12:39:00,2025-04-17 19:50:00,Unplanned,Equipment Failure,Choke erosion,False,False,7.183333333333334,Wellhead & Choke
+DT00041,EQ0085,A05,,2025-04-20 11:02:00,2025-04-21 04:10:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,17.133333333333333,Power Generator
+DT00042,EQ0043,A06,W024,2025-04-24 14:57:00,2025-04-25 22:24:00,Unplanned,Equipment Failure,Gearbox failure,False,False,31.45,Rod Pump Unit
+DT00043,EQ0075,A04,,2025-04-24 15:05:00,2025-04-24 23:35:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,8.5,Power Generator
+DT00044,EQ0088,A05,,2025-05-01 14:13:00,2025-05-02 07:10:00,Unplanned,Equipment Failure,Fuel system fault,False,False,16.95,Power Generator
+DT00045,EQ0028,A04,W015,2025-05-11 21:37:00,2025-05-12 19:28:00,Unplanned,Equipment Failure,Valve seal leak,False,False,21.85,Wellhead & Choke
+DT00046,EQ0074,A04,,2025-05-22 17:06:00,2025-05-23 08:11:00,Unplanned,Equipment Failure,Bearing failure,False,False,15.083333333333334,Crude Export Pump
+DT00047,EQ0014,A02,W008,2025-05-24 22:06:00,2025-05-26 12:56:00,Unplanned,Equipment Failure,Rod string parted,False,False,38.833333333333336,Rod Pump Unit
+DT00048,EQ0084,A05,,2025-05-29 17:22:00,2025-05-30 11:55:00,Unplanned,Equipment Failure,Bearing failure,False,False,18.55,Crude Export Pump
+DT00049,EQ0068,A03,,2025-05-29 19:00:00,2025-05-30 06:02:00,Unplanned,Equipment Failure,Governor fault,False,False,11.033333333333333,Power Generator
+DT00050,EQ0018,A03,W010,2025-06-02 12:48:00,2025-06-03 04:03:00,Unplanned,Equipment Failure,Valve stuck open,False,False,15.25,Gas Lift System
+DT00051,EQ0014,A02,W008,2025-06-07 13:34:00,2025-06-08 04:19:00,Unplanned,Equipment Failure,Pump stuck (sand),False,False,14.75,Rod Pump Unit
+DT00052,EQ0014,A02,W008,2025-06-10 01:26:00,2025-06-11 21:39:00,Unplanned,Equipment Failure,Pump stuck (sand),False,False,44.21666666666667,Rod Pump Unit
+DT00053,EQ0071,A04,,2025-06-16 23:53:00,2025-06-18 12:57:00,Unplanned,Equipment Failure,Lube oil system,False,False,37.06666666666667,Gas Compressor
+DT00054,EQ0062,A03,,2025-06-21 05:46:00,2025-06-24 16:49:00,Unplanned,Equipment Failure,Valve failure,False,False,83.05,Gas Compressor
+DT00055,EQ0014,A02,W008,2025-07-01 05:39:00,2025-07-01 18:23:00,Unplanned,Equipment Failure,Pump stuck (sand),False,False,12.733333333333333,Rod Pump Unit
+DT00056,EQ0084,A05,,2025-07-03 05:39:00,2025-07-04 10:45:00,Unplanned,Equipment Failure,Impeller wear,False,False,29.1,Crude Export Pump
+DT00057,EQ0017,A02,W009,2025-07-04 06:11:00,2025-07-05 04:18:00,Unplanned,Equipment Failure,Actuator failure,False,False,22.116666666666667,Wellhead & Choke
+DT00058,EQ0087,A05,,2025-07-07 05:08:00,2025-07-08 15:39:00,Unplanned,Equipment Failure,Coupling failure,False,False,34.516666666666666,Crude Export Pump
+DT00059,EQ0083,A05,,2025-07-08 08:09:00,2025-07-08 23:15:00,Unplanned,Equipment Failure,Level control failure,False,False,15.1,Production Separator
+DT00060,EQ0050,A01,,2025-07-08 12:38:00,2025-07-09 03:39:00,Unplanned,Equipment Failure,Starter failure,False,False,15.016666666666667,Power Generator
+DT00061,EQ0022,A03,W012,2025-07-09 17:41:00,2025-07-10 09:50:00,Unplanned,Equipment Failure,Injection line restriction,False,False,16.15,Gas Lift System
+DT00062,EQ0004,A01,W002,2025-07-10 03:53:00,2025-07-10 08:13:00,Unplanned,Equipment Failure,Choke erosion,False,False,4.333333333333333,Wellhead & Choke
+DT00063,EQ0081,A05,,2025-07-12 18:56:00,2025-07-13 05:32:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,10.6,Gas Compressor
+DT00064,EQ0068,A03,,2025-07-13 15:21:00,2025-07-14 05:35:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,14.233333333333333,Power Generator
+DT00065,EQ0050,A01,,2025-07-13 23:33:00,2025-07-14 17:34:00,Unplanned,Equipment Failure,Fuel system fault,False,False,18.016666666666666,Power Generator
+DT00066,EQ0093,A06,,2025-07-19 08:14:00,2025-07-19 19:11:00,Unplanned,Equipment Failure,Fuel system fault,False,False,10.95,Power Generator
+DT00067,EQ0019,A03,W010,2025-07-20 13:23:00,2025-07-21 12:08:00,Unplanned,Equipment Failure,Choke erosion,False,False,22.75,Wellhead & Choke
+DT00068,EQ0080,A04,,2025-07-30 04:13:00,2025-07-30 09:46:00,Unplanned,Equipment Failure,Sensor failure,False,True,5.55,Control System
+DT00069,EQ0064,A03,,2025-08-01 04:04:00,2025-08-02 10:13:00,Unplanned,Equipment Failure,Impeller wear,False,True,30.15,Crude Export Pump
+DT00070,EQ0016,A02,W009,2025-08-04 08:18:00,2025-08-06 01:49:00,Unplanned,Equipment Failure,Gearbox failure,False,False,41.516666666666666,Rod Pump Unit
+DT00071,EQ0044,A06,W024,2025-08-06 00:35:00,2025-08-06 11:56:00,Unplanned,Equipment Failure,Valve seal leak,False,False,11.35,Wellhead & Choke
+DT00072,EQ0055,A02,,2025-08-06 08:03:00,2025-08-06 19:29:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,11.433333333333334,Power Generator
+DT00073,EQ0049,A01,,2025-08-07 16:13:00,2025-08-09 02:50:00,Unplanned,Equipment Failure,Bearing failure,False,False,34.61666666666667,Crude Export Pump
+DT00074,EQ0074,A04,,2025-08-11 21:00:00,2025-08-12 13:06:00,Unplanned,Equipment Failure,Impeller wear,False,False,16.1,Crude Export Pump
+DT00075,EQ0040,A06,W022,2025-08-12 18:25:00,2025-08-13 06:34:00,Unplanned,Equipment Failure,Actuator failure,False,False,12.15,Wellhead & Choke
+DT00076,EQ0061,A03,,2025-08-14 18:47:00,2025-08-15 15:48:00,Unplanned,Equipment Failure,Lube oil system,False,False,21.016666666666666,Gas Compressor
+DT00077,EQ0071,A04,,2025-08-15 14:38:00,2025-08-17 12:27:00,Unplanned,Equipment Failure,Valve failure,False,False,45.81666666666667,Gas Compressor
+DT00078,EQ0075,A04,,2025-08-16 23:56:00,2025-08-18 00:33:00,Unplanned,Equipment Failure,Governor fault,False,False,24.616666666666667,Power Generator
+DT00079,EQ0031,A04,W017,2025-08-18 00:45:00,2025-08-19 00:02:00,Unplanned,Equipment Failure,Valve stuck open,False,False,23.283333333333335,Gas Lift System
+DT00080,EQ0097,A06,,2025-08-19 10:15:00,2025-08-19 21:30:00,Unplanned,Equipment Failure,Cavitation damage,False,False,11.25,Water Injection Pump
+DT00081,EQ0030,A04,W016,2025-08-20 21:44:00,2025-08-21 16:25:00,Unplanned,Equipment Failure,Valve seal leak,False,False,18.683333333333334,Wellhead & Choke
+DT00082,EQ0084,A05,,2025-08-31 02:23:00,2025-09-01 10:56:00,Unplanned,Equipment Failure,Impeller wear,False,False,32.55,Crude Export Pump
+DT00083,EQ0046,A01,,2025-09-01 02:36:00,2025-09-01 12:08:00,Unplanned,Equipment Failure,Bearing failure,False,False,9.533333333333333,Crude Export Pump
+DT00084,EQ0039,A06,W022,2025-09-01 07:16:00,2025-09-07 17:03:00,Unplanned,Equipment Failure,Motor burnout,False,False,153.78333333333333,ESP
+DT00085,EQ0080,A04,,2025-09-01 10:49:00,2025-09-01 12:00:00,Unplanned,Equipment Failure,Spurious trip,False,False,1.1833333333333333,Control System
+DT00086,EQ0070,A03,,2025-09-03 00:23:00,2025-09-03 07:45:00,Unplanned,Equipment Failure,PLC fault,True,False,7.366666666666666,Control System
+DT00087,EQ0061,A03,,2025-09-08 07:37:00,2025-09-09 08:08:00,Unplanned,Equipment Failure,High vibration trip,False,False,24.516666666666666,Gas Compressor
+DT00088,EQ0096,A06,,2025-09-12 23:18:00,2025-09-13 14:01:00,Unplanned,Equipment Failure,Governor fault,False,False,14.716666666666667,Power Generator
+DT00089,EQ0065,A03,,2025-09-15 16:12:00,2025-09-16 09:07:00,Unplanned,Equipment Failure,Fuel system fault,False,False,16.916666666666668,Power Generator
+DT00090,EQ0001,A01,W001,2025-09-16 02:41:00,2025-09-18 23:49:00,Unplanned,Equipment Failure,Motor burnout,False,False,69.13333333333334,ESP
+DT00091,EQ0014,A02,W008,2025-09-18 05:40:00,2025-09-18 23:18:00,Unplanned,Equipment Failure,Stuffing box leak,False,False,17.633333333333333,Rod Pump Unit
+DT00092,EQ0082,A05,,2025-09-23 09:21:00,2025-09-24 05:26:00,Unplanned,Equipment Failure,Valve failure,False,False,20.083333333333332,Gas Compressor
+DT00093,EQ0068,A03,,2025-09-25 13:34:00,2025-09-25 22:09:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,8.583333333333334,Power Generator
+DT00094,EQ0080,A04,,2025-09-25 19:17:00,2025-09-25 23:36:00,Unplanned,Equipment Failure,PLC fault,False,False,4.316666666666666,Control System
+DT00095,EQ0080,A04,,2025-09-26 10:30:00,2025-09-26 12:58:00,Unplanned,Equipment Failure,Sensor failure,False,False,2.466666666666667,Control System
+DT00096,EQ0050,A01,,2025-10-01 22:17:00,2025-10-02 03:46:00,Unplanned,Equipment Failure,Fuel system fault,False,False,5.483333333333333,Power Generator
+DT00097,EQ0043,A06,W024,2025-10-08 22:19:00,2025-10-10 05:07:00,Unplanned,Equipment Failure,Pump stuck (sand),False,False,30.8,Rod Pump Unit
+DT00098,EQ0007,A01,W004,2025-10-11 16:10:00,2025-10-20 20:20:00,Unplanned,Equipment Failure,Gas lock,False,False,220.16666666666666,ESP
+DT00099,EQ0049,A01,,2025-10-21 17:43:00,2025-10-22 23:50:00,Unplanned,Equipment Failure,Coupling failure,False,False,30.116666666666667,Crude Export Pump
+DT00100,EQ0054,A02,,2025-10-23 06:49:00,2025-10-24 05:01:00,Unplanned,Equipment Failure,Coupling failure,False,False,22.2,Crude Export Pump
+DT00101,EQ0061,A03,,2025-10-31 15:05:00,2025-11-02 15:31:00,Unplanned,Equipment Failure,Lube oil system,False,False,48.43333333333333,Gas Compressor
+DT00102,EQ0072,A04,,2025-11-02 04:03:00,2025-11-02 11:21:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,7.3,Gas Compressor
+DT00103,EQ0095,A06,,2025-11-02 07:43:00,2025-11-02 22:26:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,14.716666666666667,Crude Export Pump
+DT00104,EQ0059,A02,,2025-11-02 22:38:00,2025-11-04 01:21:00,Unplanned,Equipment Failure,Cavitation damage,False,False,26.716666666666665,Water Injection Pump
+DT00105,EQ0098,A06,,2025-11-06 18:41:00,2025-11-06 22:06:00,Unplanned,Equipment Failure,Network / comms failure,False,False,3.4166666666666665,Control System
+DT00106,EQ0097,A06,,2025-11-09 23:24:00,2025-11-11 05:06:00,Unplanned,Equipment Failure,Mechanical seal leak,True,False,29.7,Water Injection Pump
+DT00107,EQ0036,A05,W020,2025-11-13 13:05:00,2025-11-13 23:26:00,Unplanned,Equipment Failure,Actuator failure,False,False,10.35,Wellhead & Choke
+DT00108,EQ0087,A05,,2025-11-15 13:07:00,2025-11-17 07:14:00,Unplanned,Equipment Failure,Bearing failure,False,False,42.11666666666667,Crude Export Pump
+DT00109,EQ0062,A03,,2025-11-20 03:31:00,2025-11-24 21:35:00,Unplanned,Equipment Failure,Lube oil system,False,False,114.06666666666666,Gas Compressor
+DT00110,EQ0081,A05,,2025-11-24 18:15:00,2025-11-27 03:07:00,Unplanned,Equipment Failure,Bearing failure,False,False,56.86666666666667,Gas Compressor
+DT00111,EQ0088,A05,,2025-11-26 07:07:00,2025-11-26 17:23:00,Unplanned,Equipment Failure,Starter failure,False,False,10.266666666666667,Power Generator
+DT00112,EQ0088,A05,,2025-11-28 15:36:00,2025-11-29 21:20:00,Unplanned,Equipment Failure,Starter failure,False,False,29.733333333333334,Power Generator
+DT00113,EQ0053,A02,,2025-11-29 18:43:00,2025-11-30 06:56:00,Unplanned,Equipment Failure,Level control failure,False,False,12.216666666666667,Production Separator
+DT00114,EQ0026,A04,W014,2025-12-02 05:12:00,2025-12-03 08:29:00,Unplanned,Equipment Failure,Actuator failure,False,False,27.283333333333335,Wellhead & Choke
+DT00115,EQ0071,A04,,2025-12-02 19:49:00,2025-12-03 15:36:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,19.783333333333335,Gas Compressor
+DT00116,EQ0067,A03,,2025-12-04 00:24:00,2025-12-04 20:12:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,19.8,Crude Export Pump
+DT00117,EQ0097,A06,,2025-12-05 08:59:00,2025-12-06 03:05:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,18.1,Water Injection Pump
+DT00118,EQ0003,A01,W002,2025-12-06 17:30:00,2025-12-11 20:58:00,Unplanned,Equipment Failure,Cable / penetrator failure,False,False,123.46666666666667,ESP
+DT00119,EQ0051,A01,,2025-12-12 03:19:00,2025-12-13 00:35:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,21.266666666666666,Water Injection Pump
+DT00120,EQ0085,A05,,2025-12-16 03:19:00,2025-12-17 02:20:00,Unplanned,Equipment Failure,Starter failure,False,False,23.016666666666666,Power Generator
+DT00121,EQ0057,A02,,2025-12-23 20:21:00,2025-12-24 21:13:00,Unplanned,Equipment Failure,Impeller wear,False,False,24.866666666666667,Crude Export Pump
+DT00122,EQ0014,A02,W008,2025-12-26 15:02:00,2025-12-27 14:07:00,Unplanned,Equipment Failure,Gearbox failure,False,False,23.083333333333332,Rod Pump Unit
+DT00123,EQ0010,A02,W006,2025-12-27 05:06:00,2026-01-04 09:52:00,Unplanned,Equipment Failure,Gas lock,False,False,196.76666666666668,ESP
+DT00124,EQ0072,A04,,2025-12-30 07:04:00,2026-01-02 13:58:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,78.9,Gas Compressor
+DT00125,EQ0080,A04,,2025-12-31 06:06:00,2025-12-31 10:10:00,Unplanned,Equipment Failure,Sensor failure,False,False,4.066666666666666,Control System
+DT00126,EQ0081,A05,,2026-01-03 00:42:00,2026-01-03 16:21:00,Unplanned,Equipment Failure,Bearing failure,False,False,15.65,Gas Compressor
+DT00127,EQ0058,A02,,2026-01-10 06:13:00,2026-01-10 15:43:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,9.5,Power Generator
+DT00128,EQ0072,A04,,2026-01-10 22:53:00,2026-01-12 05:27:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,30.566666666666666,Gas Compressor
+DT00129,EQ0064,A03,,2026-01-15 16:37:00,2026-01-16 16:06:00,Unplanned,Equipment Failure,Coupling failure,False,False,23.483333333333334,Crude Export Pump
+DT00130,EQ0058,A02,,2026-01-25 10:11:00,2026-01-25 13:59:00,Unplanned,Equipment Failure,Starter failure,False,False,3.8,Power Generator
+DT00131,EQ0012,A02,W007,2026-01-26 14:51:00,2026-01-29 18:16:00,Unplanned,Equipment Failure,Seal section failure,False,False,75.41666666666667,ESP
+DT00132,EQ0091,A06,,2026-01-29 00:40:00,2026-01-29 18:32:00,Unplanned,Equipment Failure,Level control failure,False,True,17.866666666666667,Production Separator
+DT00133,EQ0055,A02,,2026-01-29 06:13:00,2026-01-29 17:48:00,Unplanned,Equipment Failure,Fuel system fault,False,False,11.583333333333334,Power Generator
+DT00134,EQ0091,A06,,2026-02-06 12:49:00,2026-02-07 03:26:00,Unplanned,Equipment Failure,Level control failure,False,False,14.616666666666667,Production Separator
+DT00135,EQ0097,A06,,2026-02-19 13:34:00,2026-02-20 20:57:00,Unplanned,Equipment Failure,Bearing failure,False,False,31.383333333333333,Water Injection Pump
+DT00136,EQ0081,A05,,2026-02-20 09:03:00,2026-02-21 15:25:00,Unplanned,Equipment Failure,Lube oil system,False,False,30.366666666666667,Gas Compressor
+DT00137,EQ0083,A05,,2026-02-26 00:46:00,2026-02-26 20:37:00,Unplanned,Equipment Failure,Level control failure,False,False,19.85,Production Separator
+DT00138,EQ0082,A05,,2026-03-05 02:02:00,2026-03-09 06:47:00,Unplanned,Equipment Failure,High vibration trip,False,False,100.75,Gas Compressor
+DT00139,EQ0068,A03,,2026-03-07 11:18:00,2026-03-08 06:45:00,Unplanned,Equipment Failure,Governor fault,False,False,19.45,Power Generator
+DT00140,EQ0081,A05,,2026-03-11 11:38:00,2026-03-13 14:36:00,Unplanned,Equipment Failure,Lube oil system,False,False,50.96666666666667,Gas Compressor
+DT00141,EQ0085,A05,,2026-03-12 20:05:00,2026-03-13 07:32:00,Unplanned,Equipment Failure,Governor fault,False,False,11.45,Power Generator
+DT00142,EQ0038,A05,W021,2026-03-14 00:41:00,2026-03-15 19:19:00,Unplanned,Equipment Failure,Actuator failure,False,False,42.63333333333333,Wellhead & Choke
+DT00143,EQ0058,A02,,2026-03-14 18:21:00,2026-03-15 04:38:00,Unplanned,Equipment Failure,Starter failure,False,False,10.283333333333333,Power Generator
+DT00144,EQ0078,A04,,2026-03-19 12:37:00,2026-03-19 19:47:00,Unplanned,Equipment Failure,Governor fault,False,False,7.166666666666667,Power Generator
+DT00145,EQ0074,A04,,2026-03-24 09:50:00,2026-03-24 20:55:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,11.083333333333334,Crude Export Pump
+DT00146,EQ0094,A06,,2026-03-26 12:57:00,2026-03-27 21:46:00,Unplanned,Equipment Failure,Internal fouling,False,False,32.81666666666667,Production Separator
+DT00147,EQ0005,A01,W003,2026-03-28 22:52:00,2026-04-02 21:08:00,Unplanned,Equipment Failure,Gas lock,False,False,118.26666666666667,ESP
+DT00148,EQ0031,A04,W017,2026-03-29 17:56:00,2026-03-31 01:20:00,Unplanned,Equipment Failure,Valve stuck open,False,False,31.4,Gas Lift System
+DT00149,EQ0081,A05,,2026-03-30 03:44:00,2026-03-31 06:16:00,Unplanned,Equipment Failure,Bearing failure,False,False,26.533333333333335,Gas Compressor
+DT00150,EQ0039,A06,W022,2026-04-01 05:47:00,2026-04-10 09:30:00,Unplanned,Equipment Failure,Pump wear (sand),False,False,219.71666666666667,ESP
+DT00151,EQ0004,A01,W002,2026-04-01 14:22:00,2026-04-01 19:10:00,Unplanned,Equipment Failure,Valve seal leak,False,False,4.8,Wellhead & Choke
+DT00152,EQ0075,A04,,2026-04-04 20:09:00,2026-04-05 07:08:00,Unplanned,Equipment Failure,Governor fault,False,False,10.983333333333333,Power Generator
+DT00153,EQ0062,A03,,2026-04-14 00:06:00,2026-04-16 22:19:00,Unplanned,Equipment Failure,Lube oil system,False,False,70.21666666666667,Gas Compressor
+DT00154,EQ0006,A01,W003,2026-04-24 11:22:00,2026-04-24 17:04:00,Unplanned,Equipment Failure,Actuator failure,False,False,5.7,Wellhead & Choke
+DT00155,EQ0008,A01,W004,2026-05-05 01:21:00,2026-05-05 08:08:00,Unplanned,Equipment Failure,Valve seal leak,False,False,6.783333333333333,Wellhead & Choke
+DT00156,EQ0064,A03,,2026-05-15 19:04:00,2026-05-17 00:03:00,Unplanned,Equipment Failure,Impeller wear,False,False,28.983333333333334,Crude Export Pump
+DT00157,EQ0041,A06,W023,2026-05-20 21:55:00,2026-05-23 03:15:00,Unplanned,Equipment Failure,Stuffing box leak,False,False,53.333333333333336,Rod Pump Unit
+DT00158,EQ0059,A02,,2026-05-22 17:59:00,2026-05-24 07:29:00,Unplanned,Equipment Failure,Bearing failure,False,False,37.5,Water Injection Pump
+DT00159,EQ0084,A05,,2026-05-25 00:44:00,2026-05-25 20:10:00,Unplanned,Equipment Failure,Coupling failure,False,False,19.433333333333334,Crude Export Pump
+DT00160,EQ0072,A04,,2026-05-26 07:17:00,2026-05-27 08:31:00,Unplanned,Equipment Failure,High vibration trip,True,False,25.233333333333334,Gas Compressor
+DT00161,EQ0001,A01,W001,2026-05-28 23:50:00,2026-06-02 06:21:00,Unplanned,Equipment Failure,Motor burnout,False,False,102.51666666666667,ESP
+DT00162,EQ0045,A01,,2026-06-01 08:57:00,2026-06-02 01:14:00,Unplanned,Equipment Failure,Relief valve lift,False,False,16.283333333333335,Production Separator
+DT00163,EQ0029,A04,W016,2026-06-04 19:02:00,2026-06-05 02:55:00,Unplanned,Equipment Failure,Valve stuck open,False,False,7.883333333333334,Gas Lift System
+DT00164,EQ0034,A05,W019,2026-06-06 07:04:00,2026-06-06 12:33:00,Unplanned,Equipment Failure,Actuator failure,False,False,5.483333333333333,Wellhead & Choke
+DT00165,EQ0093,A06,,2026-06-06 08:53:00,2026-06-07 02:30:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,17.616666666666667,Power Generator
+DT00166,EQ0047,A01,,2026-06-09 16:28:00,2026-06-10 00:16:00,Unplanned,Equipment Failure,Fuel system fault,False,False,7.8,Power Generator
+DT00167,EQ0065,A03,,2026-06-10 21:54:00,2026-06-11 15:05:00,Unplanned,Equipment Failure,Governor fault,False,False,17.183333333333334,Power Generator
+DT00168,EQ0058,A02,,2026-06-11 12:18:00,2026-06-12 07:20:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,19.033333333333335,Power Generator
+DT00169,EQ0081,A05,,2026-06-12 08:17:00,2026-06-12 22:28:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,14.183333333333334,Gas Compressor
+DT00170,EQ0024,A03,W013,2026-06-14 13:02:00,2026-06-14 22:14:00,Unplanned,Equipment Failure,Valve seal leak,False,True,9.2,Wellhead & Choke
+DT00171,EQ0036,A05,W020,2026-06-19 11:05:00,2026-06-19 16:00:00,Unplanned,Equipment Failure,Actuator failure,False,False,4.916666666666667,Wellhead & Choke
+DT00172,EQ0010,A02,W006,2026-06-19 11:56:00,2026-06-24 00:02:00,Unplanned,Equipment Failure,Motor burnout,False,False,108.1,ESP
+DT00173,EQ0087,A05,,2026-06-24 20:17:00,2026-06-26 04:36:00,Unplanned,Equipment Failure,Coupling failure,False,False,32.31666666666667,Crude Export Pump
+DT00174,EQ0055,A02,,2026-06-27 01:54:00,2026-06-28 03:54:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,26.0,Power Generator
+DT00175,EQ0047,A01,,2026-06-29 03:02:00,2026-06-30 10:56:00,Unplanned,Equipment Failure,Governor fault,False,False,31.9,Power Generator
+DT00176,EQ0034,A05,W019,2026-07-02 00:55:00,2026-07-02 12:30:00,Unplanned,Equipment Failure,Valve seal leak,False,False,11.583333333333334,Wellhead & Choke
+DT00177,EQ0029,A04,W016,2026-07-05 10:52:00,2026-07-05 21:50:00,Unplanned,Equipment Failure,Valve stuck open,False,False,10.966666666666667,Gas Lift System
+DT00178,EQ0071,A04,,2026-07-08 05:12:00,2026-07-08 21:58:00,Unplanned,Equipment Failure,Dry gas seal leak,False,False,16.766666666666666,Gas Compressor
+DT00179,EQ0077,A04,,2026-07-11 02:25:00,2026-07-11 22:54:00,Unplanned,Equipment Failure,Impeller wear,False,False,20.483333333333334,Crude Export Pump
+DT00180,EQ0013,A02,W007,2026-07-14 18:52:00,2026-07-15 01:39:00,Unplanned,Equipment Failure,Valve seal leak,False,False,6.783333333333333,Wellhead & Choke
+DT00181,EQ0074,A04,,2026-07-20 23:36:00,2026-07-21 14:25:00,Unplanned,Equipment Failure,Impeller wear,False,False,14.816666666666666,Crude Export Pump
+DT00182,EQ0069,A03,,2026-07-21 22:46:00,2026-07-22 18:27:00,Unplanned,Equipment Failure,Cavitation damage,False,False,19.683333333333334,Water Injection Pump
+DT00183,EQ0073,A04,,2026-07-23 10:50:00,2026-07-24 07:34:00,Unplanned,Equipment Failure,Internal fouling,False,False,20.733333333333334,Production Separator
+DT00184,EQ0055,A02,,2026-07-27 16:21:00,2026-07-30 06:19:00,Unplanned,Equipment Failure,Starter failure,False,False,61.96666666666667,Power Generator
+DT00185,EQ0097,A06,,2026-07-27 17:50:00,2026-07-28 23:08:00,Unplanned,Equipment Failure,Cavitation damage,False,False,29.3,Water Injection Pump
+DT00186,EQ0054,A02,,2026-08-09 21:45:00,2026-08-10 12:27:00,Unplanned,Equipment Failure,Impeller wear,False,False,14.7,Crude Export Pump
+DT00187,EQ0007,A01,W004,2026-08-10 08:25:00,2026-08-14 22:04:00,Unplanned,Equipment Failure,Cable / penetrator failure,False,False,109.65,ESP
+DT00188,EQ0050,A01,,2026-08-13 13:52:00,2026-08-14 15:12:00,Unplanned,Equipment Failure,Governor fault,False,False,25.333333333333332,Power Generator
+DT00189,EQ0073,A04,,2026-08-14 04:32:00,2026-08-15 05:57:00,Unplanned,Equipment Failure,Internal fouling,False,False,25.416666666666668,Production Separator
+DT00190,EQ0047,A01,,2026-08-14 14:41:00,2026-08-14 22:31:00,Unplanned,Equipment Failure,Fuel system fault,False,False,7.833333333333333,Power Generator
+DT00191,EQ0037,A05,W021,2026-08-20 05:34:00,2026-08-20 19:40:00,Unplanned,Equipment Failure,Valve stuck open,False,False,14.1,Gas Lift System
+DT00192,EQ0044,A06,W024,2026-08-24 03:12:00,2026-08-24 08:57:00,Unplanned,Equipment Failure,Actuator failure,True,False,5.75,Wellhead & Choke
+DT00193,EQ0071,A04,,2026-08-27 11:42:00,2026-08-29 09:57:00,Unplanned,Equipment Failure,Bearing failure,False,False,46.25,Gas Compressor
+DT00194,EQ0043,A06,W024,2026-09-03 16:37:00,2026-09-05 07:37:00,Unplanned,Equipment Failure,Stuffing box leak,False,False,39.0,Rod Pump Unit
+DT00195,EQ0088,A05,,2026-09-06 00:42:00,2026-09-06 14:50:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,14.133333333333333,Power Generator
+DT00196,EQ0055,A02,,2026-09-06 06:55:00,2026-09-06 13:40:00,Unplanned,Equipment Failure,Governor fault,False,False,6.75,Power Generator
+DT00197,EQ0002,A01,W001,2026-09-06 10:22:00,2026-09-06 18:07:00,Unplanned,Equipment Failure,Choke erosion,False,False,7.75,Wellhead & Choke
+DT00198,EQ0068,A03,,2026-09-07 05:42:00,2026-09-07 23:19:00,Unplanned,Equipment Failure,Governor fault,False,False,17.616666666666667,Power Generator
+DT00199,EQ0061,A03,,2026-09-10 09:33:00,2026-09-11 12:43:00,Unplanned,Equipment Failure,Valve failure,False,False,27.166666666666668,Gas Compressor
+DT00200,EQ0021,A03,W011,2026-09-16 13:38:00,2026-09-16 20:30:00,Unplanned,Equipment Failure,Valve seal leak,False,False,6.866666666666666,Wellhead & Choke
+DT00201,EQ0003,A01,W002,2026-09-18 10:41:00,2026-09-26 09:40:00,Unplanned,Equipment Failure,Pump wear (sand),False,False,190.98333333333332,ESP
+DT00202,EQ0089,A05,,2026-09-23 15:55:00,2026-09-25 07:39:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,39.733333333333334,Water Injection Pump
+DT00203,EQ0078,A04,,2026-09-25 21:16:00,2026-09-26 06:26:00,Unplanned,Equipment Failure,Governor fault,False,False,9.166666666666666,Power Generator
+DT00204,EQ0009,A01,W005,2026-09-26 12:41:00,2026-09-26 19:37:00,Unplanned,Equipment Failure,Choke erosion,False,False,6.933333333333334,Wellhead & Choke
+DT00205,EQ0085,A05,,2026-09-28 02:59:00,2026-09-29 03:07:00,Unplanned,Equipment Failure,Fuel system fault,False,False,24.133333333333333,Power Generator
+DT00206,EQ0057,A02,,2026-09-28 21:53:00,2026-09-30 10:36:00,Unplanned,Equipment Failure,Impeller wear,False,False,36.71666666666667,Crude Export Pump
+DT00207,EQ0065,A03,,2026-09-30 20:55:00,2026-10-01 09:09:00,Unplanned,Equipment Failure,Governor fault,True,False,12.233333333333333,Power Generator
+DT00208,EQ0079,A04,,2026-10-06 12:04:00,2026-10-06 22:35:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,10.516666666666667,Water Injection Pump
+DT00209,EQ0007,A01,W004,2026-10-07 23:05:00,2026-10-15 12:16:00,Unplanned,Equipment Failure,Cable / penetrator failure,False,False,181.18333333333334,ESP
+DT00210,EQ0081,A05,,2026-10-11 12:16:00,2026-10-14 08:11:00,Unplanned,Equipment Failure,Lube oil system,False,False,67.91666666666667,Gas Compressor
+DT00211,EQ0059,A02,,2026-10-13 12:00:00,2026-10-14 03:10:00,Unplanned,Equipment Failure,Bearing failure,False,False,15.166666666666666,Water Injection Pump
+DT00212,EQ0058,A02,,2026-10-13 22:59:00,2026-10-14 12:47:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,13.8,Power Generator
+DT00213,EQ0009,A01,W005,2026-10-14 05:30:00,2026-10-15 02:01:00,Unplanned,Equipment Failure,Valve seal leak,False,False,20.516666666666666,Wellhead & Choke
+DT00214,EQ0065,A03,,2026-10-14 07:42:00,2026-10-15 07:16:00,Unplanned,Equipment Failure,Starter failure,False,False,23.566666666666666,Power Generator
+DT00215,EQ0071,A04,,2026-10-19 04:58:00,2026-10-19 18:27:00,Unplanned,Equipment Failure,Valve failure,False,False,13.483333333333333,Gas Compressor
+DT00216,EQ0081,A05,,2026-10-22 14:02:00,2026-10-23 02:52:00,Unplanned,Equipment Failure,Lube oil system,False,False,12.833333333333334,Gas Compressor
+DT00217,EQ0065,A03,,2026-10-23 12:23:00,2026-10-24 04:39:00,Unplanned,Equipment Failure,Over-temperature trip,False,False,16.266666666666666,Power Generator
+DT00218,EQ0088,A05,,2026-10-25 21:18:00,2026-10-26 05:38:00,Unplanned,Equipment Failure,Governor fault,False,False,8.333333333333334,Power Generator
+DT00219,EQ0010,A02,W006,2026-10-27 17:28:00,2026-11-04 04:53:00,Unplanned,Equipment Failure,Gas lock,True,False,179.41666666666666,ESP
+DT00220,EQ0045,A01,,2026-10-28 08:30:00,2026-10-29 04:18:00,Unplanned,Equipment Failure,Relief valve lift,False,False,19.8,Production Separator
+DT00221,EQ0001,A01,W001,2026-11-05 10:28:00,2026-11-09 15:54:00,Unplanned,Equipment Failure,Seal section failure,False,False,101.43333333333334,ESP
+DT00222,EQ0081,A05,,2026-11-05 18:42:00,2026-11-08 17:50:00,Unplanned,Equipment Failure,Bearing failure,False,False,71.13333333333334,Gas Compressor
+DT00223,EQ0020,A03,W011,2026-11-10 12:01:00,2026-11-11 11:57:00,Unplanned,Equipment Failure,Valve stuck open,False,False,23.933333333333334,Gas Lift System
+DT00224,EQ0040,A06,W022,2026-11-11 00:33:00,2026-11-11 10:46:00,Unplanned,Equipment Failure,Valve seal leak,False,False,10.216666666666667,Wellhead & Choke
+DT00225,EQ0095,A06,,2026-11-18 20:31:00,2026-11-20 02:56:00,Unplanned,Equipment Failure,Impeller wear,False,False,30.416666666666668,Crude Export Pump
+DT00226,EQ0084,A05,,2026-11-19 22:06:00,2026-11-22 00:49:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,50.71666666666667,Crude Export Pump
+DT00227,EQ0071,A04,,2026-11-20 16:48:00,2026-11-21 05:30:00,Unplanned,Equipment Failure,Valve failure,False,False,12.7,Gas Compressor
+DT00228,EQ0088,A05,,2026-11-21 08:08:00,2026-11-21 22:30:00,Unplanned,Equipment Failure,Fuel system fault,False,False,14.366666666666667,Power Generator
+DT00229,EQ0081,A05,,2026-11-23 05:38:00,2026-11-24 08:12:00,Unplanned,Equipment Failure,Bearing failure,False,False,26.566666666666666,Gas Compressor
+DT00230,EQ0082,A05,,2026-11-24 20:07:00,2026-11-26 22:14:00,Unplanned,Equipment Failure,Valve failure,False,False,50.11666666666667,Gas Compressor
+DT00231,EQ0072,A04,,2026-11-30 03:59:00,2026-12-01 22:44:00,Unplanned,Equipment Failure,Lube oil system,False,False,42.75,Gas Compressor
+DT00232,EQ0042,A06,W023,2026-11-30 10:15:00,2026-11-30 18:49:00,Unplanned,Equipment Failure,Actuator failure,False,False,8.566666666666666,Wellhead & Choke
+DT00233,EQ0054,A02,,2026-11-30 10:21:00,2026-12-01 03:41:00,Unplanned,Equipment Failure,Mechanical seal leak,False,False,17.333333333333332,Crude Export Pump
+DT00234,EQ0062,A03,,2024-12-04 07:51:00,2024-12-04 21:30:00,Planned,Preventive Maintenance,,False,False,13.65,Gas Compressor
+DT00235,EQ0077,A04,,2024-12-04 08:16:00,2024-12-04 17:38:00,Planned,Preventive Maintenance,,False,False,9.366666666666667,Crude Export Pump
+DT00236,EQ0029,A04,W016,2024-12-06 08:37:00,2024-12-06 15:24:00,Planned,Preventive Maintenance,,False,False,6.783333333333333,Gas Lift System
+DT00237,EQ0071,A04,,2024-12-07 07:29:00,2024-12-07 16:01:00,Planned,Preventive Maintenance,,False,False,8.533333333333333,Gas Compressor
+DT00238,EQ0089,A05,,2024-12-12 08:56:00,2024-12-12 18:57:00,Planned,Preventive Maintenance,,False,False,10.016666666666667,Water Injection Pump
+DT00239,EQ0055,A02,,2024-12-13 09:27:00,2024-12-13 20:47:00,Planned,Preventive Maintenance,,False,False,11.333333333333334,Power Generator
+DT00240,EQ0027,A04,W015,2024-12-14 09:21:00,2024-12-14 14:18:00,Planned,Preventive Maintenance,,False,False,4.95,Gas Lift System
+DT00241,EQ0082,A05,,2024-12-14 09:22:00,2024-12-14 19:58:00,Planned,Preventive Maintenance,,False,False,10.6,Gas Compressor
+DT00242,EQ0075,A04,,2024-12-16 09:00:00,2024-12-16 19:47:00,Planned,Preventive Maintenance,,False,False,10.783333333333333,Power Generator
+DT00243,EQ0087,A05,,2024-12-17 09:16:00,2024-12-17 20:23:00,Planned,Preventive Maintenance,,False,False,11.116666666666667,Crude Export Pump
+DT00244,EQ0061,A03,,2024-12-17 09:02:00,2024-12-17 17:34:00,Planned,Preventive Maintenance,,False,False,8.533333333333333,Gas Compressor
+DT00245,EQ0095,A06,,2024-12-19 07:43:00,2024-12-19 16:21:00,Planned,Preventive Maintenance,,False,False,8.633333333333333,Crude Export Pump
+DT00246,EQ0021,A03,W011,2024-12-20 08:06:00,2024-12-20 13:01:00,Planned,Preventive Maintenance,,False,False,4.916666666666667,Wellhead & Choke
+DT00247,EQ0020,A03,W011,2024-12-20 09:02:00,2024-12-20 15:57:00,Planned,Preventive Maintenance,,False,False,6.916666666666667,Gas Lift System
+DT00248,EQ0084,A05,,2024-12-22 08:12:00,2024-12-22 18:33:00,Planned,Preventive Maintenance,,False,False,10.35,Crude Export Pump
+DT00249,EQ0006,A01,W003,2024-12-28 08:03:00,2024-12-28 12:18:00,Planned,Preventive Maintenance,,False,False,4.25,Wellhead & Choke
+DT00250,EQ0031,A04,W017,2024-12-28 09:28:00,2024-12-28 16:42:00,Planned,Preventive Maintenance,,False,False,7.233333333333333,Gas Lift System
+DT00251,EQ0091,A06,,2024-12-29 07:43:00,2024-12-30 06:46:00,Planned,Preventive Maintenance,,False,False,23.05,Production Separator
+DT00252,EQ0088,A05,,2024-12-30 08:09:00,2024-12-30 20:02:00,Planned,Preventive Maintenance,,False,False,11.883333333333333,Power Generator
+DT00253,EQ0033,A05,W018,2024-12-31 07:09:00,2024-12-31 10:28:00,Planned,Preventive Maintenance,,False,False,3.316666666666667,Wellhead & Choke
+DT00254,EQ0018,A03,W010,2025-01-02 07:57:00,2025-01-02 14:56:00,Planned,Preventive Maintenance,,False,False,6.983333333333333,Gas Lift System
+DT00255,EQ0065,A03,,2025-01-05 08:57:00,2025-01-05 20:42:00,Planned,Preventive Maintenance,,False,False,11.75,Power Generator
+DT00256,EQ0076,A04,,2025-01-06 08:30:00,2025-01-07 08:37:00,Planned,Preventive Maintenance,,False,False,24.116666666666667,Production Separator
+DT00257,EQ0025,A04,W014,2025-01-07 09:24:00,2025-01-07 15:43:00,Planned,Preventive Maintenance,,False,False,6.316666666666666,Gas Lift System
+DT00258,EQ0083,A05,,2025-01-09 08:45:00,2025-01-10 17:50:00,Planned,Preventive Maintenance,,False,False,33.083333333333336,Production Separator
+DT00259,EQ0051,A01,,2025-01-10 09:28:00,2025-01-10 17:42:00,Planned,Preventive Maintenance,,False,False,8.233333333333333,Water Injection Pump
+DT00260,EQ0046,A01,,2025-01-12 08:21:00,2025-01-12 16:22:00,Planned,Preventive Maintenance,,False,False,8.016666666666667,Crude Export Pump
+DT00261,EQ0074,A04,,2025-01-12 08:34:00,2025-01-12 19:29:00,Planned,Preventive Maintenance,,False,False,10.916666666666666,Crude Export Pump
+DT00262,EQ0041,A06,W023,2025-01-13 07:03:00,2025-01-13 15:22:00,Planned,Preventive Maintenance,,False,False,8.316666666666666,Rod Pump Unit
+DT00263,EQ0081,A05,,2025-01-18 07:11:00,2025-01-18 19:56:00,Planned,Preventive Maintenance,,False,False,12.75,Gas Compressor
+DT00264,EQ0059,A02,,2025-01-19 07:34:00,2025-01-19 14:24:00,Planned,Preventive Maintenance,,False,False,6.833333333333333,Water Injection Pump
+DT00265,EQ0016,A02,W009,2025-01-20 09:19:00,2025-01-20 18:45:00,Planned,Preventive Maintenance,,False,False,9.433333333333334,Rod Pump Unit
+DT00266,EQ0017,A02,W009,2025-01-20 08:45:00,2025-01-20 11:58:00,Planned,Preventive Maintenance,,False,False,3.216666666666667,Wellhead & Choke
+DT00267,EQ0096,A06,,2025-01-20 08:36:00,2025-01-20 19:44:00,Planned,Preventive Maintenance,,False,False,11.133333333333333,Power Generator
+DT00268,EQ0047,A01,,2025-01-22 08:42:00,2025-01-22 20:50:00,Planned,Preventive Maintenance,,False,False,12.133333333333333,Power Generator
+DT00269,EQ0040,A06,W022,2025-01-26 07:15:00,2025-01-26 12:26:00,Planned,Preventive Maintenance,,False,False,5.183333333333334,Wellhead & Choke
+DT00270,EQ0072,A04,,2025-01-29 09:11:00,2025-01-29 18:32:00,Planned,Preventive Maintenance,,False,False,9.35,Gas Compressor
+DT00271,EQ0057,A02,,2025-01-29 09:33:00,2025-01-29 16:17:00,Planned,Preventive Maintenance,,False,False,6.733333333333333,Crude Export Pump
+DT00272,EQ0037,A05,W021,2025-01-31 07:54:00,2025-01-31 14:20:00,Planned,Preventive Maintenance,,False,False,6.433333333333334,Gas Lift System
+DT00273,EQ0054,A02,,2025-01-31 07:43:00,2025-01-31 16:15:00,Planned,Preventive Maintenance,,False,False,8.533333333333333,Crude Export Pump
+DT00274,EQ0062,A03,,2025-02-05 08:35:00,2025-02-05 21:32:00,Planned,Preventive Maintenance,,False,False,12.95,Gas Compressor
+DT00275,EQ0038,A05,W021,2025-02-05 09:01:00,2025-02-05 12:55:00,Planned,Preventive Maintenance,,False,False,3.9,Wellhead & Choke
+DT00276,EQ0078,A04,,2025-02-06 08:31:00,2025-02-06 20:46:00,Planned,Preventive Maintenance,,False,False,12.25,Power Generator
+DT00277,EQ0073,A04,,2025-02-06 09:12:00,2025-02-07 10:47:00,Planned,Preventive Maintenance,,False,False,25.583333333333332,Production Separator
+DT00278,EQ0071,A04,,2025-02-07 09:21:00,2025-02-07 18:36:00,Planned,Preventive Maintenance,,False,False,9.25,Gas Compressor
+DT00279,EQ0067,A03,,2025-02-08 09:27:00,2025-02-08 18:43:00,Planned,Preventive Maintenance,,False,False,9.266666666666667,Crude Export Pump
+DT00280,EQ0028,A04,W015,2025-02-09 07:11:00,2025-02-09 12:38:00,Planned,Preventive Maintenance,,False,False,5.45,Wellhead & Choke
+DT00281,EQ0009,A01,W005,2025-02-10 08:41:00,2025-02-10 12:42:00,Planned,Preventive Maintenance,,False,False,4.016666666666667,Wellhead & Choke
+DT00282,EQ0058,A02,,2025-02-12 08:24:00,2025-02-12 17:11:00,Planned,Preventive Maintenance,,False,False,8.783333333333333,Power Generator
+DT00283,EQ0035,A05,W020,2025-02-12 09:36:00,2025-02-12 15:38:00,Planned,Preventive Maintenance,,False,False,6.033333333333333,Gas Lift System
+DT00284,EQ0049,A01,,2025-02-13 07:15:00,2025-02-13 14:37:00,Planned,Preventive Maintenance,,False,False,7.366666666666666,Crude Export Pump
+DT00285,EQ0064,A03,,2025-02-14 07:36:00,2025-02-14 16:11:00,Planned,Preventive Maintenance,,False,False,8.583333333333334,Crude Export Pump
+DT00286,EQ0082,A05,,2025-02-14 07:00:00,2025-02-14 19:52:00,Planned,Preventive Maintenance,,False,False,12.866666666666667,Gas Compressor
+DT00287,EQ0069,A03,,2025-02-15 08:02:00,2025-02-15 17:34:00,Planned,Preventive Maintenance,,False,False,9.533333333333333,Water Injection Pump
+DT00288,EQ0061,A03,,2025-02-18 09:22:00,2025-02-18 22:58:00,Planned,Preventive Maintenance,,False,False,13.6,Gas Compressor
+DT00289,EQ0019,A03,W010,2025-02-18 08:06:00,2025-02-18 13:13:00,Planned,Preventive Maintenance,,False,False,5.116666666666666,Wellhead & Choke
+DT00290,EQ0085,A05,,2025-02-18 07:01:00,2025-02-18 17:34:00,Planned,Preventive Maintenance,,False,False,10.55,Power Generator
+DT00291,EQ0068,A03,,2025-02-18 09:32:00,2025-02-18 23:06:00,Planned,Preventive Maintenance,,False,False,13.566666666666666,Power Generator
+DT00292,EQ0050,A01,,2025-02-20 08:12:00,2025-02-20 17:28:00,Planned,Preventive Maintenance,,False,False,9.266666666666667,Power Generator
+DT00293,EQ0093,A06,,2025-02-24 08:23:00,2025-02-24 19:51:00,Planned,Preventive Maintenance,,False,False,11.466666666666667,Power Generator
+DT00294,EQ0014,A02,W008,2025-02-25 08:34:00,2025-02-25 17:16:00,Planned,Preventive Maintenance,,False,False,8.7,Rod Pump Unit
+DT00295,EQ0015,A02,W008,2025-03-01 08:03:00,2025-03-01 13:09:00,Planned,Preventive Maintenance,,False,False,5.1,Wellhead & Choke
+DT00296,EQ0097,A06,,2025-03-01 07:41:00,2025-03-01 14:27:00,Planned,Preventive Maintenance,,False,False,6.766666666666667,Water Injection Pump
+DT00297,EQ0053,A02,,2025-03-02 08:33:00,2025-03-03 05:28:00,Planned,Preventive Maintenance,,False,False,20.916666666666668,Production Separator
+DT00298,EQ0092,A06,,2025-03-02 07:21:00,2025-03-02 16:12:00,Planned,Preventive Maintenance,,False,False,8.85,Crude Export Pump
+DT00299,EQ0077,A04,,2025-03-05 09:22:00,2025-03-05 17:24:00,Planned,Preventive Maintenance,,False,False,8.033333333333333,Crude Export Pump
+DT00300,EQ0045,A01,,2025-03-09 08:31:00,2025-03-10 16:16:00,Planned,Preventive Maintenance,,False,False,31.75,Production Separator
+DT00301,EQ0089,A05,,2025-03-14 09:03:00,2025-03-14 15:31:00,Planned,Preventive Maintenance,,False,False,6.466666666666667,Water Injection Pump
+DT00302,EQ0044,A06,W024,2025-03-15 09:23:00,2025-03-15 12:42:00,Planned,Preventive Maintenance,,False,False,3.316666666666667,Wellhead & Choke
+DT00303,EQ0075,A04,,2025-03-18 07:38:00,2025-03-18 19:08:00,Planned,Preventive Maintenance,,False,False,11.5,Power Generator
+DT00304,EQ0087,A05,,2025-03-19 08:54:00,2025-03-19 15:46:00,Planned,Preventive Maintenance,,False,False,6.866666666666666,Crude Export Pump
+DT00305,EQ0066,A03,,2025-03-20 08:11:00,2025-03-21 05:18:00,Planned,Preventive Maintenance,,False,False,21.116666666666667,Production Separator
+DT00306,EQ0081,A05,,2025-03-20 09:22:00,2025-03-20 17:30:00,Planned,Preventive Maintenance,,False,False,8.133333333333333,Gas Compressor
+DT00307,EQ0095,A06,,2025-03-20 07:23:00,2025-03-20 17:29:00,Planned,Preventive Maintenance,,False,False,10.1,Crude Export Pump
+DT00308,EQ0084,A05,,2025-03-23 08:13:00,2025-03-23 17:41:00,Planned,Preventive Maintenance,,False,False,9.466666666666667,Crude Export Pump
+DT00309,EQ0088,A05,,2025-03-31 08:11:00,2025-03-31 16:43:00,Planned,Preventive Maintenance,,False,False,8.533333333333333,Power Generator
+DT00310,EQ0079,A04,,2025-04-03 07:34:00,2025-04-03 15:45:00,Planned,Preventive Maintenance,,False,False,8.183333333333334,Water Injection Pump
+DT00311,EQ0030,A04,W016,2025-04-05 07:34:00,2025-04-05 13:00:00,Planned,Preventive Maintenance,,False,False,5.433333333333334,Wellhead & Choke
+DT00312,EQ0094,A06,,2025-04-05 09:32:00,2025-04-06 14:19:00,Planned,Preventive Maintenance,,False,False,28.783333333333335,Production Separator
+DT00313,EQ0065,A03,,2025-04-06 07:20:00,2025-04-06 15:27:00,Planned,Preventive Maintenance,,False,False,8.116666666666667,Power Generator
+DT00314,EQ0062,A03,,2025-04-07 08:25:00,2025-04-07 20:37:00,Planned,Preventive Maintenance,,False,False,12.2,Gas Compressor
+DT00315,EQ0071,A04,,2025-04-11 08:13:00,2025-04-11 21:07:00,Planned,Preventive Maintenance,,False,False,12.9,Gas Compressor
+DT00316,EQ0022,A03,W012,2025-04-12 07:31:00,2025-04-12 15:37:00,Planned,Preventive Maintenance,,False,False,8.1,Gas Lift System
+DT00317,EQ0051,A01,,2025-04-12 09:14:00,2025-04-12 17:58:00,Planned,Preventive Maintenance,,False,False,8.733333333333333,Water Injection Pump
+DT00318,EQ0046,A01,,2025-04-13 08:29:00,2025-04-13 15:32:00,Planned,Preventive Maintenance,,False,False,7.05,Crude Export Pump
+DT00319,EQ0074,A04,,2025-04-14 08:31:00,2025-04-14 16:52:00,Planned,Preventive Maintenance,,False,False,8.35,Crude Export Pump
+DT00320,EQ0041,A06,W023,2025-04-15 08:29:00,2025-04-15 15:37:00,Planned,Preventive Maintenance,,False,False,7.133333333333334,Rod Pump Unit
+DT00321,EQ0082,A05,,2025-04-17 08:31:00,2025-04-17 20:02:00,Planned,Preventive Maintenance,,False,False,11.516666666666667,Gas Compressor
+DT00322,EQ0016,A02,W009,2025-04-21 07:59:00,2025-04-21 15:15:00,Planned,Preventive Maintenance,,False,False,7.266666666666667,Rod Pump Unit
+DT00323,EQ0059,A02,,2025-04-22 08:42:00,2025-04-22 17:16:00,Planned,Preventive Maintenance,,False,False,8.566666666666666,Water Injection Pump
+DT00324,EQ0096,A06,,2025-04-22 07:11:00,2025-04-22 20:52:00,Planned,Preventive Maintenance,,False,False,13.683333333333334,Power Generator
+DT00325,EQ0047,A01,,2025-04-22 09:14:00,2025-04-22 22:55:00,Planned,Preventive Maintenance,,False,False,13.683333333333334,Power Generator
+DT00326,EQ0002,A01,W001,2025-04-28 08:26:00,2025-04-28 12:34:00,Planned,Preventive Maintenance,,False,False,4.133333333333334,Wellhead & Choke
+DT00327,EQ0034,A05,W019,2025-04-29 08:16:00,2025-04-29 12:06:00,Planned,Preventive Maintenance,,False,False,3.8333333333333335,Wellhead & Choke
+DT00328,EQ0057,A02,,2025-05-01 06:59:00,2025-05-01 17:18:00,Planned,Preventive Maintenance,,False,False,10.316666666666666,Crude Export Pump
+DT00329,EQ0054,A02,,2025-05-01 08:22:00,2025-05-01 19:03:00,Planned,Preventive Maintenance,,False,False,10.683333333333334,Crude Export Pump
+DT00330,EQ0072,A04,,2025-05-05 08:13:00,2025-05-05 19:54:00,Planned,Preventive Maintenance,,False,False,11.683333333333334,Gas Compressor
+DT00331,EQ0078,A04,,2025-05-07 07:57:00,2025-05-07 17:25:00,Planned,Preventive Maintenance,,False,False,9.466666666666667,Power Generator
+DT00332,EQ0055,A02,,2025-05-07 08:05:00,2025-05-07 19:06:00,Planned,Preventive Maintenance,,False,False,11.016666666666667,Power Generator
+DT00333,EQ0023,A03,W012,2025-05-08 07:03:00,2025-05-08 11:39:00,Planned,Preventive Maintenance,,False,False,4.6,Wellhead & Choke
+DT00334,EQ0008,A01,W004,2025-05-08 08:24:00,2025-05-08 13:19:00,Planned,Preventive Maintenance,,False,False,4.916666666666667,Wellhead & Choke
+DT00335,EQ0011,A02,W006,2025-05-08 08:16:00,2025-05-08 13:39:00,Planned,Preventive Maintenance,,False,False,5.383333333333334,Wellhead & Choke
+DT00336,EQ0061,A03,,2025-05-09 09:06:00,2025-05-09 17:20:00,Planned,Preventive Maintenance,,False,False,8.233333333333333,Gas Compressor
+DT00337,EQ0013,A02,W007,2025-05-09 08:35:00,2025-05-09 14:02:00,Planned,Preventive Maintenance,,False,False,5.45,Wellhead & Choke
+DT00338,EQ0067,A03,,2025-05-11 08:25:00,2025-05-11 16:39:00,Planned,Preventive Maintenance,,False,False,8.233333333333333,Crude Export Pump
+DT00339,EQ0032,A04,W017,2025-05-13 07:11:00,2025-05-13 12:28:00,Planned,Preventive Maintenance,,False,False,5.283333333333333,Wellhead & Choke
+DT00340,EQ0049,A01,,2025-05-14 09:10:00,2025-05-14 15:50:00,Planned,Preventive Maintenance,,False,False,6.666666666666667,Crude Export Pump
+DT00341,EQ0058,A02,,2025-05-15 08:49:00,2025-05-15 17:50:00,Planned,Preventive Maintenance,,False,False,9.016666666666667,Power Generator
+DT00342,EQ0064,A03,,2025-05-17 07:36:00,2025-05-17 18:23:00,Planned,Preventive Maintenance,,False,False,10.783333333333333,Crude Export Pump
+DT00343,EQ0026,A04,W014,2025-05-18 09:06:00,2025-05-18 14:33:00,Planned,Preventive Maintenance,,False,False,5.45,Wellhead & Choke
+DT00344,EQ0085,A05,,2025-05-19 08:22:00,2025-05-19 20:29:00,Planned,Preventive Maintenance,,False,False,12.116666666666667,Power Generator
+DT00345,EQ0069,A03,,2025-05-19 08:30:00,2025-05-19 15:58:00,Planned,Preventive Maintenance,,False,False,7.466666666666667,Water Injection Pump
+DT00346,EQ0004,A01,W002,2025-05-19 08:03:00,2025-05-19 11:21:00,Planned,Preventive Maintenance,,False,False,3.3,Wellhead & Choke
+DT00347,EQ0081,A05,,2025-05-20 09:18:00,2025-05-20 21:09:00,Planned,Preventive Maintenance,,False,False,11.85,Gas Compressor
+DT00348,EQ0036,A05,W020,2025-05-21 07:04:00,2025-05-21 10:44:00,Planned,Preventive Maintenance,,False,False,3.6666666666666665,Wellhead & Choke
+DT00349,EQ0068,A03,,2025-05-22 09:07:00,2025-05-22 17:08:00,Planned,Preventive Maintenance,,False,False,8.016666666666667,Power Generator
+DT00350,EQ0086,A05,,2025-05-22 07:16:00,2025-05-23 07:41:00,Planned,Preventive Maintenance,,False,False,24.416666666666668,Production Separator
+DT00351,EQ0050,A01,,2025-05-24 07:13:00,2025-05-24 20:03:00,Planned,Preventive Maintenance,,False,False,12.833333333333334,Power Generator
+DT00352,EQ0014,A02,W008,2025-05-28 08:40:00,2025-05-28 17:45:00,Planned,Preventive Maintenance,,False,False,9.083333333333334,Rod Pump Unit
+DT00353,EQ0092,A06,,2025-05-31 08:06:00,2025-05-31 18:50:00,Planned,Preventive Maintenance,,False,False,10.733333333333333,Crude Export Pump
+DT00354,EQ0024,A03,W013,2025-06-01 07:00:00,2025-06-01 11:50:00,Planned,Preventive Maintenance,,False,False,4.833333333333333,Wellhead & Choke
+DT00355,EQ0097,A06,,2025-06-01 08:08:00,2025-06-01 17:02:00,Planned,Preventive Maintenance,,False,False,8.9,Water Injection Pump
+DT00356,EQ0042,A06,W023,2025-06-03 09:23:00,2025-06-03 13:18:00,Planned,Preventive Maintenance,,False,False,3.9166666666666665,Wellhead & Choke
+DT00357,EQ0077,A04,,2025-06-04 08:27:00,2025-06-04 18:01:00,Planned,Preventive Maintenance,,False,False,9.566666666666666,Crude Export Pump
+DT00358,EQ0029,A04,W016,2025-06-05 08:45:00,2025-06-05 14:02:00,Planned,Preventive Maintenance,,False,False,5.283333333333333,Gas Lift System
+DT00359,EQ0062,A03,,2025-06-08 08:49:00,2025-06-08 19:33:00,Planned,Preventive Maintenance,,False,False,10.733333333333333,Gas Compressor
+DT00360,EQ0071,A04,,2025-06-10 09:08:00,2025-06-10 21:33:00,Planned,Preventive Maintenance,,False,False,12.416666666666666,Gas Compressor
+DT00361,EQ0027,A04,W015,2025-06-14 09:16:00,2025-06-14 15:41:00,Planned,Preventive Maintenance,,False,False,6.416666666666667,Gas Lift System
+DT00362,EQ0089,A05,,2025-06-14 08:43:00,2025-06-14 16:52:00,Planned,Preventive Maintenance,,False,False,8.15,Water Injection Pump
+DT00363,EQ0082,A05,,2025-06-16 09:19:00,2025-06-16 19:28:00,Planned,Preventive Maintenance,,False,False,10.15,Gas Compressor
+DT00364,EQ0075,A04,,2025-06-16 07:31:00,2025-06-16 18:04:00,Planned,Preventive Maintenance,,False,False,10.55,Power Generator
+DT00365,EQ0021,A03,W011,2025-06-19 07:45:00,2025-06-19 13:19:00,Planned,Preventive Maintenance,,False,False,5.566666666666666,Wellhead & Choke
+DT00366,EQ0087,A05,,2025-06-19 09:11:00,2025-06-19 19:56:00,Planned,Preventive Maintenance,,False,False,10.75,Crude Export Pump
+DT00367,EQ0084,A05,,2025-06-21 07:43:00,2025-06-21 16:42:00,Planned,Preventive Maintenance,,False,False,8.983333333333333,Crude Export Pump
+DT00368,EQ0031,A04,W017,2025-06-26 07:38:00,2025-06-26 12:41:00,Planned,Preventive Maintenance,,False,False,5.05,Gas Lift System
+DT00369,EQ0093,A06,,2025-07-01 07:42:00,2025-07-01 21:02:00,Planned,Preventive Maintenance,,False,False,13.333333333333334,Power Generator
+DT00370,EQ0033,A05,W018,2025-07-01 07:07:00,2025-07-01 10:52:00,Planned,Preventive Maintenance,,False,False,3.75,Wellhead & Choke
+DT00371,EQ0088,A05,,2025-07-01 08:24:00,2025-07-01 19:30:00,Planned,Preventive Maintenance,,False,False,11.1,Power Generator
+DT00372,EQ0018,A03,W010,2025-07-03 09:15:00,2025-07-03 16:32:00,Planned,Preventive Maintenance,,False,False,7.283333333333333,Gas Lift System
+DT00373,EQ0079,A04,,2025-07-04 07:57:00,2025-07-04 14:51:00,Planned,Preventive Maintenance,,False,False,6.9,Water Injection Pump
+DT00374,EQ0072,A04,,2025-07-06 07:28:00,2025-07-06 19:09:00,Planned,Preventive Maintenance,,False,False,11.683333333333334,Gas Compressor
+DT00375,EQ0065,A03,,2025-07-08 09:04:00,2025-07-08 18:41:00,Planned,Preventive Maintenance,,False,False,9.616666666666667,Power Generator
+DT00376,EQ0025,A04,W014,2025-07-09 09:19:00,2025-07-09 14:15:00,Planned,Preventive Maintenance,,False,False,4.933333333333334,Gas Lift System
+DT00377,EQ0061,A03,,2025-07-09 07:49:00,2025-07-09 20:31:00,Planned,Preventive Maintenance,,False,False,12.7,Gas Compressor
+DT00378,EQ0043,A06,W024,2025-07-10 07:36:00,2025-07-10 15:40:00,Planned,Preventive Maintenance,,False,False,8.066666666666666,Rod Pump Unit
+DT00379,EQ0051,A01,,2025-07-13 08:50:00,2025-07-13 15:16:00,Planned,Preventive Maintenance,,False,False,6.433333333333334,Water Injection Pump
+DT00380,EQ0041,A06,W023,2025-07-16 07:27:00,2025-07-16 17:40:00,Planned,Preventive Maintenance,,False,False,10.216666666666667,Rod Pump Unit
+DT00381,EQ0020,A03,W011,2025-07-16 08:10:00,2025-07-16 14:24:00,Planned,Preventive Maintenance,,False,False,6.233333333333333,Gas Lift System
+DT00382,EQ0006,A01,W003,2025-07-17 07:44:00,2025-07-17 11:08:00,Planned,Preventive Maintenance,,False,False,3.4,Wellhead & Choke
+DT00383,EQ0017,A02,W009,2025-07-19 09:13:00,2025-07-19 13:07:00,Planned,Preventive Maintenance,,False,False,3.9,Wellhead & Choke
+DT00384,EQ0059,A02,,2025-07-21 07:35:00,2025-07-21 14:30:00,Planned,Preventive Maintenance,,False,False,6.916666666666667,Water Injection Pump
+DT00385,EQ0016,A02,W009,2025-07-22 07:20:00,2025-07-22 15:54:00,Planned,Preventive Maintenance,,False,False,8.566666666666666,Rod Pump Unit
+DT00386,EQ0063,A03,,2025-07-23 09:29:00,2025-07-24 07:36:00,Planned,Preventive Maintenance,,False,False,22.116666666666667,Production Separator
+DT00387,EQ0047,A01,,2025-07-23 07:18:00,2025-07-23 20:30:00,Planned,Preventive Maintenance,,False,False,13.2,Power Generator
+DT00388,EQ0040,A06,W022,2025-07-26 09:15:00,2025-07-26 13:07:00,Planned,Preventive Maintenance,,False,False,3.8666666666666667,Wellhead & Choke
+DT00389,EQ0054,A02,,2025-07-30 08:08:00,2025-07-30 16:13:00,Planned,Preventive Maintenance,,False,False,8.083333333333334,Crude Export Pump
+DT00390,EQ0057,A02,,2025-08-01 08:24:00,2025-08-01 15:41:00,Planned,Preventive Maintenance,,False,False,7.283333333333333,Crude Export Pump
+DT00391,EQ0037,A05,W021,2025-08-02 08:21:00,2025-08-02 13:40:00,Planned,Preventive Maintenance,,False,False,5.316666666666666,Gas Lift System
+DT00392,EQ0095,A06,,2025-08-02 08:13:00,2025-08-02 19:02:00,Planned,Preventive Maintenance,,False,False,10.816666666666666,Crude Export Pump
+DT00393,EQ0078,A04,,2025-08-05 08:29:00,2025-08-05 21:24:00,Planned,Preventive Maintenance,,False,False,12.916666666666666,Power Generator
+DT00394,EQ0055,A02,,2025-08-05 09:27:00,2025-08-05 19:39:00,Planned,Preventive Maintenance,,False,False,10.2,Power Generator
+DT00395,EQ0038,A05,W021,2025-08-06 07:49:00,2025-08-06 13:25:00,Planned,Preventive Maintenance,,False,False,5.6,Wellhead & Choke
+DT00396,EQ0048,A01,,2025-08-06 09:33:00,2025-08-07 19:00:00,Planned,Preventive Maintenance,,False,False,33.45,Production Separator
+DT00397,EQ0062,A03,,2025-08-08 08:10:00,2025-08-08 18:05:00,Planned,Preventive Maintenance,,False,False,9.916666666666666,Gas Compressor
+DT00398,EQ0028,A04,W015,2025-08-09 07:00:00,2025-08-09 10:18:00,Planned,Preventive Maintenance,,False,False,3.3,Wellhead & Choke
+DT00399,EQ0071,A04,,2025-08-09 07:40:00,2025-08-09 16:37:00,Planned,Preventive Maintenance,,False,False,8.95,Gas Compressor
+DT00400,EQ0067,A03,,2025-08-10 07:49:00,2025-08-10 18:30:00,Planned,Preventive Maintenance,,False,False,10.683333333333334,Crude Export Pump
+DT00401,EQ0009,A01,W005,2025-08-11 09:28:00,2025-08-11 14:23:00,Planned,Preventive Maintenance,,False,False,4.916666666666667,Wellhead & Choke
+DT00402,EQ0049,A01,,2025-08-13 09:11:00,2025-08-13 18:06:00,Planned,Preventive Maintenance,,False,False,8.916666666666666,Crude Export Pump
+DT00403,EQ0058,A02,,2025-08-13 07:38:00,2025-08-13 18:08:00,Planned,Preventive Maintenance,,False,False,10.5,Power Generator
+DT00404,EQ0035,A05,W020,2025-08-14 08:40:00,2025-08-14 16:14:00,Planned,Preventive Maintenance,,False,False,7.566666666666666,Gas Lift System
+DT00405,EQ0082,A05,,2025-08-15 07:50:00,2025-08-15 19:48:00,Planned,Preventive Maintenance,,False,False,11.966666666666667,Gas Compressor
+DT00406,EQ0056,A02,,2025-08-16 07:59:00,2025-08-17 10:20:00,Planned,Preventive Maintenance,,False,False,26.35,Production Separator
+DT00407,EQ0064,A03,,2025-08-17 09:25:00,2025-08-17 20:09:00,Planned,Preventive Maintenance,,False,False,10.733333333333333,Crude Export Pump
+DT00408,EQ0085,A05,,2025-08-17 08:50:00,2025-08-17 17:31:00,Planned,Preventive Maintenance,,False,False,8.683333333333334,Power Generator
+DT00409,EQ0019,A03,W010,2025-08-18 08:51:00,2025-08-18 12:41:00,Planned,Preventive Maintenance,,False,False,3.8333333333333335,Wellhead & Choke
+DT00410,EQ0069,A03,,2025-08-18 08:08:00,2025-08-18 15:46:00,Planned,Preventive Maintenance,,False,False,7.633333333333334,Water Injection Pump
+DT00411,EQ0068,A03,,2025-08-22 09:07:00,2025-08-22 19:35:00,Planned,Preventive Maintenance,,False,False,10.466666666666667,Power Generator
+DT00412,EQ0050,A01,,2025-08-24 09:22:00,2025-08-24 19:29:00,Planned,Preventive Maintenance,,False,False,10.116666666666667,Power Generator
+DT00413,EQ0014,A02,W008,2025-08-27 07:35:00,2025-08-27 14:29:00,Planned,Preventive Maintenance,,False,False,6.9,Rod Pump Unit
+DT00414,EQ0015,A02,W008,2025-08-30 07:38:00,2025-08-30 11:24:00,Planned,Preventive Maintenance,,False,False,3.7666666666666666,Wellhead & Choke
+DT00415,EQ0092,A06,,2025-08-31 07:59:00,2025-08-31 17:16:00,Planned,Preventive Maintenance,,False,False,9.283333333333333,Crude Export Pump
+DT00416,EQ0097,A06,,2025-09-01 09:34:00,2025-09-01 18:10:00,Planned,Preventive Maintenance,,False,False,8.6,Water Injection Pump
+DT00417,EQ0081,A05,,2025-09-02 08:06:00,2025-09-02 21:03:00,Planned,Preventive Maintenance,,False,False,12.95,Gas Compressor
+DT00418,EQ0077,A04,,2025-09-04 07:18:00,2025-09-04 17:18:00,Planned,Preventive Maintenance,,False,False,10.0,Crude Export Pump
+DT00419,EQ0072,A04,,2025-09-06 09:25:00,2025-09-06 19:21:00,Planned,Preventive Maintenance,,False,False,9.933333333333334,Gas Compressor
+DT00420,EQ0096,A06,,2025-09-06 09:14:00,2025-09-06 23:06:00,Planned,Preventive Maintenance,,False,False,13.866666666666667,Power Generator
+DT00421,EQ0044,A06,W024,2025-09-13 09:06:00,2025-09-13 13:51:00,Planned,Preventive Maintenance,,False,False,4.75,Wellhead & Choke
+DT00422,EQ0089,A05,,2025-09-13 08:01:00,2025-09-13 15:06:00,Planned,Preventive Maintenance,,False,False,7.083333333333333,Water Injection Pump
+DT00423,EQ0075,A04,,2025-09-15 08:32:00,2025-09-15 20:07:00,Planned,Preventive Maintenance,,False,False,11.583333333333334,Power Generator
+DT00424,EQ0087,A05,,2025-09-20 08:38:00,2025-09-20 16:20:00,Planned,Preventive Maintenance,,False,False,7.7,Crude Export Pump
+DT00425,EQ0084,A05,,2025-09-22 08:57:00,2025-09-22 16:43:00,Planned,Preventive Maintenance,,False,False,7.766666666666667,Crude Export Pump
+DT00426,EQ0093,A06,,2025-10-01 08:23:00,2025-10-01 19:16:00,Planned,Preventive Maintenance,,False,False,10.883333333333333,Power Generator
+DT00427,EQ0088,A05,,2025-10-01 09:32:00,2025-10-01 23:12:00,Planned,Preventive Maintenance,,False,False,13.666666666666666,Power Generator
+DT00428,EQ0030,A04,W016,2025-10-03 08:06:00,2025-10-03 13:14:00,Planned,Preventive Maintenance,,False,False,5.133333333333334,Wellhead & Choke
+DT00429,EQ0065,A03,,2025-10-06 08:19:00,2025-10-06 19:02:00,Planned,Preventive Maintenance,,False,False,10.716666666666667,Power Generator
+DT00430,EQ0071,A04,,2025-10-08 08:53:00,2025-10-08 21:30:00,Planned,Preventive Maintenance,,False,False,12.616666666666667,Gas Compressor
+DT00431,EQ0062,A03,,2025-10-10 08:10:00,2025-10-10 17:50:00,Planned,Preventive Maintenance,,False,False,9.666666666666666,Gas Compressor
+DT00432,EQ0022,A03,W012,2025-10-11 07:09:00,2025-10-11 14:24:00,Planned,Preventive Maintenance,,False,False,7.25,Gas Lift System
+DT00433,EQ0051,A01,,2025-10-12 09:08:00,2025-10-12 16:03:00,Planned,Preventive Maintenance,,False,False,6.916666666666667,Water Injection Pump
+DT00434,EQ0082,A05,,2025-10-16 07:26:00,2025-10-16 21:01:00,Planned,Preventive Maintenance,,False,False,13.583333333333334,Gas Compressor
+DT00435,EQ0041,A06,W023,2025-10-16 09:13:00,2025-10-16 20:01:00,Planned,Preventive Maintenance,,False,False,10.8,Rod Pump Unit
+DT00436,EQ0016,A02,W009,2025-10-20 07:21:00,2025-10-20 14:27:00,Planned,Preventive Maintenance,,False,False,7.1,Rod Pump Unit
+DT00437,EQ0059,A02,,2025-10-21 09:02:00,2025-10-21 17:48:00,Planned,Preventive Maintenance,,False,False,8.766666666666667,Water Injection Pump
+DT00438,EQ0047,A01,,2025-10-22 09:08:00,2025-10-22 20:05:00,Planned,Preventive Maintenance,,False,False,10.95,Power Generator
+DT00439,EQ0002,A01,W001,2025-10-26 07:37:00,2025-10-26 11:08:00,Planned,Preventive Maintenance,,False,False,3.5166666666666666,Wellhead & Choke
+DT00440,EQ0034,A05,W019,2025-10-29 08:18:00,2025-10-29 13:15:00,Planned,Preventive Maintenance,,False,False,4.95,Wellhead & Choke
+DT00441,EQ0054,A02,,2025-10-29 09:10:00,2025-10-29 17:32:00,Planned,Preventive Maintenance,,False,False,8.366666666666667,Crude Export Pump
+DT00442,EQ0057,A02,,2025-11-02 08:02:00,2025-11-02 15:07:00,Planned,Preventive Maintenance,,False,False,7.083333333333333,Crude Export Pump
+DT00443,EQ0079,A04,,2025-11-03 09:22:00,2025-11-03 20:06:00,Planned,Preventive Maintenance,,False,False,10.733333333333333,Water Injection Pump
+DT00444,EQ0078,A04,,2025-11-04 08:05:00,2025-11-04 18:17:00,Planned,Preventive Maintenance,,False,False,10.2,Power Generator
+DT00445,EQ0023,A03,W012,2025-11-04 07:32:00,2025-11-04 10:54:00,Planned,Preventive Maintenance,,False,False,3.3666666666666667,Wellhead & Choke
+DT00446,EQ0011,A02,W006,2025-11-05 08:22:00,2025-11-05 11:37:00,Planned,Preventive Maintenance,,False,False,3.25,Wellhead & Choke
+DT00447,EQ0072,A04,,2025-11-05 07:21:00,2025-11-05 21:17:00,Planned,Preventive Maintenance,,False,False,13.933333333333334,Gas Compressor
+DT00448,EQ0008,A01,W004,2025-11-05 08:02:00,2025-11-05 13:31:00,Planned,Preventive Maintenance,,False,False,5.483333333333333,Wellhead & Choke
+DT00449,EQ0013,A02,W007,2025-11-06 07:23:00,2025-11-06 10:42:00,Planned,Preventive Maintenance,,False,False,3.316666666666667,Wellhead & Choke
+DT00450,EQ0061,A03,,2025-11-08 07:30:00,2025-11-08 18:13:00,Planned,Preventive Maintenance,,False,False,10.716666666666667,Gas Compressor
+DT00451,EQ0067,A03,,2025-11-09 07:35:00,2025-11-09 17:12:00,Planned,Preventive Maintenance,,False,False,9.616666666666667,Crude Export Pump
+DT00452,EQ0032,A04,W017,2025-11-10 07:31:00,2025-11-10 12:34:00,Planned,Preventive Maintenance,,False,False,5.05,Wellhead & Choke
+DT00453,EQ0058,A02,,2025-11-12 08:20:00,2025-11-12 19:52:00,Planned,Preventive Maintenance,,False,False,11.533333333333333,Power Generator
+DT00454,EQ0074,A04,,2025-11-12 08:34:00,2025-11-12 18:49:00,Planned,Preventive Maintenance,,False,False,10.25,Crude Export Pump
+DT00455,EQ0049,A01,,2025-11-14 09:21:00,2025-11-14 18:13:00,Planned,Preventive Maintenance,,False,False,8.866666666666667,Crude Export Pump
+DT00456,EQ0064,A03,,2025-11-16 09:17:00,2025-11-16 19:55:00,Planned,Preventive Maintenance,,False,False,10.633333333333333,Crude Export Pump
+DT00457,EQ0026,A04,W014,2025-11-16 08:51:00,2025-11-16 12:38:00,Planned,Preventive Maintenance,,False,False,3.783333333333333,Wellhead & Choke
+DT00458,EQ0085,A05,,2025-11-17 09:12:00,2025-11-17 21:03:00,Planned,Preventive Maintenance,,False,False,11.85,Power Generator
+DT00459,EQ0004,A01,W002,2025-11-17 07:28:00,2025-11-17 12:11:00,Planned,Preventive Maintenance,,False,False,4.716666666666667,Wellhead & Choke
+DT00460,EQ0043,A06,W024,2025-11-17 08:14:00,2025-11-17 16:01:00,Planned,Preventive Maintenance,,False,False,7.783333333333333,Rod Pump Unit
+DT00461,EQ0036,A05,W020,2025-11-18 08:05:00,2025-11-18 12:37:00,Planned,Preventive Maintenance,,False,False,4.533333333333333,Wellhead & Choke
+DT00462,EQ0069,A03,,2025-11-19 09:13:00,2025-11-19 19:45:00,Planned,Preventive Maintenance,,False,False,10.533333333333333,Water Injection Pump
+DT00463,EQ0068,A03,,2025-11-23 08:08:00,2025-11-23 20:38:00,Planned,Preventive Maintenance,,False,False,12.5,Power Generator
+DT00464,EQ0014,A02,W008,2025-11-28 09:14:00,2025-11-28 19:17:00,Planned,Preventive Maintenance,,False,False,10.05,Rod Pump Unit
+DT00465,EQ0024,A03,W013,2025-11-30 08:34:00,2025-11-30 13:13:00,Planned,Preventive Maintenance,,False,False,4.65,Wellhead & Choke
+DT00466,EQ0042,A06,W023,2025-12-02 07:54:00,2025-12-02 11:40:00,Planned,Preventive Maintenance,,False,False,3.7666666666666666,Wellhead & Choke
+DT00467,EQ0029,A04,W016,2025-12-02 09:20:00,2025-12-02 16:36:00,Planned,Preventive Maintenance,,False,False,7.266666666666667,Gas Lift System
+DT00468,EQ0096,A06,,2025-12-07 07:52:00,2025-12-07 19:59:00,Planned,Preventive Maintenance,,False,False,12.116666666666667,Power Generator
+DT00469,EQ0071,A04,,2025-12-08 08:14:00,2025-12-08 20:57:00,Planned,Preventive Maintenance,,False,False,12.716666666666667,Gas Compressor
+DT00470,EQ0062,A03,,2025-12-10 07:53:00,2025-12-10 18:03:00,Planned,Preventive Maintenance,,False,False,10.166666666666666,Gas Compressor
+DT00471,EQ0089,A05,,2025-12-13 09:13:00,2025-12-13 19:27:00,Planned,Preventive Maintenance,,False,False,10.233333333333333,Water Injection Pump
+DT00472,EQ0075,A04,,2025-12-14 07:30:00,2025-12-14 17:28:00,Planned,Preventive Maintenance,,False,False,9.966666666666667,Power Generator
+DT00473,EQ0082,A05,,2025-12-16 09:11:00,2025-12-16 20:24:00,Planned,Preventive Maintenance,,False,False,11.216666666666667,Gas Compressor
+DT00474,EQ0021,A03,W011,2025-12-17 08:15:00,2025-12-17 11:42:00,Planned,Preventive Maintenance,,False,False,3.45,Wellhead & Choke
+DT00475,EQ0087,A05,,2025-12-20 08:31:00,2025-12-20 14:56:00,Planned,Preventive Maintenance,,False,False,6.416666666666667,Crude Export Pump
+DT00476,EQ0031,A04,W017,2025-12-24 07:57:00,2025-12-24 13:40:00,Planned,Preventive Maintenance,,False,False,5.716666666666667,Gas Lift System
+DT00477,EQ0033,A05,W018,2025-12-30 08:15:00,2025-12-30 12:14:00,Planned,Preventive Maintenance,,False,False,3.9833333333333334,Wellhead & Choke
+DT00478,EQ0018,A03,W010,2025-12-31 07:13:00,2025-12-31 14:28:00,Planned,Preventive Maintenance,,False,False,7.25,Gas Lift System
+DT00479,EQ0091,A06,,2025-12-31 07:42:00,2026-01-01 12:19:00,Planned,Preventive Maintenance,,False,False,28.616666666666667,Production Separator
+DT00480,EQ0088,A05,,2026-01-01 07:14:00,2026-01-01 19:45:00,Planned,Preventive Maintenance,,False,False,12.516666666666667,Power Generator
+DT00481,EQ0055,A02,,2026-01-01 08:47:00,2026-01-01 21:34:00,Planned,Preventive Maintenance,,False,False,12.783333333333333,Power Generator
+DT00482,EQ0065,A03,,2026-01-06 09:18:00,2026-01-06 17:53:00,Planned,Preventive Maintenance,,False,False,8.583333333333334,Power Generator
+DT00483,EQ0025,A04,W014,2026-01-07 07:19:00,2026-01-07 12:24:00,Planned,Preventive Maintenance,,False,False,5.083333333333333,Gas Lift System
+DT00484,EQ0076,A04,,2026-01-08 07:28:00,2026-01-09 05:22:00,Planned,Preventive Maintenance,,False,False,21.9,Production Separator
+DT00485,EQ0061,A03,,2026-01-09 08:02:00,2026-01-09 21:32:00,Planned,Preventive Maintenance,,False,False,13.5,Gas Compressor
+DT00486,EQ0020,A03,W011,2026-01-12 08:24:00,2026-01-12 13:47:00,Planned,Preventive Maintenance,,False,False,5.383333333333334,Gas Lift System
+DT00487,EQ0051,A01,,2026-01-13 09:33:00,2026-01-13 19:31:00,Planned,Preventive Maintenance,,False,False,9.966666666666667,Water Injection Pump
+DT00488,EQ0006,A01,W003,2026-01-13 07:16:00,2026-01-13 11:54:00,Planned,Preventive Maintenance,,False,False,4.633333333333334,Wellhead & Choke
+DT00489,EQ0092,A06,,2026-01-14 09:24:00,2026-01-14 16:25:00,Planned,Preventive Maintenance,,False,False,7.016666666666667,Crude Export Pump
+DT00490,EQ0041,A06,W023,2026-01-16 07:21:00,2026-01-16 17:26:00,Planned,Preventive Maintenance,,False,False,10.083333333333334,Rod Pump Unit
+DT00491,EQ0017,A02,W009,2026-01-18 07:13:00,2026-01-18 12:19:00,Planned,Preventive Maintenance,,False,False,5.1,Wellhead & Choke
+DT00492,EQ0046,A01,,2026-01-18 07:01:00,2026-01-18 15:13:00,Planned,Preventive Maintenance,,False,False,8.2,Crude Export Pump
+DT00493,EQ0050,A01,,2026-01-20 07:51:00,2026-01-20 21:42:00,Planned,Preventive Maintenance,,False,False,13.85,Power Generator
+DT00494,EQ0016,A02,W009,2026-01-20 09:06:00,2026-01-20 16:06:00,Planned,Preventive Maintenance,,False,False,7.0,Rod Pump Unit
+DT00495,EQ0059,A02,,2026-01-21 08:36:00,2026-01-21 17:00:00,Planned,Preventive Maintenance,,False,False,8.4,Water Injection Pump
+DT00496,EQ0047,A01,,2026-01-21 07:39:00,2026-01-21 20:49:00,Planned,Preventive Maintenance,,False,False,13.166666666666666,Power Generator
+DT00497,EQ0040,A06,W022,2026-01-24 07:24:00,2026-01-24 11:53:00,Planned,Preventive Maintenance,,False,False,4.483333333333333,Wellhead & Choke
+DT00498,EQ0081,A05,,2026-01-28 07:48:00,2026-01-28 20:55:00,Planned,Preventive Maintenance,,False,False,13.116666666666667,Gas Compressor
+DT00499,EQ0027,A04,W015,2026-01-29 08:52:00,2026-01-29 15:26:00,Planned,Preventive Maintenance,,False,False,6.566666666666666,Gas Lift System
+DT00500,EQ0084,A05,,2026-01-29 07:53:00,2026-01-29 18:37:00,Planned,Preventive Maintenance,,False,False,10.733333333333333,Crude Export Pump
+DT00501,EQ0054,A02,,2026-01-29 08:21:00,2026-01-29 15:09:00,Planned,Preventive Maintenance,,False,False,6.8,Crude Export Pump
+DT00502,EQ0077,A04,,2026-01-31 08:00:00,2026-01-31 14:28:00,Planned,Preventive Maintenance,,False,False,6.466666666666667,Crude Export Pump
+DT00503,EQ0079,A04,,2026-02-02 08:11:00,2026-02-02 16:33:00,Planned,Preventive Maintenance,,False,False,8.366666666666667,Water Injection Pump
+DT00504,EQ0078,A04,,2026-02-03 08:55:00,2026-02-03 19:22:00,Planned,Preventive Maintenance,,False,False,10.45,Power Generator
+DT00505,EQ0028,A04,W015,2026-02-06 08:20:00,2026-02-06 12:06:00,Planned,Preventive Maintenance,,False,False,3.7666666666666666,Wellhead & Choke
+DT00506,EQ0071,A04,,2026-02-07 08:36:00,2026-02-07 18:33:00,Planned,Preventive Maintenance,,False,False,9.95,Gas Compressor
+DT00507,EQ0009,A01,W005,2026-02-08 07:30:00,2026-02-08 11:43:00,Planned,Preventive Maintenance,,False,False,4.216666666666667,Wellhead & Choke
+DT00508,EQ0062,A03,,2026-02-09 07:37:00,2026-02-09 19:11:00,Planned,Preventive Maintenance,,False,False,11.566666666666666,Gas Compressor
+DT00509,EQ0035,A05,W020,2026-02-12 08:03:00,2026-02-12 14:17:00,Planned,Preventive Maintenance,,False,False,6.233333333333333,Gas Lift System
+DT00510,EQ0058,A02,,2026-02-12 08:55:00,2026-02-12 22:18:00,Planned,Preventive Maintenance,,False,False,13.383333333333333,Power Generator
+DT00511,EQ0074,A04,,2026-02-13 07:15:00,2026-02-13 16:41:00,Planned,Preventive Maintenance,,False,False,9.433333333333334,Crude Export Pump
+DT00512,EQ0049,A01,,2026-02-15 07:05:00,2026-02-15 14:59:00,Planned,Preventive Maintenance,,False,False,7.9,Crude Export Pump
+DT00513,EQ0082,A05,,2026-02-15 07:16:00,2026-02-15 18:30:00,Planned,Preventive Maintenance,,False,False,11.233333333333333,Gas Compressor
+DT00514,EQ0085,A05,,2026-02-16 07:54:00,2026-02-16 16:05:00,Planned,Preventive Maintenance,,False,False,8.183333333333334,Power Generator
+DT00515,EQ0064,A03,,2026-02-16 08:05:00,2026-02-16 18:03:00,Planned,Preventive Maintenance,,False,False,9.966666666666667,Crude Export Pump
+DT00516,EQ0019,A03,W010,2026-02-17 08:23:00,2026-02-17 11:48:00,Planned,Preventive Maintenance,,False,False,3.4166666666666665,Wellhead & Choke
+DT00517,EQ0069,A03,,2026-02-17 09:30:00,2026-02-17 18:03:00,Planned,Preventive Maintenance,,False,False,8.55,Water Injection Pump
+DT00518,EQ0083,A05,,2026-02-20 08:46:00,2026-02-21 05:56:00,Planned,Preventive Maintenance,,False,False,21.166666666666668,Production Separator
+DT00519,EQ0093,A06,,2026-02-20 09:12:00,2026-02-20 21:31:00,Planned,Preventive Maintenance,,False,False,12.316666666666666,Power Generator
+DT00520,EQ0014,A02,W008,2026-02-27 08:02:00,2026-02-27 18:29:00,Planned,Preventive Maintenance,,False,False,10.45,Rod Pump Unit
+DT00521,EQ0037,A05,W021,2026-03-03 08:00:00,2026-03-03 15:29:00,Planned,Preventive Maintenance,,False,False,7.483333333333333,Gas Lift System
+DT00522,EQ0053,A02,,2026-03-04 08:49:00,2026-03-05 16:54:00,Planned,Preventive Maintenance,,False,False,32.083333333333336,Production Separator
+DT00523,EQ0073,A04,,2026-03-08 07:27:00,2026-03-09 03:16:00,Planned,Preventive Maintenance,,False,False,19.816666666666666,Production Separator
+DT00524,EQ0096,A06,,2026-03-08 08:27:00,2026-03-08 21:52:00,Planned,Preventive Maintenance,,False,False,13.416666666666666,Power Generator
+DT00525,EQ0057,A02,,2026-03-08 09:12:00,2026-03-08 19:20:00,Planned,Preventive Maintenance,,False,False,10.133333333333333,Crude Export Pump
+DT00526,EQ0045,A01,,2026-03-11 07:15:00,2026-03-12 03:08:00,Planned,Preventive Maintenance,,False,False,19.883333333333333,Production Separator
+DT00527,EQ0061,A03,,2026-03-12 08:34:00,2026-03-12 22:12:00,Planned,Preventive Maintenance,,False,False,13.633333333333333,Gas Compressor
+DT00528,EQ0089,A05,,2026-03-13 08:00:00,2026-03-13 17:51:00,Planned,Preventive Maintenance,,False,False,9.85,Water Injection Pump
+DT00529,EQ0075,A04,,2026-03-16 07:13:00,2026-03-16 16:41:00,Planned,Preventive Maintenance,,False,False,9.466666666666667,Power Generator
+DT00530,EQ0067,A03,,2026-03-18 07:14:00,2026-03-18 14:40:00,Planned,Preventive Maintenance,,False,False,7.433333333333334,Crude Export Pump
+DT00531,EQ0095,A06,,2026-03-19 09:16:00,2026-03-19 20:07:00,Planned,Preventive Maintenance,,False,False,10.85,Crude Export Pump
+DT00532,EQ0066,A03,,2026-03-20 07:01:00,2026-03-21 13:05:00,Planned,Preventive Maintenance,,False,False,30.066666666666666,Production Separator
+DT00533,EQ0087,A05,,2026-03-21 07:36:00,2026-03-21 16:30:00,Planned,Preventive Maintenance,,False,False,8.9,Crude Export Pump
+DT00534,EQ0088,A05,,2026-04-01 07:01:00,2026-04-01 15:28:00,Planned,Preventive Maintenance,,False,False,8.45,Power Generator
+DT00535,EQ0055,A02,,2026-04-03 07:58:00,2026-04-03 20:16:00,Planned,Preventive Maintenance,,False,False,12.3,Power Generator
+DT00536,EQ0030,A04,W016,2026-04-03 09:00:00,2026-04-03 13:37:00,Planned,Preventive Maintenance,,False,False,4.616666666666666,Wellhead & Choke
+DT00537,EQ0044,A06,W024,2026-04-06 07:18:00,2026-04-06 11:35:00,Planned,Preventive Maintenance,,False,False,4.283333333333333,Wellhead & Choke
+DT00538,EQ0097,A06,,2026-04-06 08:40:00,2026-04-06 19:36:00,Planned,Preventive Maintenance,,False,False,10.933333333333334,Water Injection Pump
+DT00539,EQ0015,A02,W008,2026-04-08 08:46:00,2026-04-08 12:26:00,Planned,Preventive Maintenance,,False,False,3.6666666666666665,Wellhead & Choke
+DT00540,EQ0065,A03,,2026-04-09 09:03:00,2026-04-09 19:37:00,Planned,Preventive Maintenance,,False,False,10.566666666666666,Power Generator
+DT00541,EQ0043,A06,W024,2026-04-09 07:39:00,2026-04-09 17:30:00,Planned,Preventive Maintenance,,False,False,9.85,Rod Pump Unit
+DT00542,EQ0072,A04,,2026-04-10 08:25:00,2026-04-10 20:51:00,Planned,Preventive Maintenance,,False,False,12.433333333333334,Gas Compressor
+DT00543,EQ0022,A03,W012,2026-04-11 08:00:00,2026-04-11 15:14:00,Planned,Preventive Maintenance,,False,False,7.233333333333333,Gas Lift System
+DT00544,EQ0062,A03,,2026-04-13 07:03:00,2026-04-13 15:41:00,Planned,Preventive Maintenance,,False,False,8.633333333333333,Gas Compressor
+DT00545,EQ0092,A06,,2026-04-16 07:42:00,2026-04-16 17:54:00,Planned,Preventive Maintenance,,False,False,10.2,Crude Export Pump
+DT00546,EQ0082,A05,,2026-04-17 09:11:00,2026-04-17 20:43:00,Planned,Preventive Maintenance,,False,False,11.533333333333333,Gas Compressor
+DT00547,EQ0046,A01,,2026-04-19 09:31:00,2026-04-19 20:29:00,Planned,Preventive Maintenance,,False,False,10.966666666666667,Crude Export Pump
+DT00548,EQ0050,A01,,2026-04-22 08:20:00,2026-04-22 21:10:00,Planned,Preventive Maintenance,,False,False,12.833333333333334,Power Generator
+DT00549,EQ0016,A02,W009,2026-04-23 07:00:00,2026-04-23 14:41:00,Planned,Preventive Maintenance,,False,False,7.683333333333334,Rod Pump Unit
+DT00550,EQ0047,A01,,2026-04-23 07:35:00,2026-04-23 16:56:00,Planned,Preventive Maintenance,,False,False,9.35,Power Generator
+DT00551,EQ0002,A01,W001,2026-04-27 08:37:00,2026-04-27 13:05:00,Planned,Preventive Maintenance,,False,False,4.466666666666667,Wellhead & Choke
+DT00552,EQ0034,A05,W019,2026-04-27 07:59:00,2026-04-27 13:33:00,Planned,Preventive Maintenance,,False,False,5.566666666666666,Wellhead & Choke
+DT00553,EQ0054,A02,,2026-04-30 09:05:00,2026-04-30 20:00:00,Planned,Preventive Maintenance,,False,False,10.916666666666666,Crude Export Pump
+DT00554,EQ0077,A04,,2026-05-03 07:25:00,2026-05-03 17:13:00,Planned,Preventive Maintenance,,False,False,9.8,Crude Export Pump
+DT00555,EQ0023,A03,W012,2026-05-04 08:32:00,2026-05-04 13:12:00,Planned,Preventive Maintenance,,False,False,4.666666666666667,Wellhead & Choke
+DT00556,EQ0013,A02,W007,2026-05-05 08:29:00,2026-05-05 13:35:00,Planned,Preventive Maintenance,,False,False,5.1,Wellhead & Choke
+DT00557,EQ0079,A04,,2026-05-06 07:29:00,2026-05-06 18:31:00,Planned,Preventive Maintenance,,False,False,11.033333333333333,Water Injection Pump
+DT00558,EQ0078,A04,,2026-05-06 08:53:00,2026-05-06 17:52:00,Planned,Preventive Maintenance,,False,False,8.983333333333333,Power Generator
+DT00559,EQ0032,A04,W017,2026-05-10 07:35:00,2026-05-10 13:11:00,Planned,Preventive Maintenance,,False,False,5.6,Wellhead & Choke
+DT00560,EQ0094,A06,,2026-05-13 08:42:00,2026-05-14 04:40:00,Planned,Preventive Maintenance,,False,False,19.966666666666665,Production Separator
+DT00561,EQ0074,A04,,2026-05-14 08:18:00,2026-05-14 18:18:00,Planned,Preventive Maintenance,,False,False,10.0,Crude Export Pump
+DT00562,EQ0058,A02,,2026-05-14 08:16:00,2026-05-14 17:38:00,Planned,Preventive Maintenance,,False,False,9.366666666666667,Power Generator
+DT00563,EQ0051,A01,,2026-05-16 07:32:00,2026-05-16 15:25:00,Planned,Preventive Maintenance,,False,False,7.883333333333334,Water Injection Pump
+DT00564,EQ0026,A04,W014,2026-05-17 07:05:00,2026-05-17 11:29:00,Planned,Preventive Maintenance,,False,False,4.4,Wellhead & Choke
+DT00565,EQ0049,A01,,2026-05-18 08:59:00,2026-05-18 18:49:00,Planned,Preventive Maintenance,,False,False,9.833333333333334,Crude Export Pump
+DT00566,EQ0069,A03,,2026-05-18 09:17:00,2026-05-18 20:25:00,Planned,Preventive Maintenance,,False,False,11.133333333333333,Water Injection Pump
+DT00567,EQ0004,A01,W002,2026-05-19 07:46:00,2026-05-19 11:40:00,Planned,Preventive Maintenance,,False,False,3.9,Wellhead & Choke
+DT00568,EQ0093,A06,,2026-05-23 08:52:00,2026-05-23 19:32:00,Planned,Preventive Maintenance,,False,False,10.666666666666666,Power Generator
+DT00569,EQ0071,A04,,2026-05-26 09:30:00,2026-05-26 17:45:00,Planned,Preventive Maintenance,,False,False,8.25,Gas Compressor
+DT00570,EQ0024,A03,W013,2026-05-31 09:12:00,2026-05-31 14:06:00,Planned,Preventive Maintenance,,False,False,4.9,Wellhead & Choke
+DT00571,EQ0042,A06,W023,2026-06-01 09:23:00,2026-06-01 14:15:00,Planned,Preventive Maintenance,,False,False,4.866666666666666,Wellhead & Choke
+DT00572,EQ0081,A05,,2026-06-01 08:07:00,2026-06-01 21:01:00,Planned,Preventive Maintenance,,False,False,12.9,Gas Compressor
+DT00573,EQ0096,A06,,2026-06-07 09:27:00,2026-06-07 21:42:00,Planned,Preventive Maintenance,,False,False,12.25,Power Generator
+DT00574,EQ0061,A03,,2026-06-09 09:20:00,2026-06-09 23:00:00,Planned,Preventive Maintenance,,False,False,13.666666666666666,Gas Compressor
+DT00575,EQ0068,A03,,2026-06-09 08:38:00,2026-06-09 21:08:00,Planned,Preventive Maintenance,,False,False,12.5,Power Generator
+DT00576,EQ0064,A03,,2026-06-14 07:28:00,2026-06-14 16:30:00,Planned,Preventive Maintenance,,False,False,9.033333333333333,Crude Export Pump
+DT00577,EQ0089,A05,,2026-06-14 07:19:00,2026-06-14 15:55:00,Planned,Preventive Maintenance,,False,False,8.6,Water Injection Pump
+DT00578,EQ0075,A04,,2026-06-14 07:23:00,2026-06-14 16:18:00,Planned,Preventive Maintenance,,False,False,8.916666666666666,Power Generator
+DT00579,EQ0085,A05,,2026-06-14 07:11:00,2026-06-14 18:02:00,Planned,Preventive Maintenance,,False,False,10.85,Power Generator
+DT00580,EQ0021,A03,W011,2026-06-16 09:21:00,2026-06-16 14:37:00,Planned,Preventive Maintenance,,False,False,5.266666666666667,Wellhead & Choke
+DT00581,EQ0082,A05,,2026-06-17 08:20:00,2026-06-17 20:23:00,Planned,Preventive Maintenance,,False,False,12.05,Gas Compressor
+DT00582,EQ0067,A03,,2026-06-18 07:49:00,2026-06-18 18:47:00,Planned,Preventive Maintenance,,False,False,10.966666666666667,Crude Export Pump
+DT00583,EQ0095,A06,,2026-06-20 09:04:00,2026-06-20 18:22:00,Planned,Preventive Maintenance,,False,False,9.3,Crude Export Pump
+DT00584,EQ0087,A05,,2026-06-21 09:11:00,2026-06-21 19:07:00,Planned,Preventive Maintenance,,False,False,9.933333333333334,Crude Export Pump
+DT00585,EQ0031,A04,W017,2026-06-24 09:05:00,2026-06-24 14:43:00,Planned,Preventive Maintenance,,False,False,5.633333333333334,Gas Lift System
+DT00586,EQ0018,A03,W010,2026-06-29 08:25:00,2026-06-29 13:21:00,Planned,Preventive Maintenance,,False,False,4.933333333333334,Gas Lift System
+DT00587,EQ0033,A05,W018,2026-06-29 07:53:00,2026-06-29 11:06:00,Planned,Preventive Maintenance,,False,False,3.216666666666667,Wellhead & Choke
+DT00588,EQ0011,A02,W006,2026-06-30 08:50:00,2026-06-30 13:26:00,Planned,Preventive Maintenance,,False,False,4.6,Wellhead & Choke
+DT00589,EQ0088,A05,,2026-07-02 09:28:00,2026-07-02 20:27:00,Planned,Preventive Maintenance,,False,False,10.983333333333333,Power Generator
+DT00590,EQ0055,A02,,2026-07-04 07:09:00,2026-07-04 18:13:00,Planned,Preventive Maintenance,,False,False,11.066666666666666,Power Generator
+DT00591,EQ0014,A02,W008,2026-07-10 09:12:00,2026-07-10 16:28:00,Planned,Preventive Maintenance,,False,False,7.266666666666667,Rod Pump Unit
+DT00592,EQ0065,A03,,2026-07-10 08:44:00,2026-07-10 22:24:00,Planned,Preventive Maintenance,,False,False,13.666666666666666,Power Generator
+DT00593,EQ0043,A06,W024,2026-07-10 08:36:00,2026-07-10 18:34:00,Planned,Preventive Maintenance,,False,False,9.966666666666667,Rod Pump Unit
+DT00594,EQ0020,A03,W011,2026-07-13 09:22:00,2026-07-13 16:28:00,Planned,Preventive Maintenance,,False,False,7.1,Gas Lift System
+DT00595,EQ0092,A06,,2026-07-15 08:43:00,2026-07-15 17:13:00,Planned,Preventive Maintenance,,False,False,8.5,Crude Export Pump
+DT00596,EQ0017,A02,W009,2026-07-18 08:00:00,2026-07-18 12:49:00,Planned,Preventive Maintenance,,False,False,4.816666666666666,Wellhead & Choke
+DT00597,EQ0086,A05,,2026-07-18 07:48:00,2026-07-19 09:28:00,Planned,Preventive Maintenance,,False,False,25.666666666666668,Production Separator
+DT00598,EQ0072,A04,,2026-07-18 07:18:00,2026-07-18 21:02:00,Planned,Preventive Maintenance,,False,False,13.733333333333333,Gas Compressor
+DT00599,EQ0046,A01,,2026-07-20 09:00:00,2026-07-20 16:37:00,Planned,Preventive Maintenance,,False,False,7.616666666666666,Crude Export Pump
+DT00600,EQ0050,A01,,2026-07-21 08:47:00,2026-07-21 18:51:00,Planned,Preventive Maintenance,,False,False,10.066666666666666,Power Generator
+DT00601,EQ0047,A01,,2026-07-23 08:25:00,2026-07-23 20:47:00,Planned,Preventive Maintenance,,False,False,12.366666666666667,Power Generator
+DT00602,EQ0063,A03,,2026-07-24 08:49:00,2026-07-25 09:54:00,Planned,Preventive Maintenance,,False,False,25.083333333333332,Production Separator
+DT00603,EQ0016,A02,W009,2026-07-24 08:50:00,2026-07-24 15:17:00,Planned,Preventive Maintenance,,False,False,6.45,Rod Pump Unit
+DT00604,EQ0071,A04,,2026-07-27 09:11:00,2026-07-27 20:39:00,Planned,Preventive Maintenance,,False,False,11.466666666666667,Gas Compressor
+DT00605,EQ0062,A03,,2026-07-28 08:27:00,2026-07-28 20:53:00,Planned,Preventive Maintenance,,False,False,12.433333333333334,Gas Compressor
+DT00606,EQ0054,A02,,2026-07-31 07:25:00,2026-07-31 17:33:00,Planned,Preventive Maintenance,,False,False,10.133333333333333,Crude Export Pump
+DT00607,EQ0057,A02,,2026-07-31 08:22:00,2026-07-31 16:40:00,Planned,Preventive Maintenance,,False,False,8.3,Crude Export Pump
+DT00608,EQ0077,A04,,2026-08-02 07:29:00,2026-08-02 17:35:00,Planned,Preventive Maintenance,,False,False,10.1,Crude Export Pump
+DT00609,EQ0081,A05,,2026-08-03 07:41:00,2026-08-03 19:55:00,Planned,Preventive Maintenance,,False,False,12.233333333333333,Gas Compressor
+DT00610,EQ0079,A04,,2026-08-06 08:01:00,2026-08-06 15:22:00,Planned,Preventive Maintenance,,False,False,7.35,Water Injection Pump
+DT00611,EQ0028,A04,W015,2026-08-06 08:07:00,2026-08-06 11:47:00,Planned,Preventive Maintenance,,False,False,3.6666666666666665,Wellhead & Choke
+DT00612,EQ0009,A01,W005,2026-08-08 07:56:00,2026-08-08 12:27:00,Planned,Preventive Maintenance,,False,False,4.516666666666667,Wellhead & Choke
+DT00613,EQ0025,A04,W014,2026-08-09 08:44:00,2026-08-09 16:56:00,Planned,Preventive Maintenance,,False,False,8.2,Gas Lift System
+DT00614,EQ0048,A01,,2026-08-09 09:28:00,2026-08-10 10:28:00,Planned,Preventive Maintenance,,False,False,25.0,Production Separator
+DT00615,EQ0061,A03,,2026-08-10 08:39:00,2026-08-10 18:33:00,Planned,Preventive Maintenance,,False,False,9.9,Gas Compressor
+DT00616,EQ0035,A05,W020,2026-08-11 09:16:00,2026-08-11 15:45:00,Planned,Preventive Maintenance,,False,False,6.483333333333333,Gas Lift System
+DT00617,EQ0074,A04,,2026-08-13 07:04:00,2026-08-13 15:34:00,Planned,Preventive Maintenance,,False,False,8.5,Crude Export Pump
+DT00618,EQ0058,A02,,2026-08-14 07:48:00,2026-08-14 17:38:00,Planned,Preventive Maintenance,,False,False,9.833333333333334,Power Generator
+DT00619,EQ0006,A01,W003,2026-08-15 08:53:00,2026-08-15 13:02:00,Planned,Preventive Maintenance,,False,False,4.15,Wellhead & Choke
+DT00620,EQ0051,A01,,2026-08-15 07:15:00,2026-08-15 17:03:00,Planned,Preventive Maintenance,,False,False,9.8,Water Injection Pump
+DT00621,EQ0056,A02,,2026-08-16 07:28:00,2026-08-17 03:28:00,Planned,Preventive Maintenance,,False,False,20.0,Production Separator
+DT00622,EQ0082,A05,,2026-08-17 08:29:00,2026-08-17 19:11:00,Planned,Preventive Maintenance,,False,False,10.7,Gas Compressor
+DT00623,EQ0049,A01,,2026-08-17 09:06:00,2026-08-17 17:43:00,Planned,Preventive Maintenance,,False,False,8.616666666666667,Crude Export Pump
+DT00624,EQ0019,A03,W010,2026-08-17 08:55:00,2026-08-17 13:20:00,Planned,Preventive Maintenance,,False,False,4.416666666666667,Wellhead & Choke
+DT00625,EQ0069,A03,,2026-08-19 08:42:00,2026-08-19 19:50:00,Planned,Preventive Maintenance,,False,False,11.133333333333333,Water Injection Pump
+DT00626,EQ0093,A06,,2026-08-23 08:59:00,2026-08-23 20:41:00,Planned,Preventive Maintenance,,False,False,11.7,Power Generator
+DT00627,EQ0059,A02,,2026-08-24 09:23:00,2026-08-24 18:12:00,Planned,Preventive Maintenance,,False,False,8.816666666666666,Water Injection Pump
+DT00628,EQ0027,A04,W015,2026-08-27 09:20:00,2026-08-27 16:25:00,Planned,Preventive Maintenance,,False,False,7.083333333333333,Gas Lift System
+DT00629,EQ0037,A05,W021,2026-08-31 07:34:00,2026-08-31 14:07:00,Planned,Preventive Maintenance,,False,False,6.55,Gas Lift System
+DT00630,EQ0096,A06,,2026-09-05 07:26:00,2026-09-05 20:29:00,Planned,Preventive Maintenance,,False,False,13.05,Power Generator
+DT00631,EQ0064,A03,,2026-09-13 09:23:00,2026-09-13 20:24:00,Planned,Preventive Maintenance,,False,False,11.016666666666667,Crude Export Pump
+DT00632,EQ0085,A05,,2026-09-14 09:14:00,2026-09-14 19:32:00,Planned,Preventive Maintenance,,False,False,10.3,Power Generator
+DT00633,EQ0040,A06,W022,2026-09-17 07:57:00,2026-09-17 13:20:00,Planned,Preventive Maintenance,,False,False,5.383333333333334,Wellhead & Choke
+DT00634,EQ0072,A04,,2026-09-18 08:44:00,2026-09-18 22:04:00,Planned,Preventive Maintenance,,False,False,13.333333333333334,Gas Compressor
+DT00635,EQ0067,A03,,2026-09-18 08:11:00,2026-09-18 16:06:00,Planned,Preventive Maintenance,,False,False,7.916666666666667,Crude Export Pump
+DT00636,EQ0078,A04,,2026-09-20 08:39:00,2026-09-20 22:09:00,Planned,Preventive Maintenance,,False,False,13.5,Power Generator
+DT00637,EQ0087,A05,,2026-09-20 08:53:00,2026-09-20 18:23:00,Planned,Preventive Maintenance,,False,False,9.5,Crude Export Pump
+DT00638,EQ0095,A06,,2026-09-21 07:51:00,2026-09-21 17:50:00,Planned,Preventive Maintenance,,False,False,9.983333333333333,Crude Export Pump
+DT00639,EQ0041,A06,W023,2026-09-23 08:31:00,2026-09-23 18:59:00,Planned,Preventive Maintenance,,False,False,10.466666666666667,Rod Pump Unit
+DT00640,EQ0071,A04,,2026-09-27 08:25:00,2026-09-27 22:16:00,Planned,Preventive Maintenance,,False,False,13.85,Gas Compressor
+DT00641,EQ0030,A04,W016,2026-10-01 07:09:00,2026-10-01 10:49:00,Planned,Preventive Maintenance,,False,False,3.6666666666666665,Wellhead & Choke
+DT00642,EQ0081,A05,,2026-10-03 08:27:00,2026-10-03 20:34:00,Planned,Preventive Maintenance,,False,False,12.116666666666667,Gas Compressor
+DT00643,EQ0075,A04,,2026-10-03 09:12:00,2026-10-03 22:25:00,Planned,Preventive Maintenance,,False,False,13.216666666666667,Power Generator
+DT00644,EQ0055,A02,,2026-10-04 09:35:00,2026-10-04 19:51:00,Planned,Preventive Maintenance,,False,False,10.266666666666667,Power Generator
+DT00645,EQ0044,A06,W024,2026-10-05 07:09:00,2026-10-05 12:23:00,Planned,Preventive Maintenance,,False,False,5.233333333333333,Wellhead & Choke
+DT00646,EQ0038,A05,W021,2026-10-06 08:41:00,2026-10-06 12:41:00,Planned,Preventive Maintenance,,False,False,4.0,Wellhead & Choke
+DT00647,EQ0015,A02,W008,2026-10-07 07:43:00,2026-10-07 11:02:00,Planned,Preventive Maintenance,,False,False,3.316666666666667,Wellhead & Choke
+DT00648,EQ0065,A03,,2026-10-09 09:29:00,2026-10-09 20:48:00,Planned,Preventive Maintenance,,False,False,11.316666666666666,Power Generator
+DT00649,EQ0043,A06,W024,2026-10-09 07:03:00,2026-10-09 17:37:00,Planned,Preventive Maintenance,,False,False,10.566666666666666,Rod Pump Unit
+DT00650,EQ0061,A03,,2026-10-10 07:21:00,2026-10-10 20:06:00,Planned,Preventive Maintenance,,False,False,12.75,Gas Compressor
+DT00651,EQ0084,A05,,2026-10-11 08:43:00,2026-10-11 19:32:00,Planned,Preventive Maintenance,,False,False,10.816666666666666,Crude Export Pump
+DT00652,EQ0082,A05,,2026-10-17 09:34:00,2026-10-17 18:26:00,Planned,Preventive Maintenance,,False,False,8.866666666666667,Gas Compressor
+DT00653,EQ0046,A01,,2026-10-19 07:29:00,2026-10-19 14:24:00,Planned,Preventive Maintenance,,False,False,6.916666666666667,Crude Export Pump
+DT00654,EQ0050,A01,,2026-10-19 07:57:00,2026-10-19 16:24:00,Planned,Preventive Maintenance,,False,False,8.45,Power Generator
+DT00655,EQ0062,A03,,2026-10-20 09:35:00,2026-10-20 18:37:00,Planned,Preventive Maintenance,,False,False,9.033333333333333,Gas Compressor
+DT00656,EQ0047,A01,,2026-10-23 09:01:00,2026-10-23 20:13:00,Planned,Preventive Maintenance,,False,False,11.2,Power Generator
+DT00657,EQ0016,A02,W009,2026-10-25 07:39:00,2026-10-25 15:29:00,Planned,Preventive Maintenance,,False,False,7.833333333333333,Rod Pump Unit
+DT00658,EQ0002,A01,W001,2026-10-25 09:01:00,2026-10-25 13:24:00,Planned,Preventive Maintenance,,False,False,4.383333333333334,Wellhead & Choke
+DT00659,EQ0034,A05,W019,2026-10-26 08:14:00,2026-10-26 12:56:00,Planned,Preventive Maintenance,,False,False,4.7,Wellhead & Choke
+DT00660,EQ0097,A06,,2026-10-29 08:16:00,2026-10-29 15:21:00,Planned,Preventive Maintenance,,False,False,7.083333333333333,Water Injection Pump
+DT00661,EQ0023,A03,W012,2026-11-01 07:08:00,2026-11-01 11:52:00,Planned,Preventive Maintenance,,False,False,4.733333333333333,Wellhead & Choke
+DT00662,EQ0013,A02,W007,2026-11-03 09:30:00,2026-11-03 14:12:00,Planned,Preventive Maintenance,,False,False,4.7,Wellhead & Choke
+DT00663,EQ0068,A03,,2026-11-03 07:34:00,2026-11-03 16:48:00,Planned,Preventive Maintenance,,False,False,9.233333333333333,Power Generator
+DT00664,EQ0079,A04,,2026-11-05 08:51:00,2026-11-05 17:24:00,Planned,Preventive Maintenance,,False,False,8.55,Water Injection Pump
+DT00665,EQ0032,A04,W017,2026-11-08 07:21:00,2026-11-08 11:43:00,Planned,Preventive Maintenance,,False,False,4.366666666666666,Wellhead & Choke
+DT00666,EQ0022,A03,W012,2026-11-11 08:22:00,2026-11-11 15:47:00,Planned,Preventive Maintenance,,False,False,7.416666666666667,Gas Lift System
+DT00667,EQ0074,A04,,2026-11-13 07:39:00,2026-11-13 17:44:00,Planned,Preventive Maintenance,,False,False,10.083333333333334,Crude Export Pump
+DT00668,EQ0092,A06,,2026-11-13 07:23:00,2026-11-13 18:30:00,Planned,Preventive Maintenance,,False,False,11.116666666666667,Crude Export Pump
+DT00669,EQ0026,A04,W014,2026-11-14 07:12:00,2026-11-14 12:43:00,Planned,Preventive Maintenance,,False,False,5.516666666666667,Wellhead & Choke
+DT00670,EQ0058,A02,,2026-11-15 07:20:00,2026-11-15 16:55:00,Planned,Preventive Maintenance,,False,False,9.583333333333334,Power Generator
+DT00671,EQ0049,A01,,2026-11-16 08:48:00,2026-11-16 19:09:00,Planned,Preventive Maintenance,,False,False,10.35,Crude Export Pump
+DT00672,EQ0072,A04,,2026-11-19 09:26:00,2026-11-19 20:30:00,Planned,Preventive Maintenance,,False,False,11.066666666666666,Gas Compressor
+DT00673,EQ0069,A03,,2026-11-20 07:55:00,2026-11-20 15:10:00,Planned,Preventive Maintenance,,False,False,7.25,Water Injection Pump
+DT00674,EQ0059,A02,,2026-11-22 08:04:00,2026-11-22 14:31:00,Planned,Preventive Maintenance,,False,False,6.45,Water Injection Pump
+DT00675,EQ0024,A03,W013,2026-11-29 07:32:00,2026-11-29 10:51:00,Planned,Preventive Maintenance,,False,False,3.316666666666667,Wellhead & Choke

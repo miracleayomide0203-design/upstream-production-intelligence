@@ -1,0 +1,21 @@
+driver,loss_category,lost_oil_bbl,share_pct,cumulative_pct
+Third-Party Export Restriction,Third-Party Export Restriction,335206.7,24.908699033209572,24.908699033209572
+Well / Reservoir Intervention,Well / Reservoir Intervention,236254.8,17.555734143592957,42.46443317680253
+ESP failure,Unplanned Equipment Failure,129521.4,9.62453784772187,52.0889710245244
+Planned: Planned Turnaround,Planned Maintenance,116242.1,8.637773301930572,60.72674432645497
+Gas Compressor failure,Unplanned Equipment Failure,101672.6,7.555135960360887,68.28188028681586
+Weather / Flooding,Weather / Flooding,74867.7,5.563304691131246,73.84518497794711
+Planned: Production Separator,Planned Maintenance,59425.3,4.415803480831943,78.26098845877905
+Crude Export Pump failure,Unplanned Equipment Failure,45055.4,3.3479981110785393,81.60898656985759
+Planned: Gas Compressor,Planned Maintenance,44869.0,3.3341470111459,84.9431335810035
+Planned: Crude Export Pump,Planned Maintenance,43251.3,3.2139381894665506,88.15707177047004
+Planned: Power Generator,Planned Maintenance,37559.3,2.7909743438840224,90.94804611435406
+Power Generator failure,Unplanned Equipment Failure,25787.7,1.9162446874083916,92.86429080176245
+Production Separator failure,Unplanned Equipment Failure,22644.7,1.682693147235186,94.54698394899764
+Planned: Wellhead & Choke,Planned Maintenance,17993.0,1.3370324092702797,95.88401635826791
+Wellhead & Choke failure,Unplanned Equipment Failure,17046.8,1.2667217292474076,97.15073808751532
+Rod Pump Unit failure,Unplanned Equipment Failure,12781.2,0.949751493879025,98.10048958139434
+Control System failure,Unplanned Equipment Failure,7339.2,0.545364767304865,98.6458543486992
+Planned: Gas Lift System,Planned Maintenance,7260.7,0.5395315519362374,99.18538590063544
+Planned: Rod Pump Unit,Planned Maintenance,5936.7,0.44114712966791914,99.62653303030336
+Gas Lift System failure,Unplanned Equipment Failure,5025.9,0.3734669696966319,100.0

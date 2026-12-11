@@ -1,0 +1,113 @@
+{
+  "operational_findings": [
+    [
+      "Attainment fell from 94.7% (Y1) to 89.3% (Y2); average oil rate fell from 28,418 to 23,152 bopd.",
+      "outputs/metrics.json \u2192 production"
+    ],
+    [
+      "In Y2 the business plan exceeded well-test potential by 249k bbl (25% of the Y2 gap); in Y1 potential beat plan by 247k bbl.",
+      "outputs/tables/gap_decomposition_monthly.csv"
+    ],
+    [
+      "15% of the 24-month gap (246k bbl) is not explained by any loss record.",
+      "outputs/tables/gap_decomposition_waterfall.csv"
+    ],
+    [
+      "Non-equipment events (export restrictions, interventions, weather) account for 48% of logged loss; unplanned equipment failure 27%.",
+      "outputs/tables/loss_by_category.csv"
+    ],
+    [
+      "Water cut rose from 44% to 55%; failure frequency did not rise significantly (Y2/Y1 rate ratio 1.06, 95% CI 0.81\u20131.39).",
+      "outputs/metrics.json \u2192 production, reliability.failure_trend"
+    ]
+  ],
+  "loss_contributors": [
+    [
+      "Third-Party Export Restriction: 335k bbl (24.9% of logged loss)",
+      "outputs/tables/loss_pareto_by_driver.csv"
+    ],
+    [
+      "Well / Reservoir Intervention: 236k bbl (17.6% of logged loss)",
+      "outputs/tables/loss_pareto_by_driver.csv"
+    ],
+    [
+      "ESP failure: 130k bbl (9.6% of logged loss)",
+      "outputs/tables/loss_pareto_by_driver.csv"
+    ],
+    [
+      "Planned turnaround: 116k bbl (8.6% of logged loss)",
+      "outputs/tables/loss_pareto_by_driver.csv"
+    ],
+    [
+      "Gas Compressor failure: 102k bbl (7.6% of logged loss)",
+      "outputs/tables/loss_pareto_by_driver.csv"
+    ]
+  ],
+  "reliability_concerns": [
+    [
+      "Gas compressors: 41 failures, MTBF 104 days, 46% repeat within 90 days (Weibull \u03b2 > 1: wear-out).",
+      "outputs/tables/reliability_by_class.csv; weibull_by_class.csv"
+    ],
+    [
+      "ESPs: MTTR 153 h (rig-dependent); ESP loss up 39% in Y2; 40% of maintenance spend.",
+      "reliability_by_class.csv; loss_yoy_by_driver.csv; metrics.json"
+    ],
+    [
+      "7 bad-actor units (7% of fleet) caused 12% of failures; worst: Aurora-08-RPU (7 failures).",
+      "outputs/tables/bad_actor_equipment.csv"
+    ]
+  ],
+  "maintenance_opportunities": [
+    [
+      "PM compliance fell from 85% to 74%; backlog grew from 17 to 79 WOs (21 crew-weeks; 45 older than 30 days).",
+      "outputs/metrics.json \u2192 pm, maintenance; backlog_weekly.csv"
+    ],
+    [
+      "76% of spend is corrective and only 8% preventive; wear-out classes where time-based PM is justified: Crude Export Pump, ESP, Gas Compressor, Water Injection Pump.",
+      "outputs/metrics.json \u2192 maintenance; weibull_by_class.csv"
+    ],
+    [
+      "A 14-day risk model ranks inspections: alerts 62% precise (rule 47%), PR-AUC 0.38 vs 0.24; top decile 3.9\u00d7 base failure rate.",
+      "outputs/pdm_metrics.json; pdm_decile_lift.csv"
+    ]
+  ],
+  "recommendations": [
+    {
+      "title": "Re-base the plan and close the loss-accounting gap",
+      "problem": "Targets are not credible in Y2 and part of the shortfall is invisible.",
+      "evidence": "Y2 plan exceeded well-test potential by 249k bbl; 15% of the gap has no loss record.",
+      "action": "Re-forecast targets from well-test decline; capture all trips automatically from SCADA; reconcile monthly.",
+      "impact": "More credible targets and a measurable loss base; unlogged share driven below 5% of the gap.",
+      "kpi": "Unexplained-gap share; plan vs test-potential variance.",
+      "limits": "Well-test rates carry \u00b14% noise in this simulation; SCADA auto-capture is assumed feasible."
+    },
+    {
+      "title": "Targeted reliability programme for gas compressors, ESPs and bad actors",
+      "problem": "Frequent compressor repeats and long ESP outages drive equipment-related loss.",
+      "evidence": "Compressor MTBF 104 d, 46% repeat; ESP MTTR 153 h; 7 bad actors = 12% of failures.",
+      "action": "Formal RCA on repeat failures; ESP spares and rig call-off contract; fix-or-replace review of bad actors.",
+      "impact": "A 20% reduction in equipment-failure loss \u2248 100 bopd (linear scenario).",
+      "kpi": "Compressor MTBF; ESP MTTR; repeat-failure rate.",
+      "limits": "Scenario is linear and excludes programme cost; reliability parameters come from simulated data."
+    },
+    {
+      "title": "Restore maintenance discipline with risk-based scheduling",
+      "problem": "Maintenance is mostly reactive; PM slips and backlog is growing.",
+      "evidence": "PM compliance 85% \u2192 74%; backlog 17 \u2192 79 WOs; 76% corrective spend.",
+      "action": "Protect PM on wear-out classes; use the risk register to rank weekly inspections; clear WOs older than 30 days.",
+      "impact": "Fewer failures on wear-out equipment and earlier intervention on degrading units.",
+      "kpi": "PM compliance; backlog crew-weeks; corrective cost share.",
+      "limits": "Overdue-PM vs failure association is positive but not significant (RR 1.64, p = 0.07); model event recall equals a simple rule (41/71)."
+    }
+  ],
+  "combined_20pct": {
+    "bopd": 350.41139726027404,
+    "attainment_pts": 1.3521422176965276,
+    "gross_value_usd": 8313510.4
+  },
+  "forecast": {
+    "mae": 1409.1609815856289,
+    "skill_pct": 9.31559564300779,
+    "next_28d_bopd": 20964.715342517
+  }
+}

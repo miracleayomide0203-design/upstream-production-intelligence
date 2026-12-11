@@ -1,0 +1,17 @@
+table,column,missing,pct
+equipment,well_id,54,55.102
+equipment,pm_interval_days,7,7.143
+downtime_events,well_id,459,67.105
+downtime_events,end_ts,5,0.731
+downtime_events,failure_mode,449,65.643
+operational_events,well_id,101,53.158
+daily_production,oil_bbl,105,0.598
+equipment_parameters,vibration_mm_s,5726,8.004
+equipment_parameters,temperature_c,1430,1.999
+equipment_parameters,pressure_bar,13140,18.367
+equipment_parameters,load_pct,37230,52.041
+work_orders,event_id,1066,61.194
+work_orders,actual_start_ts,100,5.741
+work_orders,actual_finish_ts,100,5.741
+work_orders,failure_mode,471,27.038
+work_orders,cancelled_ts,1717,98.565

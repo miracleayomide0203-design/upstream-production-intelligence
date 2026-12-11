@@ -1,0 +1,85 @@
+equipment_id,lost_oil_bbl,equipment_tag,equipment_class,asset_id
+EQ0010,37454.1,Aurora-06-E,ESP,A02
+EQ0081,30099.7,A05-K-101,Gas Compressor,A05
+EQ0072,29868.4,A04-K-102,Gas Compressor,A04
+EQ0062,26208.4,A03-K-102,Gas Compressor,A03
+EQ0071,22958.4,A04-K-101,Gas Compressor,A04
+EQ0005,20040.4,Aurora-03-E,ESP,A01
+EQ0061,19728.2,A03-K-101,Gas Compressor,A03
+EQ0082,17678.5,A05-K-102,Gas Compressor,A05
+EQ0007,16617.4,Aurora-04-E,ESP,A01
+EQ0003,16522.3,Aurora-02-E,ESP,A01
+EQ0039,16115.9,Dunmore-22-E,ESP,A06
+EQ0001,15001.6,Aurora-01-E,ESP,A01
+EQ0084,14733.1,A05-P-301,Crude Export Pump,A05
+EQ0047,14536.3,A01-G-401,Power Generator,A01
+EQ0055,13997.2,A02-G-401,Power Generator,A02
+EQ0050,13650.6,A01-G-402,Power Generator,A01
+EQ0087,13242.9,A05-P-302,Crude Export Pump,A05
+EQ0064,11616.7,A03-P-301,Crude Export Pump,A03
+EQ0045,11042.5,A01-V-201,Production Separator,A01
+EQ0083,10779.4,A05-V-201,Production Separator,A05
+EQ0049,10097.9,A01-P-302,Crude Export Pump,A01
+EQ0058,10026.4,A02-G-402,Power Generator,A02
+EQ0048,9418.9,A01-V-202,Production Separator,A01
+EQ0073,8866.2,A04-V-201,Production Separator,A04
+EQ0012,7769.700000000001,Aurora-07-E,ESP,A02
+EQ0076,7695.9,A04-V-202,Production Separator,A04
+EQ0067,7022.3,A03-P-302,Crude Export Pump,A03
+EQ0074,6484.6,A04-P-301,Crude Export Pump,A04
+EQ0086,6148.3,A05-V-202,Production Separator,A05
+EQ0041,6074.6,Dunmore-23-RPU,Rod Pump Unit,A06
+EQ0043,5895.7,Dunmore-24-RPU,Rod Pump Unit,A06
+EQ0066,5884.2,A03-V-202,Production Separator,A03
+EQ0096,5681.2,A06-G-402,Power Generator,A06
+EQ0093,5455.3,A06-G-401,Power Generator,A06
+EQ0053,5008.4,A02-V-201,Production Separator,A02
+EQ0054,4958.4,A02-P-301,Crude Export Pump,A02
+EQ0057,4833.0,A02-P-302,Crude Export Pump,A02
+EQ0014,4795.5,Aurora-08-RPU,Rod Pump Unit,A02
+EQ0091,4702.900000000001,A06-V-201,Production Separator,A06
+EQ0063,4547.1,A03-V-201,Production Separator,A03
+EQ0094,4503.6,A06-V-202,Production Separator,A06
+EQ0046,4491.9,A01-P-301,Crude Export Pump,A01
+EQ0077,4363.9,A04-P-302,Crude Export Pump,A04
+EQ0026,3956.5,Boreal-14-WH,Wellhead & Choke,A04
+EQ0095,3931.7000000000003,A06-P-302,Crude Export Pump,A06
+EQ0056,3472.6,A02-V-202,Production Separator,A02
+EQ0038,3317.8999999999996,Cobalt-21-WH,Wellhead & Choke,A05
+EQ0080,3117.4,A04-DCS,Control System,A04
+EQ0092,2530.3,A06-P-301,Crude Export Pump,A06
+EQ0098,2388.1,A06-DCS,Control System,A06
+EQ0009,2359.0,Aurora-05-WH,Wellhead & Choke,A01
+EQ0030,2109.8,Boreal-16-WH,Wellhead & Choke,A04
+EQ0029,2054.5,Boreal-16-GLS,Gas Lift System,A04
+EQ0016,1952.1,Aurora-09-RPU,Rod Pump Unit,A02
+EQ0019,1926.0,Boreal-10-WH,Wellhead & Choke,A03
+EQ0028,1887.0,Boreal-15-WH,Wellhead & Choke,A04
+EQ0031,1804.3999999999999,Boreal-17-GLS,Gas Lift System,A04
+EQ0040,1786.1000000000001,Dunmore-22-WH,Wellhead & Choke,A06
+EQ0036,1621.2,Cobalt-20-WH,Wellhead & Choke,A05
+EQ0022,1571.8999999999999,Boreal-12-GLS,Gas Lift System,A03
+EQ0070,1571.5,A03-DCS,Control System,A03
+EQ0037,1556.8999999999999,Cobalt-21-GLS,Gas Lift System,A05
+EQ0020,1537.4,Boreal-11-GLS,Gas Lift System,A03
+EQ0004,1414.2,Aurora-02-WH,Wellhead & Choke,A01
+EQ0002,1408.0,Aurora-01-WH,Wellhead & Choke,A01
+EQ0013,1403.2,Aurora-07-WH,Wellhead & Choke,A02
+EQ0021,1353.3,Boreal-11-WH,Wellhead & Choke,A03
+EQ0018,1347.5,Boreal-10-GLS,Gas Lift System,A03
+EQ0034,1244.7,Cobalt-19-WH,Wellhead & Choke,A05
+EQ0032,1159.0,Boreal-17-WH,Wellhead & Choke,A04
+EQ0035,1117.3,Cobalt-20-GLS,Gas Lift System,A05
+EQ0033,1058.5,Cobalt-18-WH,Wellhead & Choke,A05
+EQ0044,1030.0,Dunmore-24-WH,Wellhead & Choke,A06
+EQ0024,960.3,Boreal-13-WH,Wellhead & Choke,A03
+EQ0023,909.1,Boreal-12-WH,Wellhead & Choke,A03
+EQ0017,782.3,Aurora-09-WH,Wellhead & Choke,A02
+EQ0006,770.3,Aurora-03-WH,Wellhead & Choke,A01
+EQ0042,735.2,Dunmore-23-WH,Wellhead & Choke,A06
+EQ0011,722.3,Aurora-06-WH,Wellhead & Choke,A02
+EQ0027,684.4,Boreal-15-GLS,Gas Lift System,A04
+EQ0008,623.9,Aurora-04-WH,Wellhead & Choke,A01
+EQ0025,612.3,Boreal-14-GLS,Gas Lift System,A04
+EQ0015,502.0,Aurora-08-WH,Wellhead & Choke,A02
+EQ0090,262.2,A05-DCS,Control System,A05
