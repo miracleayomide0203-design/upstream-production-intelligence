@@ -230,6 +230,26 @@ def main():
          (" with Python, SQL, scikit-learn, Streamlit/Plotly and a Power BI-ready star schema.", {})],
         [("Disclosure: all data is synthetic (seed 42) and fictional; results are not actual company results; relationships are "
           "associations, not proof of causation.", {"size": 11})]], size=13, color=rgb("#C9CCD2"), spacing=6)
+    # make every URL a real clickable hyperlink; add the GitHub link to the closing slide
+    GH = "https://github.com/miracleayomide0203-design/upstream-production-intelligence"
+    last = prs.slides[TOTAL - 1]
+    text(last, 1.05, 6.45, 11.5, 0.3, [[("Code, SQL and Power BI files  ", {"bold": True, "color": OR}), (GH, {"color": WHITE})]], size=12)
+    for sl in prs.slides:
+        for shp in sl.shapes:
+            if shp.has_text_frame:
+                for p in shp.text_frame.paragraphs:
+                    for r in p.runs:
+                        if r.text.strip().startswith("https://"):
+                            r.hyperlink.address = r.text.strip()
+                            r.font.underline = True
+    # link colour = dashboard orange (readable on the dark slides that carry the links)
+    import re as _re
+    from pptx.opc.constants import RELATIONSHIP_TYPE as RT
+    theme = prs.slide_masters[0].part.part_related_by(RT.THEME)
+    xml = theme.blob.decode("utf-8")
+    for tag in ("hlink", "folHlink"):
+        xml = _re.sub(rf"<a:{tag}>.*?</a:{tag}>", f'<a:{tag}><a:srgbClr val="F7931E"/></a:{tag}>', xml, flags=_re.S)
+    theme._blob = xml.encode("utf-8")
     out = C.PRESENTATION / "Dashboard_Walkthrough_Olumuyiwa_Olorunfemi.pptx"
     prs.save(out)
     print("saved", out)
