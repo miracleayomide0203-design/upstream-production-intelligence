@@ -70,7 +70,7 @@ button,select{font:inherit}
   <div class="who"><div class="av">OO</div><div><b>Olumuyiwa A. Olorunfemi</b><small>Author</small></div></div>
 </div>
 <section class="panel">
-  <div class="head"><div><h1 id="title">Executive Overview</h1><p id="sub"></p></div><button class="btn" id="copyBtn"><i>⧉</i><span>Copy page data (CSV)</span></button></div>
+  <div class="head"><div><h1 id="title">Executive Overview</h1><p id="sub"></p></div></div>
   <style>
   .g{display:grid;gap:16px;margin-bottom:16px}
   .k4{grid-template-columns:repeat(4,minmax(0,1fr))}.c21{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.c11{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c12{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
@@ -439,7 +439,6 @@ function render(){const id=(location.hash||'#overview').slice(1),p=PAGES.find(x=
   try{R[p[0]]()}catch(e){document.getElementById('page').innerHTML='<div class="note">This view could not be drawn: '+esc(e.message)+'</div>';console.error(e)}}
 addEventListener('hashchange',render);fF.addEventListener('change',render);fP.addEventListener('change',render);
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,150)});
-document.getElementById('copyBtn').addEventListener('click',async e=>{const s=e.currentTarget.querySelector('span');try{await navigator.clipboard.writeText(CSV);s.textContent='Copied ✓'}catch(_){s.textContent='Copy blocked by browser'}setTimeout(()=>s.textContent='Copy page data (CSV)',1800)});
 const modal=document.getElementById('modal');document.getElementById('aboutBtn').addEventListener('click',()=>modal.style.display='grid');document.getElementById('closeM').addEventListener('click',()=>modal.style.display='none');
 render();
 }
